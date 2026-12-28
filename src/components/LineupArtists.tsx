@@ -9,6 +9,9 @@ import { SpotifyEmbed } from './SpotifyEmbed';
 // Identificador de la app que Spotify pide en sus links de contenido (atribución).
 const APP_ID = 'com.mendogo.app';
 
+/** Más nombres que éstos (p. ej. los 40 artistas de una muestra) quedan detrás de un botón. */
+const VISIBLE_NAMES = 4;
+
 /**
  * Lineup del evento. Con `spotify` (eventos de música), cada artista abre su perfil en Spotify y, si
  * tiene link, se puede escuchar en la app. Sin `spotify` (cocineros, coros escolares…), sólo se listan.
@@ -16,10 +19,17 @@ const APP_ID = 'com.mendogo.app';
 export function LineupArtists({ lineup, spotify = true }: { lineup: string[]; spotify?: boolean }) {
   const artists = lineup.map(parseArtist).filter((artist) => artist.name);
   const [playing, setPlaying] = useState<string | null>(null);
+  const [showAll, setShowAll] = useState(false);
+  // Un solo nombre de más se muestra directamente: el botón ocuparía lo mismo.
+  const collapsible = artists.length > VISIBLE_NAMES + 1;
+  const rest = collapsible ? artists.slice(VISIBLE_NAMES) : [];
+  // Sin Spotify las filas no tienen acciones: el resto se lee mejor como texto corrido.
+  const asText = showAll && !spotify;
+  const rows = collapsible && (!showAll || asText) ? artists.slice(0, VISIBLE_NAMES) : artists;
 
   return (
     <View style={styles.list}>
-      {artists.map((artist) => (
+      {rows.map((artist) => (
         <ArtistRow
           key={artist.name}
           artist={artist}
@@ -28,6 +38,18 @@ export function LineupArtists({ lineup, spotify = true }: { lineup: string[]; sp
           onTogglePlayer={() => setPlaying((current) => (current === artist.name ? null : artist.name))}
         />
       ))}
+      {asText && rest.length ? <Text style={styles.rest}>{rest.map((artist) => artist.name).join(' · ')}</Text> : null}
+      {collapsible ? (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityState={{ expanded: showAll }}
+          onPress={() => setShowAll((current) => !current)}
+          hitSlop={8}
+          style={({ pressed }) => [styles.more, pressed && styles.pressed]}
+        >
+          <Text style={styles.moreText}>{showAll ? t('seeFewerNames') : t('seeMoreNames', { n: rest.length })}</Text>
+        </Pressable>
+      ) : null}
     </View>
   );
 }
@@ -113,6 +135,23 @@ const styles = themedStyles(() => ({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 10,
+  },
+  rest: {
+    color: colors.muted,
+    fontFamily: font.regular,
+    fontSize: 14,
+    lineHeight: 22,
+    paddingHorizontal: 4,
+  },
+  more: {
+    alignSelf: 'flex-start',
+    paddingHorizontal: 4,
+    paddingVertical: 6,
+  },
+  moreText: {
+    color: colors.primary,
+    fontFamily: font.bold,
+    fontSize: 14,
   },
   artistIcon: {
     width: 34,

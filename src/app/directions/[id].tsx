@@ -7,7 +7,7 @@ import { LineupArtists } from '../../components/LineupArtists';
 import { AppHeader, Button, Page, SectionTitle } from '../../components/ui';
 import { VenueMap } from '../../components/VenueMap';
 import { mapsDirectionsUrl, mapsSearchUrl } from '../../components/venueMapUrls';
-import { eventGroup, formatEventWhen, priceLabel, type EventItem } from '../../data/events';
+import { eventGroup, formatEventWhen, isInquiryOnly, priceLabel, type EventItem } from '../../data/events';
 import { t } from '../../i18n';
 import { useT } from '../../i18n/useT';
 import { useAppStore } from '../../state/store';
@@ -122,7 +122,7 @@ function entryDetail(event: EventItem) {
   if (event.multiVenue) return `${price ? `${price}. ` : ''}${t('entryMultiVenue')}`;
   if (event.free) return t('entryFree');
   if (event.ticketLabel && event.ticketLabel !== 'inMendoza') {
-    return `${price ? `${price}. ` : ''}${t('entryTickets', { name: event.ticketLabel })}`;
+    return `${price ? `${price}. ` : ''}${t(isInquiryOnly(event) ? 'inquiriesAt' : 'entryTickets', { name: event.ticketLabel })}`;
   }
   return `${price ? `${price}. ` : ''}${t('entryAsk')}`;
 }

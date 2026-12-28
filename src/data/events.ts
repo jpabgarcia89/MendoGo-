@@ -494,6 +494,9 @@ const shortPrice = (amount: number) =>
     ? `$${new Intl.NumberFormat('es-AR', { maximumFractionDigits: 0 }).format(amount)}`
     : formatPrice(amount);
 
+/** El link lleva al Instagram del organizador: sirve para consultar, no es una boletería. */
+export const isInquiryOnly = (event: EventItem) => /^https:\/\/(www\.)?instagram\.com\//i.test(event.ticketUrl ?? '');
+
 /**
  * Precio para tarjetas: "Entrada libre", "$12.000", "Desde $7.000" o, si el organizador no publicó
  * el precio, null (la app no inventa precios).

@@ -21,6 +21,7 @@ Cada APK nuevo lleva un número de versión (`version` en `app.json`, se ve en A
 | 1.1.0 | 2 | Nombre MendoGo!, mapa con respaldo, links de Spotify al artista/tema, zoom de Tendencia, carrusel superpuesto con sombra, barra inferior más baja, Eventos con grupos y filtro por fecha (calendario emergente), encabezado sin píldoras. |
 | 1.6.0 | 10 | Logo nuevo (M de dos picos con nieve y el punto del "!" bajo la pata derecha) en el ícono, con fondo de vidrio esmerilado, en el splash y en la app; intro con el logo en grande; tutorial de bienvenida de 4 pasos (se ve una vez y se puede saltar); temas de color por tipo de evento (fiesta, bodegas, familia) en etiquetas, botones, resplandor del carrusel y fondo; carrusel con inercia (avanza varias cards de un gesto); links de Spotify directo al artista. |
 | 1.7.0 | 11 | Eventos actualizados todos los días desde GitHub (agenda de inMendoza), guardados para usar sin conexión; sólo se ven los que no terminaron; el inicio muestra los 15 más próximos; ilustración de respaldo mientras carga la foto. |
+| 1.7.1 | 12 | Los eventos cuyo link es un Instagram hablan de consultas en lugar de entradas; las listas largas de participantes se muestran resumidas. |
 
 ## Compilar el APK
 

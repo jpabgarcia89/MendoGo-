@@ -20,7 +20,7 @@ import { LineupArtists } from '../../components/LineupArtists';
 import { AppHeader, Button, Page, SectionTitle } from '../../components/ui';
 import { currentLanguage, t } from '../../i18n';
 import { useT } from '../../i18n/useT';
-import { eventGroup, groupLabel, eventImageSource, formatEventWhen, formatPrice, priceLabel, type EventItem } from '../../data/events';
+import { eventGroup, groupLabel, eventImageSource, formatEventWhen, formatPrice, isInquiryOnly, priceLabel, type EventItem } from '../../data/events';
 import { eventPalette, type EventPalette } from '../../data/eventTheme';
 import { storyFor } from '../../data/stories';
 import { useAppStore } from '../../state/store';
@@ -395,12 +395,16 @@ function StoryBody({ event }: { event: EventItem }) {
         <MetaRow
           icon="confirmation-number"
           title={price ?? t('priceTbc')}
-          subtitle={event.ticketLabel && event.ticketLabel !== 'inMendoza' ? t('ticketsIn', { name: event.ticketLabel }) : t('moreInfoInEvent')}
+          subtitle={
+            event.ticketLabel && event.ticketLabel !== 'inMendoza'
+              ? t(isInquiryOnly(event) ? 'inquiriesAt' : 'ticketsIn', { name: event.ticketLabel })
+              : t('moreInfoInEvent')
+          }
         />
       </View>
       <Button
         icon="arrow-forward"
-        label={t('seeDetailsTickets')}
+        label={t(isInquiryOnly(event) || event.ticketLabel === 'inMendoza' ? 'seeDetails' : 'seeDetailsTickets')}
         onPress={() => router.push({ pathname: '/event/[id]', params: { id: event.id } })}
       />
       {event.sourceUrl ? (
@@ -426,27 +430,29 @@ function whenNote(event: EventItem) {
 
 /**
  * Entradas de eventos reales: la venta es del organizador. Muestra el precio sólo si fue publicado
- * (o "Entrada libre") y lleva a la venta oficial o al canal del organizador.
+ * (o "Entrada libre") y lleva a la venta oficial o al canal del organizador. Si es su Instagram, habla
+ * de consultas: ahí no necesariamente se venden entradas.
  */
 function OfficialTickets({ event }: { event: EventItem }) {
   const accent = useAccent();
   const price = priceLabel(event);
   const isInfo = event.ticketLabel === 'inMendoza';
+  const isInquiry = isInquiryOnly(event);
   const detail = event.ticketUrl
     ? isInfo
       ? t('allInfoInListing')
-      : t('ticketsAvailableAt', { name: event.ticketLabel ?? '' })
+      : t(isInquiry ? 'inquiriesAt' : 'ticketsAvailableAt', { name: event.ticketLabel ?? '' })
     : event.free
       ? t('free')
       : t('askOrganizer');
   const buttonLabel = isInfo
     ? t('seeMoreInfo')
-    : event.free
+    : event.free || isInquiry
       ? t('moreInfoAt', { name: event.ticketLabel ?? '' })
       : t('getTicketAt', { name: event.ticketLabel ?? '' });
   return (
     <View style={styles.tierSection}>
-      <SectionTitle title={t('tickets')} />
+      <SectionTitle title={t(isInquiry ? 'priceAndInquiries' : 'tickets')} />
       <View style={[styles.tierCard, styles.ticketInfo]}>
         <View style={[styles.ticketIcon, accent && { backgroundColor: accent.soft }]}>
           <Icon name="confirmation-number" size={20} color={accent?.text ?? colors.primary} />
@@ -465,7 +471,7 @@ function OfficialTickets({ event }: { event: EventItem }) {
           onPress={() => void Linking.openURL(event.ticketUrl!).catch(() => undefined)}
         />
       ) : null}
-      {event.ticketUrl && !isInfo ? (
+      {event.ticketUrl && !isInfo && !isInquiry ? (
         <Text style={[styles.demoNote, styles.officialNote]}>{t('soldByOrganizer')}</Text>
       ) : null}
     </View>

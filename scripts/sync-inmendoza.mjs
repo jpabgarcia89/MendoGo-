@@ -298,6 +298,8 @@ CAMPOS
 - price: null si no se publica un monto en pesos. amount es el más bajo para un adulto, como número sin puntos. note es opcional.
 - free: true sólo si dice entrada libre o gratuita.
 - lineupKind: "people" si no son artistas musicales (escultores, chefs, coros escolares).
+- lineup: sólo quienes actúan o exponen en persona. Si se escuchan discos o es un tributo, los artistas homenajeados no van.
+- neighborhood y address: no completes la localidad por tu cuenta. Si no figura, neighborhood es "Mendoza".
 - venue: si el lugar no fue anunciado, "Lugar a confirmar". Si no hay dirección, address repite el lugar y la localidad.
 - unsplashQuery: el tipo de evento en general, no el artista ni el lugar.
 
@@ -508,7 +510,8 @@ async function review({ event, story }, page, key) {
 }
 
 // Corta en punto seguido de espacio y mayúscula: no parte "Av. España" si sigue un número o minúscula.
-const sentencesOf = (value) => value.split(/(?<=[.!?…]["”»)]?)\s+(?=[A-ZÁÉÍÓÚÑ¿¡"“«])/);
+// Tampoco las iniciales: "D.V. Catena".
+const sentencesOf = (value) => value.split(/(?<=[.!?…]["”»)]?)(?<!\b[A-Z]\.)\s+(?=[A-ZÁÉÍÓÚÑ¿¡"“«])/);
 
 /** Oraciones que mandan a comprar entradas cuando la publicación no las nombra ni lleva a una boletería. */
 export function findFalseTickets({ event, story }, page) {
@@ -813,7 +816,9 @@ async function main() {
   if (JSON.stringify(catalog) !== before) saveCatalog(file, catalog);
   console.log(`Listo: ${written} redactados, ${removed.length} sacados, ${failed} con error. Total: ${catalog.events.length} eventos.`);
   if (pending.length > written) console.log(`Quedan ${pending.length - written} por redactar.`);
-  if (failed) process.exitCode = 1;
+  // Un evento suelto que falla se reintenta mañana: la corrida sólo da error si no salió ninguno.
+  if (failed && !written) process.exitCode = 1;
+  else if (failed && process.env.GITHUB_ACTIONS) console.log(`::warning::${failed} eventos no se pudieron redactar. Se reintentan en la próxima corrida.`);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
