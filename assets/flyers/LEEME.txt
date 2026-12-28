@@ -1,0 +1,26 @@
+FLYERS DE EVENTOS
+=================
+
+Poné acá el flyer oficial o la foto de prensa de un evento (con permiso del organizador).
+El archivo tiene que llamarse como el id del evento, en .jpg, .png o .webp.
+Ejemplo: abel-pintos-arena-maipu.jpg
+
+La app lo usa en lugar de la foto genérica. Se toma solo al hacer npm start / npm run web /
+npm run apk (o a mano con: npm run flyers). Conviene que pese menos de 500 KB (ancho 1080 px alcanza).
+
+Ids de los eventos actuales:
+  semana-cocina-italiana
+  brindemos
+  walking-tour-sanmartiniano-03-12
+  pop-pez-de-montana
+  luciano-bertoldi-ramal
+  collage-vino
+  puesta-coral
+  doppel-gangs-oye-bar
+  abel-pintos-arena-maipu
+  casa-matons-muchachito-vicente
+  walking-tour-sanmartiniano-10-12
+  ale-castro-el-atico
+  walking-tour-sanmartiniano-17-12
+  juan-elvadin-el-atico
+  victor-ruiz-el-atico

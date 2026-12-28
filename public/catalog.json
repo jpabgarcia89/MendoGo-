@@ -1,0 +1,1108 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-28T14:10:44.679Z",
+ "events": [
+  {
+   "id": "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole",
+   "title": "Muestra «Oktubre, a 40 años» de Rocambole",
+   "subtitle": "Obra de Rocambole sobre Oktubre",
+   "group": "Espectáculos",
+   "category": "Muestra",
+   "date": "2026-12-28",
+   "endDate": "2027-03-31",
+   "time": "09:00",
+   "venue": "Espacio Contemporáneo de Arte Eliana Molinelli",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "9 de Julio y Gutiérrez, Ciudad de Mendoza",
+   "lineupKind": "people",
+   "artKey": "taller",
+   "description": "La muestra de Rocambole se exhibe en el Espacio Contemporáneo de Arte Eliana Molinelli, en la esquina de 9 de Julio y Gutiérrez, Ciudad de Mendoza. La muestra seguirá abierta hasta el 31 de marzo.",
+   "lineup": [
+    "Rocambole"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://inmendoza.com/evento/hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole/",
+   "ticketLabel": "inMendoza",
+   "sourceUrl": "https://inmendoza.com/evento/hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole/",
+   "imageUrl": "https://images.unsplash.com/photo-1565876427310-0695a4ff03b7?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8YXJ0JTIwZXhoaWJpdGlvbiUyMHJvY2t8ZW58MXwxfHx8MTc5ODQ2NTE2Mnww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez",
+   "title": "Es tiempo de encontrarse",
+   "subtitle": "Muestra de arte de Felipe Giménez",
+   "group": "Espectáculos",
+   "category": "Muestra",
+   "date": "2026-12-28",
+   "endDate": "2027-02-28",
+   "time": "13:00",
+   "venue": "La Nef de Bodegas Caro",
+   "neighborhood": "Godoy Cruz",
+   "address": "Pte. Alvear y Belgrano de Godoy Cruz",
+   "lineupKind": "people",
+   "artKey": "taller",
+   "description": "Exposición de arte del plástico Felipe Giménez en La Nef (La Nave) de Bodegas Caro, Godoy Cruz. La entrada es gratuita, previa reserva por WhatsApp.",
+   "lineup": [
+    "Felipe Giménez"
+   ],
+   "tiers": [],
+   "free": true,
+   "ticketUrl": "https://inmendoza.com/evento/hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez/",
+   "ticketLabel": "inMendoza",
+   "sourceUrl": "https://inmendoza.com/evento/hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez/",
+   "imageUrl": "https://images.unsplash.com/photo-1572267148520-11f9b4b5f50a?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8YXJ0JTIwZXhoaWJpdGlvbiUyMGluZG9vcnxlbnwxfDF8fHwxNzk4NDY1MTYzfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine",
+   "title": "Taller «Pedro Almodóvar: cruces entre la literatura y el cine»",
+   "subtitle": "Ciclo de encuentros sobre Almodóvar y literatura",
+   "group": "Espectáculos",
+   "category": "Cine, Literatura",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "venue": "Aristóbula Casa de Arte",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "Aristóbulo del Valle 332, Mendoza",
+   "lineupKind": "people",
+   "artKey": "taller",
+   "description": "El taller se realizará el lunes 28 de diciembre a las 18:00 en Aristóbula Casa de Arte, Mendoza. El costo es $20.000 por encuentro e incluye merienda. Las inscripciones se hacen por Instagram de @calamo_y_papiro.",
+   "lineup": [
+    "Verónica Alcalde"
+   ],
+   "tiers": [],
+   "price": {
+    "amount": 20000,
+    "from": true,
+    "note": "Por encuentro $20.000 · Ciclo completo $85.000"
+   },
+   "ticketUrl": "https://www.instagram.com/calamo_y_papiro/",
+   "ticketLabel": "Instagram de @calamo_y_papiro",
+   "sourceUrl": "https://inmendoza.com/evento/hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine/",
+   "imageUrl": "https://images.unsplash.com/photo-1620145648299-f926ac0a9470?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMGNpbmVtYSUyMHNlYXRzfGVufDF8MXx8fDE3OTg0NjcwNDR8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "free-walking-tour-origenes-del-vino",
+   "title": "Free Walking Tour: Orígenes del vino",
+   "subtitle": "Recorrido gratuito por la historia del vino",
+   "group": "Excursiones",
+   "category": "Tour",
+   "date": "2026-12-28",
+   "time": "18:30",
+   "venue": "Plaza Independencia",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "Plaza Independencia, Ciudad de Mendoza",
+   "lineupKind": "people",
+   "artKey": "excursion",
+   "description": "Recorrido guiado gratuito los lunes a las 18:30 en la Plaza Independencia. Se explora el microcentro y se finaliza en una vinería con degustación. Cupos limitados, sin costo.",
+   "lineup": [],
+   "tiers": [],
+   "free": true,
+   "ticketUrl": "https://inmendoza.com/evento/free-walking-tour-origenes-del-vino/",
+   "ticketLabel": "inMendoza",
+   "sourceUrl": "https://inmendoza.com/evento/free-walking-tour-origenes-del-vino/",
+   "imageUrl": "https://images.unsplash.com/photo-1602491399262-55831860b387?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8d2luZSUyMHdhbGtpbmclMjB0b3VyfGVufDF8MXx8fDE3OTg0NjUxNjN8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "hasta-el-24-12-muestra-generos-del-genero",
+   "title": "Muestra Géneros del género",
+   "subtitle": "Exposición sobre la representación femenina",
+   "group": "Espectáculos",
+   "category": "Muestra",
+   "date": "2026-12-28",
+   "endDate": "2026-12-30",
+   "time": "20:00",
+   "venue": "Museo Bellas Artes Emiliano Guiñazú - Casa Fader",
+   "neighborhood": "Luján de Cuyo",
+   "address": "Museo Bellas Artes Emiliano Guiñazú - Casa Fader, Luján de Cuyo, Mendoza",
+   "lineupKind": "people",
+   "artKey": "escenario",
+   "description": "Se ubica en el Museo Bellas Artes Emiliano Guiñazú - Casa Fader, en Luján de Cuyo. No se publicaron datos de venta de entradas.",
+   "lineup": [
+    "Gastón Alfaro",
+    "Elisa Alsina Manem de Testasecca",
+    "Nelly Álvarez",
+    "Roberto Azzoni",
+    "José Bermúdez",
+    "Daniel Bernal",
+    "Enrique Borla",
+    "Roberto Cascarini",
+    "Alejandro Chiapasco",
+    "Luis Ciceri",
+    "Luis Comadrán",
+    "Susana Delgado",
+    "Amadeo Dell’ Acqua",
+    "María Celina Dell’Isola",
+    "Zdravko Ducmelic",
+    "Fernando Fader",
+    "Saúl Fanfani",
+    "Mario Giordano La Rosa",
+    "Mario Darío Grandi",
+    "Alfredo Guido",
+    "Elvira Gutiérrez",
+    "María Lavoisier",
+    "Adrián Mazzieri",
+    "Rosario Moreno",
+    "Marcelo Eduardo Mortarotti",
+    "Juan Carlos Mouján",
+    "Alberto Musso",
+    "Teresa Nazar",
+    "Emilio Pettoruti",
+    "María Inés Ramos Correas",
+    "Fidel Roig Matóns",
+    "Héctor Romero",
+    "Domingo Santarone",
+    "Ofelia Santos",
+    "Procesa Sarmiento de Lenoir",
+    "María Soto",
+    "Salvatore Spinatto",
+    "Ramón Subirats",
+    "María Inés Tapia Vera",
+    "Ana Weiss de Rossi"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://inmendoza.com/evento/hasta-el-24-12-muestra-generos-del-genero/",
+   "ticketLabel": "inMendoza",
+   "sourceUrl": "https://inmendoza.com/evento/hasta-el-24-12-muestra-generos-del-genero/",
+   "imageUrl": "https://images.unsplash.com/photo-1758380742154-44738eb92832?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8YXJ0JTIwZXhoaWJpdGlvbiUyMG11c2V1bXxlbnwxfDF8fHwxNzk4NDY1ODQ3fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "cachengueoo-2",
+   "title": "Cachengueoo – Néstor en Bloque",
+   "subtitle": "Néstor en Bloque en Cachengueoo",
+   "group": "Música",
+   "category": "Fiesta",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "venue": "Cachengueoo",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "Acceso Este 5521, Mendoza",
+   "artKey": "club",
+   "description": "El 29 de diciembre a las 21:00, Cachengueoo abre su espacio al aire libre en Acceso Este 5521 para una noche de música y baile con Néstor en Bloque. El Cache se prepara para dar inicio al fin de semana con buena música y mucho baile.",
+   "lineup": [
+    "Néstor en Bloque"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.passline.com/sitio-evento/cachengueoo-outdoor-nestor-en-bloque-en-vivo",
+   "ticketLabel": "Passline",
+   "sourceUrl": "https://inmendoza.com/evento/cachengueoo-2/",
+   "imageUrl": "https://images.unsplash.com/photo-1634361178167-77c8f459103e?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMG11c2ljJTIwY29uY2VydHxlbnwxfDF8fHwxNzk4NDY1ODQ4fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "planazo-en-el-parque",
+   "title": "Planazo en el Parque",
+   "subtitle": "Cine, música y picnic en el Parque General San Martín",
+   "group": "Espectáculos",
+   "category": "Cine, Música",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "venue": "Patio Parque",
+   "neighborhood": "Parque General San Martín, Ciudad de Mendoza",
+   "address": "Patio Parque, Parque General San Martín, Mendoza",
+   "artKey": "club",
+   "description": "El 30 de diciembre a las 20:00 se arma un plan con música en vivo de Agus Mauve y una proyección al aire libre de \"Eterno resplandor de una mente sin recuerdos\" en el Patio Parque. La entrada incluye una lata de Andes Origen y, si se suma la comida, hay promos para evitar filas.",
+   "lineup": [
+    "Agus Mauve"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/eventos?k=planazo",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/planazo-en-el-parque/",
+   "imageUrl": "https://images.unsplash.com/photo-1593034509785-5b17ba49f683?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMGNpbmVtYSUyMHBpY25pY3xlbnwxfDF8fHwxNzk4NDY1ODQ5fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "ano-nuevo-en-la-finquita-1920",
+   "title": "Año Nuevo en La Finquita 1920",
+   "subtitle": "Noche de viñedos y fiesta",
+   "group": "Música",
+   "category": "Fiesta",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "venue": "La Finquita 1920",
+   "neighborhood": "Maipú",
+   "address": "La Finquita 1920, Maipú, Mendoza",
+   "lineupKind": "people",
+   "artKey": "club",
+   "description": "La Finquita 1920 abre sus puertas el 31 de diciembre para una noche entre viñedos con cena a las 21:00, vinos y tragos, y una fiesta cachengue de 1 a 6:30. Solo mayores de 25 años pueden asistir.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://venti.live/evento/a-o-nuevo-la-finquita-1920",
+   "ticketLabel": "Venti",
+   "sourceUrl": "https://inmendoza.com/evento/ano-nuevo-en-la-finquita-1920/",
+   "imageUrl": "https://images.unsplash.com/photo-1587920710219-f6f9804dc10d?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8d2luZSUyMHBhcnR5fGVufDF8MXx8fDE3OTg0NjU4NTB8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "one-day-new-year",
+   "title": "One Day New Year",
+   "subtitle": "Música, baile y energía bajo las estrellas",
+   "group": "Música",
+   "category": "Fiesta",
+   "date": "2026-12-31",
+   "time": "23:31",
+   "venue": "Quinta Doña Elvira",
+   "neighborhood": "Guaymallén",
+   "address": "Callejón Famatina Sur 1783, Rodeo de la Cruz, Guaymallén",
+   "artKey": "club",
+   "description": "Una fiesta para recibir el 2027 con música y baile bajo las estrellas en la Quinta Doña Elvira, Guaymallén. Arranca a las 23:31 del 31 de diciembre. Las entradas están disponibles en Passline.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.passline.com/eventos/one-day-new-year",
+   "ticketLabel": "Passline",
+   "sourceUrl": "https://inmendoza.com/evento/one-day-new-year/",
+   "imageUrl": "https://images.unsplash.com/photo-1573690706484-86f444f0b940?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bmV3JTIweWVhciUyMHBhcnR5fGVufDF8MXx8fDE3OTg0NjU4NTJ8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "solomun-en-mendoza",
+   "title": "Solomun en Mendoza",
+   "subtitle": "Solomun en el Teatro Griego",
+   "group": "Música",
+   "category": "Electrónica",
+   "date": "2026-12-31",
+   "time": "23:55",
+   "venue": "Teatro Griego Frank Romero Day",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "Subida Cerro de la Gloria, Parque General San Martín, Ciudad de Mendoza",
+   "artKey": "club",
+   "description": "Solomun cerrará el año con un show de música electrónica el 31 de diciembre a las 23:55 en el Teatro Griego Frank Romero Day. Las entradas están a la venta en Bombo, con precios desde $108.500 para el sector general y 3 cuotas sin interés para clientes de Banco Macro, Patagonia, Bapro e ICBC.",
+   "lineup": [
+    "Solomun"
+   ],
+   "tiers": [],
+   "price": {
+    "amount": 108500,
+    "from": true,
+    "note": "Sector general"
+   },
+   "ticketUrl": "https://wearebombo.com/",
+   "ticketLabel": "Bombo",
+   "sourceUrl": "https://inmendoza.com/evento/solomun-en-mendoza/",
+   "imageUrl": "https://images.unsplash.com/photo-1563841930606-67e2bce48b78?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8ZWxlY3Ryb25pYyUyMG11c2ljJTIwY29uY2VydHxlbnwxfDF8fHwxNzk4NDY1ODUzfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "alma-x-nye-ve-a-la-pta-fiesta-vol-04",
+   "title": "ALMA x NYE > Ve a la P*ta Fiesta vol. 04",
+   "subtitle": "Buena música y amigos entre palmeras",
+   "group": "Música",
+   "category": "Fiesta",
+   "date": "2026-12-31",
+   "time": "23:57",
+   "venue": "Alma Hydra Lodge",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "Alma Hydra Lodge, Mendoza",
+   "artKey": "club",
+   "description": "La fiesta arranca a las 23:57 del 31 de diciembre en Alma Hydra Lodge, Mendoza. La propuesta ofrece buena música y un ambiente entre palmeras para recibir el 2027.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.passline.com/eventos/alma-x-nye-ve-a-la-pta-fiesta-vol-04",
+   "ticketLabel": "Passline",
+   "sourceUrl": "https://inmendoza.com/evento/alma-x-nye-ve-a-la-pta-fiesta-vol-04/",
+   "imageUrl": "https://images.unsplash.com/photo-1687511844598-165c1fc387cc?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8cGFydHklMjBuaWdodCUyMGNsdWJ8ZW58MXwxfHx8MTc5ODQ2NTg1NHww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "ano-nuevo-new-rock-club",
+   "title": "Año Nuevo New Rock Club",
+   "subtitle": "Fiesta bajo las estrellas",
+   "group": "Música",
+   "category": "Rock",
+   "date": "2026-12-31",
+   "time": "23:59",
+   "venue": "Bodega La Histórica",
+   "neighborhood": "Maipú",
+   "address": "Manuel Cruz Videla s/n, Maipú",
+   "artKey": "club",
+   "description": "El 31 de diciembre se realizará la fiesta de Año Nuevo de New Rock Club en la Bodega La Histórica, entre viñedos y bajo el cielo estrellado. La música será de los 80, 90 y 2000 y la celebración comienza a las 23:59.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://venti.live/evento/new-rock-club-fin-de-a-o-bajo-las-estrellas",
+   "ticketLabel": "Venti",
+   "sourceUrl": "https://inmendoza.com/evento/ano-nuevo-new-rock-club/",
+   "imageUrl": "https://images.unsplash.com/photo-1629276301820-0f3eedc29fd0?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8cm9jayUyMG5pZ2h0JTIwZmVzdGl2YWx8ZW58MXwxfHx8MTc5ODQ2NTg1NHww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "open-air-ano-nuevo",
+   "title": "Open Air – Año Nuevo",
+   "subtitle": "Bodega Tierras Altas recibe Año Nuevo bailando",
+   "group": "Música",
+   "category": "Fiesta",
+   "date": "2026-12-31",
+   "time": "23:59",
+   "venue": "Bodega Tierras Altas",
+   "neighborhood": "Luján de Cuyo",
+   "address": "Acceso Sur 6501, Luján de Cuyo",
+   "lineupKind": "people",
+   "artKey": "club",
+   "description": "La Bodega Tierras Altas abre sus puertas el 31 de diciembre a las 23:59 para una fiesta al aire libre donde se baila hasta el amanecer. Los boletos se compran en Venti.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://venti.live/evento/open-air-a-o-nuevo",
+   "ticketLabel": "Venti",
+   "sourceUrl": "https://inmendoza.com/evento/open-air-ano-nuevo/",
+   "imageUrl": "https://images.unsplash.com/photo-1558355336-905c78a2fae6?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8b3BlbiUyMGFpciUyMGZlc3RpdmFsfGVufDF8MXx8fDE3OTg0NjU4NTV8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  }
+ ],
+ "stories": {
+  "free-walking-tour-origenes-del-vino": {
+   "headline": "Recorrido gratuito por la historia del vino en Mendoza",
+   "teaser": "Un paseo guiado por el microcentro que muestra los orígenes vitivinícolas de la ciudad.",
+   "body": [
+    "Cada lunes a las 18:30 el Free Walking Tour parte del corpóreo Amo Mendoza, en la Plaza Independencia, y un guía lleva al grupo por los lugares clave del desarrollo vitivinícola.",
+    "El recorrido recorre el microcentro, resaltando la relación entre la ciudad y el vino, y culmina en una vinería donde se ofrece una degustación y promociones especiales.",
+    "Los cupos son limitados y se asignan por orden de llegada; la actividad es sin costo.",
+    "Para más información, consultá la publicación oficial, ya que no hay venta de entradas."
+   ]
+  },
+  "hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez": {
+   "headline": "Encuentros artísticos en Godoy Cruz",
+   "teaser": "Una muestra que invita a detenerse y compartir la simpleza del arte.",
+   "body": [
+    "Felipe Giménez, artista plástico marplatense, presenta “Es tiempo de encontrarse”, una exposición que busca crear pequeños territorios de pausa y sobremesa donde el público pueda reconocerse y disfrutar del encuentro.",
+    "Psicoanalista de profesión, dejó la práctica en 2002 para dedicarse a tiempo completo a la plástica, y ha expuesto en más de 25 ciudades del mundo, con obras en colecciones públicas y privadas de Europa y América.",
+    "La entrada es gratuita, pero se requiere reserva previa vía WhatsApp al +54 9 2614 53-0963."
+   ]
+  },
+  "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole": {
+   "headline": "Rocambole revisita Oktubre a 40 años",
+   "teaser": "Una exposición que muestra la obra del creador de la icónica portada del álbum de Los Redondos.",
+   "body": [
+    "Ricardo Cohen, conocido como Rocambole, trabaja como creador visual, diseñador y docente de Bellas Artes, y fue responsable de la famosa cubierta del segundo disco de Patricio Rey y sus Redonditos de Ricota.",
+    "La muestra permanecerá abierta hasta el 31 de marzo y no se indicaron precios ni forma de compra de entradas."
+   ]
+  },
+  "hasta-el-24-12-muestra-generos-del-genero": {
+   "headline": "Una mirada crítica a la figura femenina en el arte",
+   "teaser": "La muestra “Géneros del género” revisa cómo se ha representado a la mujer a lo largo de la historia del arte moderno y contemporáneo.",
+   "body": [
+    "Basándose en los planteos de la historiadora Griselda Pollock, la exposición analiza los géneros tradicionales – desnudos, maternidades, alegorías, retratos – y cómo han servido de signo dentro de sociedades patriarcales.",
+    "A través de obras del patrimonio institucional, el recorrido muestra tensiones y miradas críticas que cuestionan los modelos establecidos, invitando al público a reconocer contradicciones y posibilidades de transformación."
+   ]
+  },
+  "cachengueoo-2": {
+   "headline": "Néstor en Bloque en Cachengueoo",
+   "teaser": "Una noche de música y baile al aire libre en el Cache.",
+   "body": [
+    "El ambiente será de cielo abierto, con buena música y mucho baile para arrancar el fin de semana.",
+    "El encuentro es el 29 de diciembre a las 21:00 en Acceso Este 5521, Mendoza. Las entradas se adquieren en Passline."
+   ]
+  },
+  "planazo-en-el-parque": {
+   "headline": "Una noche de cine y música bajo las estrellas",
+   "teaser": "Música en vivo y película al aire libre en el Parque General San Martín.",
+   "body": [
+    "El planazo combina la energía de Agus Mauve con la magia del cine al aire libre, creando una atmósfera perfecta para compartir con amigos o familia.",
+    "La proyección será de \"Eterno resplandor de una mente sin recuerdos\", una película que invita a la reflexión mientras se disfruta del entorno del parque.",
+    "Las entradas, limitadas, incluyen una lata de Andes Origen; quien añada la comida a su compra aprovecha promociones que evitan esperas. Los boletos se adquieren a través de Entradaweb."
+   ]
+  },
+  "ano-nuevo-en-la-finquita-1920": {
+   "headline": "Despedí el 2026 entre viñedos y fiesta",
+   "teaser": "Cena con vinos y una fiesta cachengue hasta la madrugada.",
+   "body": [
+    "El 31 de diciembre La Finquita 1920 invita a celebrar el fin de año rodeado de viñedos y buen ambiente.",
+    "A partir de las 21:00 se sirve la cena, con vinos y tragos para brindar, y la fiesta cachengue comienza a la 1:00 y se extiende hasta las 6:30.",
+    "El evento es exclusivo para mayores de 25 años; los boletos se adquieren en Venti mediante el link publicado."
+   ]
+  },
+  "solomun-en-mendoza": {
+   "headline": "Solomun celebra Año Nuevo en Mendoza",
+   "teaser": "El referente global de la música electrónica llega al Teatro Griego para despedir el 2026.",
+   "body": [
+    "Después de su última presentación en la provincia en enero de 2017, Solomun vuelve tras casi una década para reencontrarse con el público mendocino.",
+    "El espectáculo, producido por BAN, Club Koi, ProShow y 1.8, está pensado para trascender la pista de baile; el warm‑up contará con artistas invitados que se confirmarán próximamente.",
+    "Las entradas, con precios desde $108.500 para el sector general, se venden en la plataforma Bombo (https://wearebombo.com/) y pueden pagarse en tres cuotas sin interés para clientes de los bancos asociados. El evento es el 31 de diciembre a las 23:55 en el Teatro Griego Frank Romero Day."
+   ]
+  },
+  "ano-nuevo-new-rock-club": {
+   "headline": "Rock de fin de año bajo las estrellas",
+   "teaser": "Una noche de baile y brindis en la Bodega La Histórica.",
+   "body": [
+    "El 31 de diciembre se celebra la fiesta de Año Nuevo de New Rock Club en la Bodega La Histórica, entre viñedos y bajo el cielo estrellado de Mendoza.",
+    "Se reproducirá la mejor música de los 80, 90 y 2000 para que los asistentes puedan bailar y disfrutar.",
+    "El evento arranca a las 23:59. Las entradas se compran en Venti a través del link publicado."
+   ]
+  },
+  "open-air-ano-nuevo": {
+   "headline": "Año Nuevo bailando en Bodega Tierras Altas",
+   "teaser": "Una noche de baile al aire libre para recibir 2027 en la viña.",
+   "body": [
+    "El 31 de diciembre la Bodega Tierras Altas abre sus puertas para una celebración al aire libre.",
+    "El evento arranca a las 23:59 en Acceso Sur 6501, Luján de Cuyo; los boletos se adquieren en Venti."
+   ]
+  },
+  "alma-x-nye-ve-a-la-pta-fiesta-vol-04": {
+   "headline": "Baile y música para recibir el 2027",
+   "teaser": "Buena música y amigos bajo palmeras en Alma Hydra Lodge.",
+   "body": [
+    "Alma Hydra presenta la P*ta Fiesta, una noche pensada para despedir el 2026 y dar la bienvenida al 2027 con buena música y compañía.",
+    "El evento se lleva a cabo el 31 de diciembre a partir de las 23:57 en Alma Hydra Lodge, Mendoza, entre palmeras que crean un ambiente festivo. Las entradas se compran en Passline."
+   ]
+  },
+  "one-day-new-year": {
+   "headline": "Celebrá el inicio del 2027 bailando bajo el cielo",
+   "teaser": "Música, baile y buena vibra en una sola noche para recibir el nuevo año.",
+   "body": [
+    "La propuesta invita a grupos de amigos a compartir un momento festivo con ritmo y energía en la Quinta Doña Elvira.",
+    "El 31 de diciembre a partir de las 23:31, la fiesta se realizará en la Quinta Doña Elvira (Callejón Famatina Sur 1783, Rodeo de la Cruz, Guaymallén). Las entradas se adquieren en Passline."
+   ]
+  },
+  "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine": {
+   "headline": "Explorá el cruce entre cine y literatura con Almodóvar",
+   "teaser": "Un ciclo de cinco encuentros para descubrir cómo la obra de escritores dialoga con las películas del director español.",
+   "body": [
+    "Coordinado por Verónica Alcalde, el ciclo propone recorrer el universo cinematográfico de Pedro Almodóvar a través de lecturas, proyecciones y conversaciones compartidas.",
+    "En cada sesión se analizan películas como Dolor y gloria, Mujeres al borde de un ataque de nervios, Todo sobre mi madre y Julieta, vinculándolas con textos de autores como Jean Cocteau, Tennessee Williams y Alice Munro.",
+    "Para inscribirte, seguí el Instagram de @calamo_y_papiro."
+   ]
+  }
+ },
+ "translations": {
+  "en": {
+   "events": {
+    "free-walking-tour-origenes-del-vino": {
+     "title": "Free Walking Tour: Origins of Wine",
+     "subtitle": "Free guided walk through wine history",
+     "category": "Tour",
+     "description": "Free guided walk every Monday at 6:30 p.m. in Plaza Independencia. Explore the downtown core and finish at a winery with tasting. Limited spots, no cost."
+    },
+    "hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez": {
+     "title": "Time to Meet",
+     "subtitle": "Art Exhibition by Felipe Giménez",
+     "category": "Exhibition",
+     "description": "A visual art show by plastic artist Felipe Giménez at La Nef (The Ship) of Bodegas Caro, Godoy Cruz. Admission is free, but a reservation via WhatsApp is required."
+    },
+    "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole": {
+     "title": "Exhibition \"Oktubre, 40 Years\" by Rocambole",
+     "subtitle": "Rocambole’s work on Oktubre",
+     "category": "Exhibition",
+     "description": "The Rocambole exhibition is on display at the Eliana Molinelli Contemporary Art Space, located at the corner of 9 de Julio and Gutiérrez, Mendoza City. The exhibition will remain open until March 31.",
+     "venue": "Eliana Molinelli Contemporary Art Space",
+     "neighborhood": "Mendoza City"
+    },
+    "hasta-el-24-12-muestra-generos-del-genero": {
+     "title": "Genders of the Genre",
+     "subtitle": "Exhibition on the representation of women",
+     "category": "Show",
+     "description": "Located at the Museo Bellas Artes Emiliano Guiñazú - Casa Fader, in Luján de Cuyo. No ticket sales data were published."
+    },
+    "cachengueoo-2": {
+     "subtitle": "Néstor en Bloque at Cachengueoo",
+     "category": "Party",
+     "description": "On December 29 at 9:00 p.m., Cachengueoo opens its outdoor space at Acceso Este 5521 for a night of music and dancing with Néstor en Bloque. The Cache is ready to kick off the weekend with great music and plenty of dancing."
+    },
+    "planazo-en-el-parque": {
+     "title": "Big Plan at the Park",
+     "subtitle": "Cinema, music and picnic at Parque General San Martín",
+     "category": "Cinema, Music",
+     "description": "On December 30 at 8:00 p.m. a night of live music by Agus Mauve and an outdoor screening of \"Eternal Glow of a Mind Without Memories\" will take place in Patio Parque. The ticket includes a can of Andes Origen, and if you add food there are promotions to skip the lines."
+    },
+    "ano-nuevo-en-la-finquita-1920": {
+     "title": "New Year's Eve at La Finquita 1920",
+     "subtitle": "Wineyard Night and Party",
+     "category": "Party",
+     "description": "La Finquita 1920 opens its doors on December 31 for a night among vineyards with dinner at 9:00 p.m., wines and drinks, and a wild party from 1:00 a.m. to 6:30 a.m. Only guests over 25 can attend."
+    },
+    "solomun-en-mendoza": {
+     "title": "Solomun in Mendoza",
+     "subtitle": "Solomun at the Greek Theatre",
+     "category": "Electronic",
+     "description": "Solomun will close the year with an electronic music show on December 31 at 23:55 at the Greek Theatre Frank Romero Day. Tickets are on sale at Bombo, starting at ARS 108.500 for the general sector, with three interest‑free installments for Banco Macro, Patagonia, Bapro, and ICBC customers.",
+     "venue": "Greek Theatre Frank Romero Day",
+     "priceNote": "General sector"
+    },
+    "ano-nuevo-new-rock-club": {
+     "title": "New Year's Eve at New Rock Club",
+     "subtitle": "Party under the stars",
+     "category": "Rock",
+     "description": "On December 31, New Rock Club’s New Year’s Eve party will take place at Bodega La Histórica, among vineyards and beneath a starry sky. The music will feature hits from the 80s, 90s and 2000s, and the celebration starts at 23:59."
+    },
+    "open-air-ano-nuevo": {
+     "title": "Open Air – New Year",
+     "subtitle": "Bodega Tierras Altas welcomes the New Year with dancing",
+     "category": "Party",
+     "description": "Bodega Tierras Altas opens its doors on December 31 at 11:59 p.m. for an outdoor party where you can dance until dawn. Tickets are sold on Venti."
+    },
+    "alma-x-nye-ve-a-la-pta-fiesta-vol-04": {
+     "title": "ALMA x NYE > Go to the P*ta Fiesta vol. 04",
+     "subtitle": "Good music and friends among palm trees",
+     "category": "Party",
+     "description": "The party starts at 23:57 on December 31 at Alma Hydra Lodge, Mendoza. The proposal offers good music and a palm‑tree setting to welcome 2027."
+    },
+    "one-day-new-year": {
+     "subtitle": "Music, dance and energy under the stars",
+     "category": "Party",
+     "description": "A party to welcome 2027 with music and dance under the stars at Quinta Doña Elvira, Guaymallén. Starts at 23:31 on December 31. Tickets are available on Passline."
+    },
+    "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine": {
+     "title": "Workshop «Pedro Almodóvar: Crossroads Between Literature and Film»",
+     "subtitle": "Series of meetings on Almodóvar and literature",
+     "category": "Film, Literature",
+     "description": "The workshop will take place on Monday, December 28 at 6:00 p.m. at Aristóbula Casa de Arte, Mendoza. The cost is ARS 20,000 per meeting and includes a snack. Sign‑ups are done via Instagram @calamo_y_papiro.",
+     "priceNote": "Per session ARS 20,000 · Full cycle ARS 85,000"
+    }
+   },
+   "stories": {
+    "free-walking-tour-origenes-del-vino": {
+     "headline": "Free walk through Mendoza’s wine history",
+     "teaser": "A guided stroll through downtown that showcases the city’s wine‑making origins.",
+     "body": [
+      "Every Monday at 6:30 p.m. the Free Walking Tour starts at the historic Amo Mendoza, in Plaza Independencia, and a guide leads the group through the key sites of the wine industry.",
+      "The walk covers the downtown area, highlighting the relationship between the city and wine, and ends at a winery where a tasting and special promotions are offered.",
+      "Spots are limited and are allocated on a first‑come, first‑served basis; the activity is free of charge.",
+      "For more information, check the official post, as tickets are not sold."
+     ]
+    },
+    "hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez": {
+     "headline": "Artistic Encounters in Godoy Cruz",
+     "teaser": "An exhibition that invites you to pause and share the simplicity of art.",
+     "body": [
+      "Felipe Giménez, a Marplatense visual artist, presents “Time to Meet,” an exhibition that aims to create small spaces of pause and conversation where visitors can recognize themselves and enjoy the encounter.",
+      "A psychoanalyst by training, he left the practice in 2002 to devote himself full‑time to visual art, and has exhibited in more than 25 cities worldwide, with works in public and private collections across Europe and America.",
+      "Admission is free, but a reservation via WhatsApp to +54 9 2614 53-0963 is required."
+     ]
+    },
+    "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole": {
+     "headline": "Rocambole revisits Oktubre after 40 years",
+     "teaser": "An exhibition showcasing the work of the creator of the iconic cover of Los Redondos’ album.",
+     "body": [
+      "Ricardo Cohen, known as Rocambole, works as a visual artist, designer, and fine arts teacher, and was responsible for the famous cover of Patricio Rey and his Redonditos de Ricota’s second album.",
+      "The exhibition will remain open until March 31 and no prices or ticket purchase information were provided."
+     ]
+    },
+    "hasta-el-24-12-muestra-generos-del-genero": {
+     "headline": "A critical look at the female figure in art",
+     "teaser": "The exhibition “Genders of the Genre” examines how women have been represented throughout the history of modern and contemporary art.",
+     "body": [
+      "Based on the arguments of historian Griselda Pollock, the exhibition analyzes traditional genres – nudes, maternities, allegories, portraits – and how they have served as signs within patriarchal societies.",
+      "Through works from the institutional collection, the tour showcases tensions and critical perspectives that question established models, inviting the public to recognize contradictions and possibilities for transformation."
+     ]
+    },
+    "cachengueoo-2": {
+     "headline": "Néstor en Bloque at Cachengueoo",
+     "teaser": "An outdoor night of music and dancing at the Cache.",
+     "body": [
+      "The atmosphere will be open‑air, with great music and plenty of dancing to start the weekend.",
+      "The event is on December 29 at 9:00 p.m. at Acceso Este 5521, Mendoza. Tickets are sold at Passline."
+     ]
+    },
+    "planazo-en-el-parque": {
+     "headline": "A night of cinema and music under the stars",
+     "teaser": "Live music and an outdoor film at Parque General San Martín.",
+     "body": [
+      "The event blends Agus Mauve’s energy with the magic of outdoor cinema, creating a perfect atmosphere to share with friends or family.",
+      "The screening will feature \"Eternal Glow of a Mind Without Memories\", a film that invites reflection while enjoying the park’s surroundings.",
+      "Tickets, which are limited, include a can of Andes Origen; those who add food to their purchase benefit from promotions that avoid waiting. Tickets are available through Entradaweb."
+     ]
+    },
+    "ano-nuevo-en-la-finquita-1920": {
+     "headline": "Say Goodbye to 2026 Among Vineyards and Party",
+     "teaser": "Dinner with wines and a wild party until the early morning.",
+     "body": [
+      "On December 31, La Finquita 1920 invites you to celebrate the end of the year surrounded by vineyards and great vibes.",
+      "From 9:00 p.m. the dinner is served, with wines and drinks to toast, and the wild party starts at 1:00 a.m. and goes on until 6:30 a.m.",
+      "The event is exclusive to guests over 25; tickets are purchased on Venti via the published link."
+     ]
+    },
+    "solomun-en-mendoza": {
+     "headline": "Solomun rings in the New Year in Mendoza",
+     "teaser": "The global electronic music icon arrives at the Greek Theatre to bid farewell to 2026.",
+     "body": [
+      "After his last performance in the province in January 2017, Solomun returns after nearly a decade to reconnect with the Mendoza audience.",
+      "The show, produced by BAN, Club Koi, ProShow, and 1.8, is designed to transcend the dance floor; the warm‑up will feature guest artists to be announced soon.",
+      "Tickets, starting at ARS 108.500 for the general sector, are sold on the Bombo platform (https://wearebombo.com/) and can be paid in three interest‑free installments for customers of the affiliated banks. The event takes place on December 31 at 23:55 at the Greek Theatre Frank Romero Day."
+     ]
+    },
+    "ano-nuevo-new-rock-club": {
+     "headline": "End‑of‑year rock under the stars",
+     "teaser": "A night of dancing and toasts at Bodega La Histórica.",
+     "body": [
+      "On December 31, New Rock Club’s New Year’s Eve party will be held at Bodega La Histórica, among vineyards and beneath Mendoza’s starry sky.",
+      "The best music from the 80s, 90s and 2000s will play so guests can dance and enjoy themselves.",
+      "The event starts at 23:59. Tickets can be bought on Venti via the published link."
+     ]
+    },
+    "open-air-ano-nuevo": {
+     "headline": "New Year dancing at Bodega Tierras Altas",
+     "teaser": "An outdoor dance night to welcome 2027 at the vineyard.",
+     "body": [
+      "On December 31, Bodega Tierras Altas opens its doors for an outdoor celebration.",
+      "The event starts at 11:59 p.m. at Acceso Sur 6501, Luján de Cuyo; tickets are purchased on Venti."
+     ]
+    },
+    "alma-x-nye-ve-a-la-pta-fiesta-vol-04": {
+     "headline": "Dance and music to welcome 2027",
+     "teaser": "Good music and friends under palm trees at Alma Hydra Lodge.",
+     "body": [
+      "Alma Hydra presents the P*ta Fiesta, a night designed to say goodbye to 2026 and welcome 2027 with great music and company.",
+      "The event takes place on December 31 from 23:57 at Alma Hydra Lodge, Mendoza, among palm trees that create a festive atmosphere. Tickets are sold at Passline."
+     ]
+    },
+    "one-day-new-year": {
+     "headline": "Celebrate the start of 2027 dancing under the sky",
+     "teaser": "Music, dance and good vibes in one night to welcome the new year.",
+     "body": [
+      "The proposal invites groups of friends to share a festive moment with rhythm and energy at Quinta Doña Elvira.",
+      "On December 31 from 23:31, the party will take place at Quinta Doña Elvira (Callejón Famatina Sur 1783, Rodeo de la Cruz, Guaymallén). Tickets are purchased on Passline."
+     ]
+    },
+    "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine": {
+     "headline": "Explore the intersection of film and literature with Almodóvar",
+     "teaser": "A series of five meetings to discover how writers’ works converse with the Spanish director’s movies.",
+     "body": [
+      "Coordinated by Verónica Alcalde, the series invites you to explore Pedro Almodóvar’s cinematic universe through readings, screenings, and shared conversations.",
+      "Each session examines films such as *Dolor y gloria*, *Mujeres al borde de un ataque de nervios*, *Todo sobre mi madre*, and *Julieta*, linking them to texts by authors like Jean Cocteau, Tennessee Williams, and Alice Munro.",
+      "To register, follow @calamo_y_papiro on Instagram."
+     ]
+    }
+   }
+  },
+  "pt": {
+   "events": {
+    "free-walking-tour-origenes-del-vino": {
+     "title": "Free Walking Tour: Origens do Vinho",
+     "subtitle": "Passeio guiado gratuito pela história do vinho",
+     "category": "Tour",
+     "description": "Passeio guiado gratuito todos os segundas-feiras às 18:30 na Plaza Independencia. Explore o centro e termine em uma vinícola com degustação. Vagas limitadas, sem custo."
+    },
+    "hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez": {
+     "title": "É hora de se encontrar",
+     "subtitle": "Mostra de arte de Felipe Giménez",
+     "category": "Mostra",
+     "description": "Exposição de arte do plástico Felipe Giménez na La Nef (A Nave) das Bodegas Caro, Godoy Cruz. A entrada é gratuita, mas é necessário reservar via WhatsApp."
+    },
+    "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole": {
+     "title": "Exposição \"Oktubre, 40 anos\" de Rocambole",
+     "subtitle": "Obra de Rocambole sobre Oktubre",
+     "category": "Exposição",
+     "description": "A exposição de Rocambole está em exibição no Espaço Contemporâneo de Arte Eliana Molinelli, localizado na esquina de 9 de Julio e Gutiérrez, Cidade de Mendoza. A exposição permanecerá aberta até 31 de março.",
+     "venue": "Espaço Contemporâneo de Arte Eliana Molinelli",
+     "neighborhood": "Cidade de Mendoza"
+    },
+    "hasta-el-24-12-muestra-generos-del-genero": {
+     "title": "Gêneros do gênero",
+     "subtitle": "Exposição sobre a representação feminina",
+     "category": "Mostra",
+     "description": "Localizada no Museo Bellas Artes Emiliano Guiñazú - Casa Fader, em Luján de Cuyo. Não foram publicados dados de venda de ingressos."
+    },
+    "cachengueoo-2": {
+     "subtitle": "Néstor en Bloque no Cachengueoo",
+     "category": "Festa",
+     "description": "No dia 29 de dezembro, às 21h, o Cachengueoo abre seu espaço ao ar livre na Acceso Este 5521 para uma noite de música e dança com Néstor en Bloque. O Cache está pronto para começar o fim de semana com ótima música e muita dança."
+    },
+    "planazo-en-el-parque": {
+     "title": "Plano Grande no Parque",
+     "subtitle": "Cinema, música e piquenique no Parque General San Martín",
+     "category": "Cinema, Música",
+     "description": "No dia 30 de dezembro, às 20:00, haverá um evento com música ao vivo de Agus Mauve e uma projeção ao ar livre de \"Eterno resplandor de uma mente sem lembranças\" no Patio Parque. O ingresso inclui uma lata de Andes Origen, e se você adicionar comida há promoções para evitar filas."
+    },
+    "ano-nuevo-en-la-finquita-1920": {
+     "title": "Ano Novo na La Finquita 1920",
+     "subtitle": "Noite de vinhedos e festa",
+     "category": "Festa",
+     "description": "La Finquita 1920 abre suas portas em 31 de dezembro para uma noite entre vinhedos com jantar às 21:00, vinhos e drinks, e uma festa selvagem das 1:00 às 6:30. Apenas maiores de 25 anos podem participar."
+    },
+    "solomun-en-mendoza": {
+     "title": "Solomun em Mendoza",
+     "subtitle": "Solomun no Teatro Grego",
+     "category": "Eletrônica",
+     "description": "Solomun encerrará o ano com um show de música eletrônica em 31 de dezembro às 23:55 no Teatro Grego Frank Romero Day. Os ingressos estão à venda na Bombo, a partir de ARS 108.500 para o setor geral, com três parcelas sem juros para clientes do Banco Macro, Patagonia, Bapro e ICBC.",
+     "venue": "Teatro Grego Frank Romero Day",
+     "priceNote": "Setor geral"
+    },
+    "ano-nuevo-new-rock-club": {
+     "title": "Ano Novo no New Rock Club",
+     "subtitle": "Festa sob as estrelas",
+     "category": "Rock",
+     "description": "No dia 31 de dezembro, a festa de Ano Novo do New Rock Club acontecerá na Bodega La Histórica, entre vinhedos e sob o céu estrelado. A música será de hits dos anos 80, 90 e 2000, e a celebração começa às 23:59."
+    },
+    "open-air-ano-nuevo": {
+     "title": "Open Air – Ano Novo",
+     "subtitle": "Bodega Tierras Altas recebe o Ano Novo dançando",
+     "category": "Festa",
+     "description": "A Bodega Tierras Altas abre suas portas em 31 de dezembro às 23:59 para uma festa ao ar livre onde se dança até o amanhecer. Os ingressos são vendidos na Venti."
+    },
+    "alma-x-nye-ve-a-la-pta-fiesta-vol-04": {
+     "title": "ALMA x NYE > Vá para a P*ta Fiesta vol. 04",
+     "subtitle": "Boa música e amigos entre palmeiras",
+     "category": "Festa",
+     "description": "A festa começa às 23:57 de 31 de dezembro no Alma Hydra Lodge, Mendoza. A proposta oferece boa música e um ambiente entre palmeiras para receber 2027."
+    },
+    "one-day-new-year": {
+     "subtitle": "Música, dança e energia sob as estrelas",
+     "category": "Festa",
+     "description": "Uma festa para receber 2027 com música e dança sob as estrelas na Quinta Doña Elvira, Guaymallén. Começa às 23:31 de 31 de dezembro. Os ingressos estão disponíveis no Passline."
+    },
+    "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine": {
+     "title": "Workshop «Pedro Almodóvar: cruzamentos entre literatura e cinema»",
+     "subtitle": "Ciclo de encontros sobre Almodóvar e literatura",
+     "category": "Cinema, Literatura",
+     "description": "O workshop acontecerá na segunda‑feira, 28 de dezembro, às 18:00, na Aristóbula Casa de Arte, Mendoza. O custo é ARS 20.000 por encontro e inclui merenda. As inscrições são feitas pelo Instagram @calamo_y_papiro.",
+     "priceNote": "Por encontro ARS 20.000 · Ciclo completo ARS 85.000"
+    }
+   },
+   "stories": {
+    "free-walking-tour-origenes-del-vino": {
+     "headline": "Passeio gratuito pela história do vinho em Mendoza",
+     "teaser": "Um passeio guiado pelo centro que mostra as origens vitivinícolas da cidade.",
+     "body": [
+      "Todas as segundas-feiras às 18:30 o Free Walking Tour parte do corpóreo Amo Mendoza, na Plaza Independencia, e um guia leva o grupo pelos pontos-chave do desenvolvimento vitivinícola.",
+      "O passeio percorre o centro, destacando a relação entre a cidade e o vinho, e culmina em uma vinícola onde é oferecida degustação e promoções especiais.",
+      "As vagas são limitadas e são atribuídas por ordem de chegada; a atividade é gratuita.",
+      "Para mais informações, consulte a publicação oficial, pois não há venda de ingressos."
+     ]
+    },
+    "hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez": {
+     "headline": "Encontros artísticos em Godoy Cruz",
+     "teaser": "Uma mostra que convida a parar e compartilhar a simplicidade da arte.",
+     "body": [
+      "Felipe Giménez, artista plástico marplatense, apresenta “É hora de se encontrar”, uma exposição que busca criar pequenos territórios de pausa e sobremesa onde o público possa se reconhecer e desfrutar do encontro.",
+      "Psicanalista de profissão, deixou a prática em 2002 para se dedicar em tempo integral à plástica, e já expôs em mais de 25 cidades do mundo, com obras em coleções públicas e privadas da Europa e América.",
+      "A entrada é gratuita, mas é necessária reserva prévia via WhatsApp para +54 9 2614 53-0963."
+     ]
+    },
+    "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole": {
+     "headline": "Rocambole revisita Oktubre aos 40 anos",
+     "teaser": "Uma exposição que mostra a obra do criador da icônica capa do álbum dos Los Redondos.",
+     "body": [
+      "Ricardo Cohen, conhecido como Rocambole, trabalha como artista visual, designer e professor de Belas Artes, e foi responsável pela famosa capa do segundo disco de Patricio Rey e seus Redonditos de Ricota.",
+      "A exposição permanecerá aberta até 31 de março e não foram indicados preços nem forma de compra de ingressos."
+     ]
+    },
+    "hasta-el-24-12-muestra-generos-del-genero": {
+     "headline": "Um olhar crítico sobre a figura feminina na arte",
+     "teaser": "A exposição “Gêneros do gênero” revisa como a mulher tem sido representada ao longo da história da arte moderna e contemporânea.",
+     "body": [
+      "Baseando-se nos planteios da historiadora Griselda Pollock, a exposição analisa os gêneros tradicionais – desnudos, maternidades, alegorias, retratos – e como eles serviram de sinal dentro de sociedades patriarcais.",
+      "Através de obras do patrimônio institucional, a visita mostra tensões e olhares críticos que questionam os modelos estabelecidos, convidando o público a reconhecer contradições e possibilidades de transformação."
+     ]
+    },
+    "cachengueoo-2": {
+     "headline": "Néstor en Bloque no Cachengueoo",
+     "teaser": "Uma noite de música e dança ao ar livre no Cache.",
+     "body": [
+      "O ambiente será ao ar livre, com ótima música e muita dança para começar o fim de semana.",
+      "O encontro acontece no dia 29 de dezembro às 21h na Acceso Este 5521, Mendoza. As entradas são adquiridas na Passline."
+     ]
+    },
+    "planazo-en-el-parque": {
+     "headline": "Uma noite de cinema e música sob as estrelas",
+     "teaser": "Música ao vivo e filme ao ar livre no Parque General San Martín.",
+     "body": [
+      "O evento combina a energia de Agus Mauve com a magia do cinema ao ar livre, criando uma atmosfera perfeita para compartilhar com amigos ou família.",
+      "A projeção será de \"Eterno resplandor de uma mente sem lembranças\", um filme que convida à reflexão enquanto desfruta do ambiente do parque.",
+      "Os ingressos, limitados, incluem uma lata de Andes Origen; quem adicionar comida à compra aproveita promoções que evitam esperas. Os bilhetes são adquiridos através do Entradaweb."
+     ]
+    },
+    "ano-nuevo-en-la-finquita-1920": {
+     "headline": "Despeça-se de 2026 entre vinhedos e festa",
+     "teaser": "Jantar com vinhos e uma festa selvagem até a madrugada.",
+     "body": [
+      "Em 31 de dezembro, La Finquita 1920 convida você a celebrar o fim do ano rodeado de vinhedos e bom clima.",
+      "A partir das 21:00 o jantar é servido, com vinhos e drinks para brindar, e a festa selvagem começa às 1:00 e se estende até as 6:30.",
+      "O evento é exclusivo para maiores de 25 anos; os ingressos são adquiridos no Venti pelo link publicado."
+     ]
+    },
+    "solomun-en-mendoza": {
+     "headline": "Solomun celebra o Ano Novo em Mendoza",
+     "teaser": "O ícone global da música eletrônica chega ao Teatro Grego para despedir o ano de 2026.",
+     "body": [
+      "Após sua última apresentação na província em janeiro de 2017, Solomun volta depois de quase uma década para reencontrar o público mendocino.",
+      "O espetáculo, produzido pela BAN, Club Koi, ProShow e 1.8, foi pensado para transcender a pista de dança; o warm‑up contará com artistas convidados que serão confirmados em breve.",
+      "Os ingressos, a partir de ARS 108.500 para o setor geral, são vendidos na plataforma Bombo (https://wearebombo.com/) e podem ser pagos em três parcelas sem juros para clientes dos bancos associados. O evento acontece em 31 de dezembro às 23:55 no Teatro Grego Frank Romero Day."
+     ]
+    },
+    "ano-nuevo-new-rock-club": {
+     "headline": "Rock de fim de ano sob as estrelas",
+     "teaser": "Uma noite de dança e brindes na Bodega La Histórica.",
+     "body": [
+      "No dia 31 de dezembro, a festa de Ano Novo do New Rock Club será realizada na Bodega La Histórica, entre vinhedos e sob o céu estrelado de Mendoza.",
+      "Serão tocadas as melhores músicas dos anos 80, 90 e 2000 para que os convidados possam dançar e aproveitar.",
+      "O evento começa às 23:59. As entradas podem ser compradas no Venti através do link publicado."
+     ]
+    },
+    "open-air-ano-nuevo": {
+     "headline": "Ano Novo dançando na Bodega Tierras Altas",
+     "teaser": "Uma noite de dança ao ar livre para receber 2027 na vinícola.",
+     "body": [
+      "Em 31 de dezembro, a Bodega Tierras Altas abre suas portas para uma celebração ao ar livre.",
+      "O evento começa às 23:59 em Acceso Sur 6501, Luján de Cuyo; os ingressos são adquiridos na Venti."
+     ]
+    },
+    "alma-x-nye-ve-a-la-pta-fiesta-vol-04": {
+     "headline": "Dança e música para receber 2027",
+     "teaser": "Boa música e amigos sob palmeiras no Alma Hydra Lodge.",
+     "body": [
+      "Alma Hydra apresenta a P*ta Fiesta, uma noite pensada para despedir 2026 e dar as boas-vindas a 2027 com boa música e companhia.",
+      "O evento acontece em 31 de dezembro a partir das 23:57 no Alma Hydra Lodge, Mendoza, entre palmeiras que criam um ambiente festivo. Os ingressos são vendidos na Passline."
+     ]
+    },
+    "one-day-new-year": {
+     "headline": "Celebre o início de 2027 dançando sob o céu",
+     "teaser": "Música, dança e boa vibração em uma noite para receber o novo ano.",
+     "body": [
+      "A proposta convida grupos de amigos a compartilhar um momento festivo com ritmo e energia na Quinta Doña Elvira.",
+      "No dia 31 de dezembro a partir das 23:31, a festa acontecerá na Quinta Doña Elvira (Callejón Famatina Sur 1783, Rodeo de la Cruz, Guaymallén). Os ingressos são adquiridos no Passline."
+     ]
+    },
+    "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine": {
+     "headline": "Explore o cruzamento entre cinema e literatura com Almodóvar",
+     "teaser": "Um ciclo de cinco encontros para descobrir como a obra de escritores dialoga com os filmes do diretor espanhol.",
+     "body": [
+      "Coordenado por Verónica Alcalde, o ciclo propõe percorrer o universo cinematográfico de Pedro Almodóvar por meio de leituras, projeções e conversas compartilhadas.",
+      "Em cada sessão analisam‑se filmes como Dolor y gloria, Mujeres al borde de un ataque de nervios, Todo sobre mi madre e Julieta, vinculando‑os a textos de autores como Jean Cocteau, Tennessee Williams e Alice Munro.",
+      "Para se inscrever, siga o Instagram @calamo_y_papiro."
+     ]
+    }
+   }
+  },
+  "fr": {
+   "events": {
+    "free-walking-tour-origenes-del-vino": {
+     "title": "Free Walking Tour : Origines du vin",
+     "subtitle": "Visite guidée gratuite à travers l’histoire du vin",
+     "category": "Tour",
+     "description": "Visite guidée gratuite chaque lundi à 18h30 à la Plaza Independencia. Explorez le centre-ville et terminez dans une cave avec dégustation. Places limitées, gratuit."
+    },
+    "hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez": {
+     "title": "Il est temps de se rencontrer",
+     "subtitle": "Exposition d'art de Felipe Giménez",
+     "category": "Exposition",
+     "description": "Exposition d'art du plasticien Felipe Giménez à La Nef (Le Navire) des Bodegas Caro, Godoy Cruz. L'entrée est gratuite, mais une réservation via WhatsApp est requise."
+    },
+    "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole": {
+     "title": "Exposition « Oktubre, 40 ans » de Rocambole",
+     "subtitle": "Œuvre de Rocambole sur Oktubre",
+     "category": "Exposition",
+     "description": "L’exposition de Rocambole se tient au Espace Contemporain d’Art Eliana Molinelli, situé à l’angle du 9 de Julio et de Gutiérrez, Ville de Mendoza. L’exposition restera ouverte jusqu’au 31 mars.",
+     "venue": "Espace Contemporain d’Art Eliana Molinelli",
+     "neighborhood": "Ville de Mendoza"
+    },
+    "hasta-el-24-12-muestra-generos-del-genero": {
+     "title": "Genres du genre",
+     "subtitle": "Exposition sur la représentation féminine",
+     "category": "Exposition",
+     "description": "Située au Museo Bellas Artes Emiliano Guiñazú - Casa Fader, à Luján de Cuyo. Aucun détail sur la vente de billets n’a été publié."
+    },
+    "cachengueoo-2": {
+     "subtitle": "Néstor en Bloque au Cachengueoo",
+     "category": "Fête",
+     "description": "Le 29 décembre à 21h, le Cachengueoo ouvre son espace extérieur à Acceso Este 5521 pour une soirée de musique et de danse avec Néstor en Bloque. Le Cache est prêt à lancer le week‑end avec une excellente musique et beaucoup de danse."
+    },
+    "planazo-en-el-parque": {
+     "title": "Plan Grand au Parc",
+     "subtitle": "Cinéma, musique et pique-nique au Parc General San Martín",
+     "category": "Cinéma, Musique",
+     "description": "Le 30 décembre à 20h00, un événement avec musique live d’Agus Mauve et une projection en plein air de \"Eternal Glow of a Mind Without Memories\" aura lieu au Patio Parque. Le billet inclut une boîte de Andes Origen, et si vous ajoutez de la nourriture, il y a des promotions pour éviter les files d’attente."
+    },
+    "ano-nuevo-en-la-finquita-1920": {
+     "title": "Nouvel An à La Finquita 1920",
+     "subtitle": "Nuit de vignobles et fête",
+     "category": "Fête",
+     "description": "La Finquita 1920 ouvre ses portes le 31 décembre pour une soirée parmi les vignobles avec dîner à 21h00, vins et boissons, et une fête sauvage de 1h00 à 6h30. Seuls les majeurs de 25 ans peuvent participer."
+    },
+    "solomun-en-mendoza": {
+     "title": "Solomun à Mendoza",
+     "subtitle": "Solomun au Théâtre Grec",
+     "category": "Électronique",
+     "description": "Solomun clôt l’année avec un spectacle de musique électronique le 31 décembre à 23h55 au Théâtre Grec Frank Romero Day. Les billets sont en vente sur Bombo, à partir de 108 500 ARS pour le secteur général, avec trois versements sans intérêt pour les clients des banques Banco Macro, Patagonia, Bapro et ICBC.",
+     "venue": "Théâtre Grec Frank Romero Day",
+     "priceNote": "Secteur général"
+    },
+    "ano-nuevo-new-rock-club": {
+     "title": "Nouvel An au New Rock Club",
+     "subtitle": "Fête sous les étoiles",
+     "category": "Rock",
+     "description": "Le 31 décembre, la fête du Nouvel An du New Rock Club se tiendra à Bodega La Histórica, entre vignobles et sous le ciel étoilé. La musique sera composée des meilleurs tubes des années 80, 90 et 2000, et la célébration commence à 23h59."
+    },
+    "open-air-ano-nuevo": {
+     "title": "Open Air – Nouvel An",
+     "subtitle": "Bodega Tierras Altas accueille le Nouvel An en dansant",
+     "category": "Fête",
+     "description": "La Bodega Tierras Altas ouvre ses portes le 31 décembre à 23 h 59 pour une fête en plein air où l’on danse jusqu’à l’aube. Les billets sont vendus sur Venti."
+    },
+    "alma-x-nye-ve-a-la-pta-fiesta-vol-04": {
+     "title": "ALMA x NYE > Va à la P*ta Fiesta vol. 04",
+     "subtitle": "Bonne musique et amis parmi les palmiers",
+     "category": "Fête",
+     "description": "La fête commence à 23h57 le 31 décembre à l'Alma Hydra Lodge, Mendoza. La proposition offre une bonne musique et un cadre de palmiers pour accueillir 2027."
+    },
+    "one-day-new-year": {
+     "subtitle": "Musique, danse et énergie sous les étoiles",
+     "category": "Fête",
+     "description": "Une fête pour accueillir 2027 avec musique et danse sous les étoiles à Quinta Doña Elvira, Guaymallén. Commence à 23:31 le 31 décembre. Les billets sont disponibles sur Passline."
+    },
+    "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine": {
+     "title": "Atelier «Pedro Almodóvar : croisements entre littérature et cinéma»",
+     "subtitle": "Cycle de rencontres sur Almodóvar et littérature",
+     "category": "Cinéma, Littérature",
+     "description": "L’atelier aura lieu le lundi 28 décembre à 18h00 à Aristóbula Casa de Arte, Mendoza. Le tarif est de 20 000 ARS par rencontre et comprend une collation. Les inscriptions se font via Instagram @calamo_y_papiro.",
+     "priceNote": "Par session 20 000 ARS · Cycle complet 85 000 ARS"
+    }
+   },
+   "stories": {
+    "free-walking-tour-origenes-del-vino": {
+     "headline": "Visite gratuite à travers l’histoire du vin à Mendoza",
+     "teaser": "Une promenade guidée dans le centre qui montre les origines vitivinicoles de la ville.",
+     "body": [
+      "Chaque lundi à 18h30, le Free Walking Tour part du corpóreo Amo Mendoza, à la Plaza Independencia, et un guide conduit le groupe à travers les sites clés du développement vitivinicole.",
+      "La visite parcourt le centre-ville, soulignant la relation entre la ville et le vin, et se termine dans une cave où une dégustation et des promotions spéciales sont proposées.",
+      "Les places sont limitées et attribuées par ordre d’arrivée ; l’activité est gratuite.",
+      "Pour plus d’informations, consultez la publication officielle, car il n’y a pas de vente de billets."
+     ]
+    },
+    "hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez": {
+     "headline": "Rencontres artistiques à Godoy Cruz",
+     "teaser": "Une exposition qui invite à s'arrêter et partager la simplicité de l'art.",
+     "body": [
+      "Felipe Giménez, artiste plasticien marplatense, présente « Il est temps de se rencontrer », une exposition qui vise à créer de petits territoires de pause et de conversation où le public peut se reconnaître et profiter de la rencontre.",
+      "Psychanalyste de profession, il a quitté la pratique en 2002 pour se consacrer à plein temps à la plástica, et a exposé dans plus de 25 villes du monde, avec des œuvres dans des collections publiques et privées d'Europe et d'Amérique.",
+      "L'entrée est gratuite, mais une réservation préalable via WhatsApp au +54 9 2614 53-0963 est requise."
+     ]
+    },
+    "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole": {
+     "headline": "Rocambole revisite Oktubre après 40 ans",
+     "teaser": "Une exposition présentant l’œuvre du créateur de la célèbre pochette de l’album des Los Redondos.",
+     "body": [
+      "Ricardo Cohen, connu sous le nom de Rocambole, travaille comme artiste visuel, designer et professeur de beaux-arts, et a été responsable de la célèbre pochette du deuxième disque de Patricio Rey et ses Redonditos de Ricota.",
+      "L’exposition restera ouverte jusqu’au 31 mars et aucun prix ni mode d’achat de billets n’a été indiqué."
+     ]
+    },
+    "hasta-el-24-12-muestra-generos-del-genero": {
+     "headline": "Un regard critique sur la figure féminine dans l’art",
+     "teaser": "L’exposition « Genres du genre » examine comment la femme a été représentée tout au long de l’histoire de l’art moderne et contemporain.",
+     "body": [
+      "S’appuyant sur les propos de l’historienne Griselda Pollock, l’exposition analyse les genres traditionnels – nus, maternités, allégories, portraits – et comment ils ont servi de signe dans les sociétés patriarcales.",
+      "À travers des œuvres du patrimoine institutionnel, le parcours montre des tensions et des perspectives critiques qui questionnent les modèles établis, invitant le public à reconnaître les contradictions et les possibilités de transformation."
+     ]
+    },
+    "cachengueoo-2": {
+     "headline": "Néstor en Bloque au Cachengueoo",
+     "teaser": "Une soirée de musique et de danse en plein air au Cache.",
+     "body": [
+      "L’ambiance sera en plein air, avec une excellente musique et beaucoup de danse pour démarrer le week‑end.",
+      "L’événement aura lieu le 29 décembre à 21h à Acceso Este 5521, Mendoza. Les billets sont vendus chez Passline."
+     ]
+    },
+    "planazo-en-el-parque": {
+     "headline": "Une nuit de cinéma et de musique sous les étoiles",
+     "teaser": "Musique live et film en plein air au Parc General San Martín.",
+     "body": [
+      "L'événement combine l'énergie d'Agus Mauve avec la magie du cinéma en plein air, créant une atmosphère parfaite pour partager avec des amis ou la famille.",
+      "La projection sera de \"Eternal Glow of a Mind Without Memories\", un film qui invite à la réflexion tout en profitant de l'environnement du parc.",
+      "Les billets, limités, incluent une boîte de Andes Origen ; ceux qui ajoutent de la nourriture à leur achat bénéficient de promotions qui évitent les attentes. Les billets sont disponibles via Entradaweb."
+     ]
+    },
+    "ano-nuevo-en-la-finquita-1920": {
+     "headline": "Dites adieu à 2026 parmi vignobles et fête",
+     "teaser": "Dîner avec vins et une fête sauvage jusqu'au petit matin.",
+     "body": [
+      "Le 31 décembre, La Finquita 1920 vous invite à célébrer la fin de l'année entouré de vignobles et d'une ambiance conviviale.",
+      "À partir de 21h00 le dîner est servi, avec vins et boissons pour porter un toast, et la fête sauvage commence à 1h00 et se poursuit jusqu'à 6h30.",
+      "L'événement est réservé aux majeurs de 25 ans ; les billets sont achetés sur Venti via le lien publié."
+     ]
+    },
+    "solomun-en-mendoza": {
+     "headline": "Solomun célèbre le Nouvel An à Mendoza",
+     "teaser": "Le pionnier mondial de la musique électronique arrive au Théâtre Grec pour dire adieu à 2026.",
+     "body": [
+      "Après sa dernière représentation dans la province en janvier 2017, Solomun revient après près d’une décennie pour retrouver le public mendocino.",
+      "Le spectacle, produit par BAN, Club Koi, ProShow et 1.8, est conçu pour transcender la piste de danse ; le warm‑up comprendra des artistes invités qui seront annoncés prochainement.",
+      "Les billets, à partir de 108 500 ARS pour le secteur général, sont vendus sur la plateforme Bombo (https://wearebombo.com/) et peuvent être payés en trois versements sans intérêt pour les clients des banques partenaires. L’événement se tient le 31 décembre à 23h55 au Théâtre Grec Frank Romero Day."
+     ]
+    },
+    "ano-nuevo-new-rock-club": {
+     "headline": "Rock de fin d’année sous les étoiles",
+     "teaser": "Une soirée de danse et de toasts à Bodega La Histórica.",
+     "body": [
+      "Le 31 décembre, la fête du Nouvel An du New Rock Club se déroulera à Bodega La Histórica, entre vignobles et sous le ciel étoilé de Mendoza.",
+      "La meilleure musique des années 80, 90 et 2000 sera diffusée pour que les participants puissent danser et profiter.",
+      "L’événement démarre à 23h59. Les billets peuvent être achetés sur Venti via le lien publié."
+     ]
+    },
+    "open-air-ano-nuevo": {
+     "headline": "Nouvel An dansant à la Bodega Tierras Altas",
+     "teaser": "Une nuit de danse en plein air pour accueillir 2027 dans le vignoble.",
+     "body": [
+      "Le 31 décembre, la Bodega Tierras Altas ouvre ses portes pour une célébration en plein air.",
+      "L’événement commence à 23 h 59 à Acceso Sur 6501, Luján de Cuyo ; les billets sont achetés sur Venti."
+     ]
+    },
+    "alma-x-nye-ve-a-la-pta-fiesta-vol-04": {
+     "headline": "Danse et musique pour accueillir 2027",
+     "teaser": "Bonne musique et amis sous les palmiers à l'Alma Hydra Lodge.",
+     "body": [
+      "Alma Hydra présente la P*ta Fiesta, une soirée pensée pour dire adieu à 2026 et accueillir 2027 avec une bonne musique et une bonne compagnie.",
+      "L'événement se tient le 31 décembre à partir de 23h57 à l'Alma Hydra Lodge, Mendoza, parmi des palmiers qui créent une ambiance festive. Les billets sont vendus chez Passline."
+     ]
+    },
+    "one-day-new-year": {
+     "headline": "Célébrez le début de 2027 en dansant sous le ciel",
+     "teaser": "Musique, danse et bonne ambiance en une seule nuit pour accueillir la nouvelle année.",
+     "body": [
+      "La proposition invite des groupes d'amis à partager un moment festif avec rythme et énergie à Quinta Doña Elvira.",
+      "Le 31 décembre à partir de 23:31, la fête se déroulera à Quinta Doña Elvira (Callejón Famatina Sur 1783, Rodeo de la Cruz, Guaymallén). Les billets sont achetés sur Passline."
+     ]
+    },
+    "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine": {
+     "headline": "Explorez le croisement entre cinéma et littérature avec Almodóvar",
+     "teaser": "Un cycle de cinq rencontres pour découvrir comment les œuvres d’auteurs dialoguent avec les films du réalisateur espagnol.",
+     "body": [
+      "Coordonné par Verónica Alcalde, le cycle propose d’explorer l’univers cinématographique de Pedro Almodóvar à travers lectures, projections et conversations partagées.",
+      "Chaque séance analyse des films tels que Dolor y gloria, Mujeres al borde de un ataque de nervios, Todo sobre mi madre et Julieta, les liant à des textes d’auteurs comme Jean Cocteau, Tennessee Williams et Alice Munro.",
+      "Pour vous inscrire, suivez @calamo_y_papiro sur Instagram."
+     ]
+    }
+   }
+  }
+ },
+ "sources": {
+  "free-walking-tour-origenes-del-vino": {
+   "url": "https://inmendoza.com/evento/free-walking-tour-origenes-del-vino/",
+   "unsplashQuery": "wine walking tour"
+  },
+  "hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez": {
+   "url": "https://inmendoza.com/evento/hasta-febrero-es-tiempo-de-encontrarse-muestra-de-felipe-gimenez/",
+   "unsplashQuery": "art exhibition indoor"
+  },
+  "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole": {
+   "url": "https://inmendoza.com/evento/hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole/",
+   "unsplashQuery": "art exhibition rock"
+  },
+  "hasta-el-24-12-muestra-generos-del-genero": {
+   "url": "https://inmendoza.com/evento/hasta-el-24-12-muestra-generos-del-genero/",
+   "unsplashQuery": "art exhibition museum"
+  },
+  "cachengueoo-2": {
+   "url": "https://inmendoza.com/evento/cachengueoo-2/",
+   "unsplashQuery": "outdoor music concert"
+  },
+  "planazo-en-el-parque": {
+   "url": "https://inmendoza.com/evento/planazo-en-el-parque/",
+   "unsplashQuery": "outdoor cinema picnic"
+  },
+  "ano-nuevo-en-la-finquita-1920": {
+   "url": "https://inmendoza.com/evento/ano-nuevo-en-la-finquita-1920/",
+   "unsplashQuery": "wine party"
+  },
+  "solomun-en-mendoza": {
+   "url": "https://inmendoza.com/evento/solomun-en-mendoza/",
+   "unsplashQuery": "electronic music concert"
+  },
+  "ano-nuevo-new-rock-club": {
+   "url": "https://inmendoza.com/evento/ano-nuevo-new-rock-club/",
+   "unsplashQuery": "rock night festival"
+  },
+  "open-air-ano-nuevo": {
+   "url": "https://inmendoza.com/evento/open-air-ano-nuevo/",
+   "unsplashQuery": "open air festival"
+  },
+  "alma-x-nye-ve-a-la-pta-fiesta-vol-04": {
+   "url": "https://inmendoza.com/evento/alma-x-nye-ve-a-la-pta-fiesta-vol-04/",
+   "unsplashQuery": "party night club"
+  },
+  "one-day-new-year": {
+   "url": "https://inmendoza.com/evento/one-day-new-year/",
+   "unsplashQuery": "new year party"
+  },
+  "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine": {
+   "url": "https://inmendoza.com/evento/hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine/",
+   "unsplashQuery": "vintage cinema seats"
+  }
+ }
+}
