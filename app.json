@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "MendoGo!",
+    "slug": "soundmeet",
+    "scheme": "mendogo",
+    "version": "1.6.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.mendogo.app",
+      "versionCode": 10,
+      "adaptiveIcon": {
+        "backgroundColor": "#F1F3F9",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.READ_CALENDAR",
+        "android.permission.WRITE_CALENDAR"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "static"
+    },
+    "plugins": [
+      "./plugins/withFastAndroidBuild",
+      "expo-font",
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/brand/splash-logo.png",
+          "imageWidth": 180,
+          "backgroundColor": "#0B0F1A",
+          "dark": {
+            "image": "./assets/brand/splash-logo.png",
+            "backgroundColor": "#0B0F1A"
+          }
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "MendoGo necesita acceso para guardar recitales en tu calendario."
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "e42635ce-6659-4c5a-9ebe-c835535ee306"
+      }
+    }
+  }
+}
