@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T14:10:44.679Z",
+ "generatedAt": "2026-12-28T15:19:10.773Z",
  "events": [
   {
    "id": "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole",
@@ -230,6 +230,50 @@
    "imageUrl": "https://images.unsplash.com/photo-1587920710219-f6f9804dc10d?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8d2luZSUyMHBhcnR5fGVufDF8MXx8fDE3OTg0NjU4NTB8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "ano-nuevo-en-susana-balbo",
+   "title": "Año Nuevo en Susana Balbo",
+   "subtitle": "Cena de Año Nuevo con menú de Flavia Amad",
+   "group": "Gastronomía",
+   "category": "Cena",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "venue": "Susana Balbo Winemaker's House & Spa Suites",
+   "neighborhood": "Chacras de Coria",
+   "address": "Susana Balbo Winemaker's House & Spa Suites, Chacras de Coria",
+   "lineupKind": "people",
+   "artKey": "mesa",
+   "description": "Cena de Año Nuevo en la casa de la enóloga Susana Balbo, con menú de varios pasos creado por la chef Flavia Amad. Inicia a las 21:00 en Chacras de Coria. Reservas al +54 9 2615 70-7097.",
+   "lineup": [
+    "Flavia Amad"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.instagram.com/restaurant.lavida/",
+   "ticketLabel": "Instagram de @restaurant.lavida",
+   "sourceUrl": "https://inmendoza.com/evento/ano-nuevo-en-susana-balbo/",
+   "imageUrl": "https://images.unsplash.com/photo-1601118964938-228a89955311?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bmV3JTIweWVhciUyMGRpbm5lcnxlbnwxfDF8fHwxNzk4NDcxMTUwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "fin-de-ano-en-bali-andino",
+   "title": "Fin de año en Bali Andino",
+   "subtitle": "Noche íntima bajo las estrellas",
+   "group": "Gastronomía",
+   "category": "Cena",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "venue": "Bali Andino",
+   "neighborhood": "Luján de Cuyo",
+   "address": "Bali Andino, Guardia Vieja, Luján de Cuyo",
+   "lineupKind": "people",
+   "artKey": "mesa",
+   "description": "Buffet festivo por estaciones con alternativas vegetarianas y sin TACC, acompañado de vinos de la finca y opciones sin alcohol. A medianoche se brinda y la música al aire libre continúa hasta las 02:00. Los cupos son íntimos y limitados.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/332d66b1/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/fin-de-ano-en-bali-andino/",
+   "imageUrl": "https://images.unsplash.com/photo-1764183297985-34e3e024f68c?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8bmV3JTIweWVhciUyMGRpbm5lcnxlbnwxfDF8fHwxNzk4NDcxMTUwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "one-day-new-year",
    "title": "One Day New Year",
    "subtitle": "Música, baile y energía bajo las estrellas",
@@ -450,6 +494,24 @@
     "En cada sesión se analizan películas como Dolor y gloria, Mujeres al borde de un ataque de nervios, Todo sobre mi madre y Julieta, vinculándolas con textos de autores como Jean Cocteau, Tennessee Williams y Alice Munro.",
     "Para inscribirte, seguí el Instagram de @calamo_y_papiro."
    ]
+  },
+  "ano-nuevo-en-susana-balbo": {
+   "headline": "Cena de Año Nuevo en Susana Balbo",
+   "teaser": "Un menú de varios pasos con sabores de verano y parrilla, creado por Flavia Amad",
+   "body": [
+    "Para recibir el 2027, la casa de la enóloga Susana Balbo ofrece una cena de varios pasos diseñada por la chef de La Vida, Flavia Amad. El menú combina cortes de carne, trucha a la parrilla y postres de frutas, todo maridado con los vinos Susana Balbo Signature.",
+    "La cena arranca a las 21:00 y culmina a la medianoche con mesa dulce y espumante para brindar. Se puede reservar llamando al +54 9 2615 70-7097; los huéspedes del hotel tienen prioridad, pero el público en general también puede asistir.",
+    "El evento se realiza en Susana Balbo Winemaker's House & Spa Suites, en Chacras de Coria. Las entradas se gestionan a través del Instagram de @restaurant.lavida."
+   ]
+  },
+  "fin-de-ano-en-bali-andino": {
+   "headline": "Cena de fin de año en Bali Andino",
+   "teaser": "Una noche bajo las estrellas de Vistalba con buffet y brindis para recibir el nuevo año.",
+   "body": [
+    "El evento propone recibir el nuevo año bajo las estrellas de Vistalba, con un buffet por estaciones que incluye opciones vegetarianas y sin TACC.",
+    "Durante la noche se servirán vinos de la finca y alternativas sin alcohol, y a la medianoche habrá un brindis para dar la bienvenida al 2027.",
+    "La música al aire libre acompañará la celebración hasta las dos de la mañana. La cita es a las 21:00 en Bali Andino, Guardia Vieja, Luján de Cuyo, y las entradas se pueden conseguir en Entradaweb."
+   ]
   }
  },
  "translations": {
@@ -535,6 +597,18 @@
      "category": "Film, Literature",
      "description": "The workshop will take place on Monday, December 28 at 6:00 p.m. at Aristóbula Casa de Arte, Mendoza. The cost is ARS 20,000 per meeting and includes a snack. Sign‑ups are done via Instagram @calamo_y_papiro.",
      "priceNote": "Per session ARS 20,000 · Full cycle ARS 85,000"
+    },
+    "ano-nuevo-en-susana-balbo": {
+     "title": "New Year's Eve at Susana Balbo",
+     "subtitle": "New Year's Eve Dinner with Flavia Amad's menu",
+     "category": "Dinner",
+     "description": "New Year's Eve dinner at the house of winemaker Susana Balbo, featuring a multi‑course menu created by chef Flavia Amad. Starts at 9:00 p.m. in Chacras de Coria. Reservations at +54 9 2615 70-7097."
+    },
+    "fin-de-ano-en-bali-andino": {
+     "title": "New Year's Eve at Bali Andino",
+     "subtitle": "Intimate night under the stars",
+     "category": "Dinner",
+     "description": "Festive buffet by stations with vegetarian and gluten‑free options, accompanied by estate wines and non‑alcoholic choices. At midnight a toast is made and outdoor music continues until 2:00 a.m. The spots are intimate and limited."
     }
    },
    "stories": {
@@ -649,6 +723,24 @@
       "Each session examines films such as *Dolor y gloria*, *Mujeres al borde de un ataque de nervios*, *Todo sobre mi madre*, and *Julieta*, linking them to texts by authors like Jean Cocteau, Tennessee Williams, and Alice Munro.",
       "To register, follow @calamo_y_papiro on Instagram."
      ]
+    },
+    "ano-nuevo-en-susana-balbo": {
+     "headline": "New Year's Eve at Susana Balbo",
+     "teaser": "A multi‑course menu with summer flavors and grill, created by Flavia Amad",
+     "body": [
+      "To welcome 2027, the house of winemaker Susana Balbo offers a multi‑course dinner designed by La Vida chef Flavia Amad. The menu pairs cuts of meat, grilled trout and fruit desserts with Susana Balbo Signature wines.",
+      "The dinner starts at 9:00 p.m. and ends at midnight with a sweet table and sparkling wine to toast. Reservations can be made by calling +54 9 2615 70-7097; hotel guests have priority, but the general public can also attend.",
+      "The event takes place at Susana Balbo Winemaker's House & Spa Suites in Chacras de Coria. Tickets are handled through the Instagram @restaurant.lavida."
+     ]
+    },
+    "fin-de-ano-en-bali-andino": {
+     "headline": "New Year's Eve Dinner at Bali Andino",
+     "teaser": "An evening under Vistalba's stars with buffet and toast to welcome the new year.",
+     "body": [
+      "The event invites you to welcome the new year under Vistalba's stars, with a station‑by‑station buffet that includes vegetarian and gluten‑free options.",
+      "Throughout the night wines from the estate and non‑alcoholic alternatives will be served, and at midnight a toast will welcome 2027.",
+      "Outdoor music will accompany the celebration until two a.m. The appointment is at 9:00 p.m. at Bali Andino, Guardia Vieja, Luján de Cuyo, and tickets can be purchased on Entradaweb."
+     ]
     }
    }
   },
@@ -734,6 +826,18 @@
      "category": "Cinema, Literatura",
      "description": "O workshop acontecerá na segunda‑feira, 28 de dezembro, às 18:00, na Aristóbula Casa de Arte, Mendoza. O custo é ARS 20.000 por encontro e inclui merenda. As inscrições são feitas pelo Instagram @calamo_y_papiro.",
      "priceNote": "Por encontro ARS 20.000 · Ciclo completo ARS 85.000"
+    },
+    "ano-nuevo-en-susana-balbo": {
+     "title": "Ano Novo na Susana Balbo",
+     "subtitle": "Jantar de Ano Novo com o menu da Flavia Amad",
+     "category": "Jantar",
+     "description": "Jantar de Ano Novo na casa da enóloga Susana Balbo, com menu de vários passos criado pela chef Flavia Amad. Inicia às 21:00 em Chacras de Coria. Reservas ao +54 9 2615 70-7097."
+    },
+    "fin-de-ano-en-bali-andino": {
+     "title": "Ano Novo no Bali Andino",
+     "subtitle": "Noite íntima sob as estrelas",
+     "category": "Jantar",
+     "description": "Buffet festivo por estações com opções vegetarianas e sem glúten, acompanhado de vinhos da propriedade e alternativas sem álcool. À meia‑noite há um brinde e a música ao ar livre continua até 02:00. As vagas são íntimas e limitadas."
     }
    },
    "stories": {
@@ -848,6 +952,24 @@
       "Em cada sessão analisam‑se filmes como Dolor y gloria, Mujeres al borde de un ataque de nervios, Todo sobre mi madre e Julieta, vinculando‑os a textos de autores como Jean Cocteau, Tennessee Williams e Alice Munro.",
       "Para se inscrever, siga o Instagram @calamo_y_papiro."
      ]
+    },
+    "ano-nuevo-en-susana-balbo": {
+     "headline": "Jantar de Ano Novo na Susana Balbo",
+     "teaser": "Um menu de vários passos com sabores de verão e grelha, criado por Flavia Amad",
+     "body": [
+      "Para receber 2027, a casa da enóloga Susana Balbo oferece um jantar de vários passos projetado pela chef da La Vida, Flavia Amad. O menu combina cortes de carne, truta grelhada e sobremesas de frutas, tudo harmonizado com os vinhos Susana Balbo Signature.",
+      "O jantar começa às 21:00 e culmina à meia‑noite com mesa doce e espumante para brindar. Pode-se reservar ligando para +54 9 2615 70-7097; hóspedes do hotel têm prioridade, mas o público em geral também pode participar.",
+      "O evento acontece na Susana Balbo Winemaker's House & Spa Suites, em Chacras de Coria. As entradas são gerenciadas através do Instagram @restaurant.lavida."
+     ]
+    },
+    "fin-de-ano-en-bali-andino": {
+     "headline": "Jantar de Ano Novo no Bali Andino",
+     "teaser": "Uma noite sob as estrelas de Vistalba com buffet e brinde para receber o novo ano.",
+     "body": [
+      "O evento propõe receber o novo ano sob as estrelas de Vistalba, com um buffet por estações que inclui opções vegetarianas e sem glúten.",
+      "Durante a noite serão servidos vinhos da propriedade e alternativas sem álcool, e à meia‑noite haverá um brinde para dar as boas‑vindas ao 2027.",
+      "A música ao ar livre acompanhará a celebração até as duas da manhã. O encontro é às 21:00 no Bali Andino, Guardia Vieja, Luján de Cuyo, e as entradas podem ser adquiridas no Entradaweb."
+     ]
     }
    }
   },
@@ -933,6 +1055,18 @@
      "category": "Cinéma, Littérature",
      "description": "L’atelier aura lieu le lundi 28 décembre à 18h00 à Aristóbula Casa de Arte, Mendoza. Le tarif est de 20 000 ARS par rencontre et comprend une collation. Les inscriptions se font via Instagram @calamo_y_papiro.",
      "priceNote": "Par session 20 000 ARS · Cycle complet 85 000 ARS"
+    },
+    "ano-nuevo-en-susana-balbo": {
+     "title": "Nouvel An chez Susana Balbo",
+     "subtitle": "Dîner du Nouvel An avec le menu de Flavia Amad",
+     "category": "Dîner",
+     "description": "Dîner du Nouvel An dans la maison de la vigneronne Susana Balbo, avec un menu de plusieurs plats créé par la chef Flavia Amad. Commence à 21h00 à Chacras de Coria. Réservations au +54 9 2615 70-7097."
+    },
+    "fin-de-ano-en-bali-andino": {
+     "title": "Nouvel An à Bali Andino",
+     "subtitle": "Nuit intime sous les étoiles",
+     "category": "Dîner",
+     "description": "Buffet festif par stations avec options végétariennes et sans gluten, accompagné de vins de la propriété et d’alternatives sans alcool. À minuit, un toast est offert et la musique en plein air continue jusqu’à 02h00. Les places sont intimes et limitées."
     }
    },
    "stories": {
@@ -1047,6 +1181,24 @@
       "Chaque séance analyse des films tels que Dolor y gloria, Mujeres al borde de un ataque de nervios, Todo sobre mi madre et Julieta, les liant à des textes d’auteurs comme Jean Cocteau, Tennessee Williams et Alice Munro.",
       "Pour vous inscrire, suivez @calamo_y_papiro sur Instagram."
      ]
+    },
+    "ano-nuevo-en-susana-balbo": {
+     "headline": "Dîner du Nouvel An chez Susana Balbo",
+     "teaser": "Un menu de plusieurs plats aux saveurs estivales et grillades, créé par Flavia Amad",
+     "body": [
+      "Pour accueillir 2027, la maison de la vigneronne Susana Balbo propose un dîner de plusieurs plats conçu par la chef de La Vida, Flavia Amad. Le menu associe des coupes de viande, du truite grillée et des desserts aux fruits, le tout accompagné des vins Susana Balbo Signature.",
+      "Le dîner commence à 21h00 et se termine à minuit avec une table sucrée et un champagne pour porter un toast. Les réservations se font au +54 9 2615 70-7097 ; les clients de l’hôtel ont la priorité, mais le grand public peut également y assister.",
+      "L’événement se déroule à Susana Balbo Winemaker's House & Spa Suites, à Chacras de Coria. Les billets sont gérés via le compte Instagram @restaurant.lavida."
+     ]
+    },
+    "fin-de-ano-en-bali-andino": {
+     "headline": "Dîner du Nouvel An à Bali Andino",
+     "teaser": "Une soirée sous les étoiles de Vistalba avec buffet et toast pour accueillir la nouvelle année.",
+     "body": [
+      "L’événement propose de recevoir la nouvelle année sous les étoiles de Vistalba, avec un buffet par stations incluant des options végétariennes et sans gluten.",
+      "Tout au long de la soirée, des vins de la propriété et des alternatives sans alcool seront servis, et à minuit un toast accueillera le 2027.",
+      "La musique en plein air accompagnera la célébration jusqu’à deux heures du matin. Le rendez‑vous est à 21h00 à Bali Andino, Guardia Vieja, Luján de Cuyo, et les billets peuvent être obtenus sur Entradaweb."
+     ]
     }
    }
   }
@@ -1103,6 +1255,14 @@
   "hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine": {
    "url": "https://inmendoza.com/evento/hasta-diciembre-taller-pedro-almodovar-cruces-entre-la-literatura-y-el-cine/",
    "unsplashQuery": "vintage cinema seats"
+  },
+  "ano-nuevo-en-susana-balbo": {
+   "url": "https://inmendoza.com/evento/ano-nuevo-en-susana-balbo/",
+   "unsplashQuery": "new year dinner"
+  },
+  "fin-de-ano-en-bali-andino": {
+   "url": "https://inmendoza.com/evento/fin-de-ano-en-bali-andino/",
+   "unsplashQuery": "new year dinner"
   }
  }
 }
