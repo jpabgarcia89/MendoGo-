@@ -1,0 +1,44 @@
+name: Actualizar eventos
+
+on:
+  schedule:
+    - cron: '0 11 * * *' # 08:00 en Mendoza
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-events
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+
+      - name: Leer inMendoza y redactar los eventos nuevos
+        run: node scripts/sync-inmendoza.mjs
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+
+      # Aunque algún evento haya fallado, se guardan los que salieron bien.
+      - name: Guardar el catálogo si cambió
+        if: ${{ !cancelled() }}
+        run: |
+          git add public/catalog.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar catálogo de eventos"
+          git pull --rebase
+          git push
