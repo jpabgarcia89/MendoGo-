@@ -507,12 +507,24 @@ async function review({ event, story }, page, key) {
   }
 }
 
+// Corta en punto seguido de espacio y mayúscula: no parte "Av. España" si sigue un número o minúscula.
+const sentencesOf = (value) => value.split(/(?<=[.!?…]["”»)]?)\s+(?=[A-ZÁÉÍÓÚÑ¿¡"“«])/);
+
+/** Oraciones que mandan a comprar entradas cuando la publicación no las nombra ni lleva a una boletería. */
+export function findFalseTickets({ event, story }, page) {
+  const host = page.ticketUrl && new URL(page.ticketUrl).hostname.replace(/^www\./, '');
+  if (TICKET_SITES[host] || /\b(entradas?|tickets?|boletos?)\b/i.test(`${page.excerpt}\n${page.body}`)) return [];
+  return [event.subtitle, event.description, story.headline, story.teaser, ...story.body]
+    .flatMap(sentencesOf)
+    .filter((sentence) => /\b(entradas|tickets?|boletos?)\b/i.test(sentence))
+    .map((fragmento) => ({ fragmento, motivo: 'la publicación no habla de entradas' }));
+}
+
 /** Saca las oraciones que contienen un fragmento marcado. null si queda sin título, bajada o cuerpo. */
 export function removeUnsupported(draft, errors) {
   const fragments = errors.map((error) => words(error.fragmento).join(' ')).filter(Boolean);
   const flagged = (value) => fragments.some((fragment) => ` ${words(value).join(' ')} `.includes(` ${fragment} `));
-  // Corta en punto seguido de espacio y mayúscula: no parte "Av. España" si sigue un número o minúscula.
-  const clean = (value) => value.split(/(?<=[.!?…]["”»)]?)\s+(?=[A-ZÁÉÍÓÚÑ¿¡"“«])/).filter((sentence) => !flagged(sentence)).join(' ');
+  const clean = (value) => sentencesOf(value).filter((sentence) => !flagged(sentence)).join(' ');
   const event = { ...draft.event, description: clean(draft.event.description) };
   const story = { ...draft.story, body: draft.story.body.map(clean).filter(Boolean) };
   if (event.price?.note && flagged(event.price.note)) event.price = { ...event.price, note: null };
@@ -529,7 +541,7 @@ async function writeSpanish(page, key) {
     const { data: draft, problems } = await askJson(Draft, WRITER, SYSTEM, publication(page) + feedback, key);
     if (draft) problems.push(...findProblems(draft, page));
     if (!problems.length) {
-      const errors = await review(draft, page, key);
+      const errors = [...findFalseTickets(draft, page), ...(await review(draft, page, key))];
       if (!errors.length) return draft;
       if (attempt > 1) {
         const pruned = removeUnsupported(draft, errors);

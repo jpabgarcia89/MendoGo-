@@ -20,6 +20,7 @@ Cada APK nuevo lleva un número de versión (`version` en `app.json`, se ve en A
 | 1.0.0 | 1 | Primera versión (SoundMeet). |
 | 1.1.0 | 2 | Nombre MendoGo!, mapa con respaldo, links de Spotify al artista/tema, zoom de Tendencia, carrusel superpuesto con sombra, barra inferior más baja, Eventos con grupos y filtro por fecha (calendario emergente), encabezado sin píldoras. |
 | 1.6.0 | 10 | Logo nuevo (M de dos picos con nieve y el punto del "!" bajo la pata derecha) en el ícono, con fondo de vidrio esmerilado, en el splash y en la app; intro con el logo en grande; tutorial de bienvenida de 4 pasos (se ve una vez y se puede saltar); temas de color por tipo de evento (fiesta, bodegas, familia) en etiquetas, botones, resplandor del carrusel y fondo; carrusel con inercia (avanza varias cards de un gesto); links de Spotify directo al artista. |
+| 1.7.0 | 11 | Eventos actualizados todos los días desde GitHub (agenda de inMendoza), guardados para usar sin conexión; sólo se ven los que no terminaron; el inicio muestra los 15 más próximos; ilustración de respaldo mientras carga la foto. |
 
 ## Compilar el APK
 
@@ -93,7 +94,7 @@ Los eventos se van a administrar desde la web (la opción "Administrar eventos" 
 - **En la app** (`src/hooks/useCatalog.ts`): `REMOTE_CATALOG_URL` tiene la dirección Raw del archivo; si cambia, hay que compilar otro APK. El repositorio tiene que ser público. Al abrir usa el último catálogo guardado y descarga el nuevo; sin internet sigue con el guardado y, si nunca hubo uno, con `src/data/`.
 - **Qué hace**: saca los eventos que terminaron o ya no están en inMendoza, actualiza las fechas del resto y redacta los nuevos. No vuelve a redactar uno que ya está: para rehacerlo, borralo de `events` en el JSON.
 - **Tres modelos de Groq**: uno redacta en español, otro compara cada texto con la publicación y marca lo que no tiene respaldo, y el tercero traduce lo aprobado. Se cambian al principio de `scripts/sync-inmendoza.mjs`.
-- **Controles**: fechas y links salen de la página, no de la IA. Si el texto tiene un monto, horario o número que no figura en la publicación, dice que es gratis sin que lo diga, habla de una inauguración que ya pasó, o copia 12 palabras seguidas, se rehace hasta dos veces. Desde la segunda versión, las oraciones que siguen sin respaldo se borran. Si el problema persiste, el evento no se publica y se reintenta en la próxima corrida. Puede haber otros errores: conviene mirar los textos nuevos.
+- **Controles**: fechas y links salen de la página, no de la IA. Si el texto tiene un monto, horario o número que no figura en la publicación, dice que es gratis sin que lo diga, habla de una inauguración que ya pasó, o copia 12 palabras seguidas, se rehace hasta dos veces. Desde la segunda versión, las oraciones que siguen sin respaldo, o que mandan a comprar entradas que la publicación no nombra, se borran. Si el problema persiste, el evento no se publica y se reintenta en la próxima corrida. Puede haber otros errores: conviene mirar los textos nuevos.
 - **Límite de Groq**: con el plan gratuito puede no alcanzar para todos los eventos en un día. Guarda lo hecho y sigue en la próxima corrida.
 - `scripts/export-initial-catalog.mjs` pasó los datos de `src/data/` al primer catálogo. Es de un solo uso.
 

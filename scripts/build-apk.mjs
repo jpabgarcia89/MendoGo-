@@ -129,7 +129,8 @@ step(dev ? 'Compilo el APK de desarrollo (debug, arm64)' : allArchs ? 'Compilo e
 const gradleArgs = [dev ? 'assembleDebug' : 'assembleRelease'];
 if (dev && !allArchs) gradleArgs.push('-PreactNativeArchitectures=arm64-v8a');
 if (allArchs) gradleArgs.push('-PreactNativeArchitectures=armeabi-v7a,arm64-v8a,x86,x86_64');
-run(isWindows ? 'gradlew.bat' : './gradlew', gradleArgs, androidDir, env);
+// Con ".\": algunas terminales no buscan programas en la carpeta actual.
+run(isWindows ? '.\\gradlew.bat' : './gradlew', gradleArgs, androidDir, env);
 
 // 6. Copia el APK con el número de versión en el nombre, en la carpeta de arriba del proyecto original.
 const variant = dev ? 'debug' : 'release';
