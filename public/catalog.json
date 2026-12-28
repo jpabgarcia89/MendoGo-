@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-28T15:19:10.773Z",
+ "generatedAt": "2026-12-28T20:52:52.168Z",
  "events": [
   {
    "id": "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole",
@@ -165,6 +165,30 @@
    "imageUrl": "https://images.unsplash.com/photo-1758380742154-44738eb92832?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8YXJ0JTIwZXhoaWJpdGlvbiUyMG11c2V1bXxlbnwxfDF8fHwxNzk4NDY1ODQ3fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "alta-fidelidad-edicion-verano",
+   "title": "Alta fidelidad Edición Verano – Soda Stereo y Virus",
+   "subtitle": "Escucha discos de Soda Stereo y Virus",
+   "group": "Música",
+   "category": "Rock",
+   "date": "2026-12-29",
+   "time": "20:00",
+   "venue": "Isla del Parque General San Martín",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "Isla del Parque General San Martín, Ciudad de Mendoza",
+   "artKey": "escenario",
+   "description": "El martes 29 de diciembre a las 20:00 se reproducirán los álbumes “Doble vida” de Soda Stereo y “Locura” de Virus en la isla del lago del Parque General San Martín. La entrada es gratuita y se sugiere llevar repelente, silla o reposera.",
+   "lineup": [
+    "Soda Stereo",
+    "Virus"
+   ],
+   "tiers": [],
+   "free": true,
+   "ticketUrl": "https://www.instagram.com/cultura.mendoza/",
+   "ticketLabel": "Instagram de cultura.mendoza",
+   "sourceUrl": "https://inmendoza.com/evento/alta-fidelidad-edicion-verano/",
+   "imageUrl": "https://images.unsplash.com/photo-1616714109948-c74fe5029a4d?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8dmlueWwlMjBsaXN0ZW5pbmclMjBldmVudHxlbnwxfDF8fHwxNzk4NDkxMTcwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "cachengueoo-2",
    "title": "Cachengueoo – Néstor en Bloque",
    "subtitle": "Néstor en Bloque en Cachengueoo",
@@ -207,6 +231,54 @@
    "ticketLabel": "Entradaweb",
    "sourceUrl": "https://inmendoza.com/evento/planazo-en-el-parque/",
    "imageUrl": "https://images.unsplash.com/photo-1593034509785-5b17ba49f683?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMGNpbmVtYSUyMHBpY25pY3xlbnwxfDF8fHwxNzk4NDY1ODQ5fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "pez-de-montana",
+   "title": "Pop Un Pez de Montaña x Oso’s",
+   "subtitle": "Noche de gastronomía y DJ",
+   "group": "Gastronomía",
+   "category": "Gastro",
+   "date": "2026-12-30",
+   "time": "22:00",
+   "venue": "Pez de Montaña",
+   "neighborhood": "La Consulta",
+   "address": "Coronel Sasso y Sixto Videla, La Consulta",
+   "artKey": "mesa",
+   "description": "Una noche de gastronomía en Pez de Montaña con DJ Lucas G y B2B de Rodrigo Berrios, a partir de las 22:00 del 30 de diciembre. Se ofrecerán promociones y coctelería en el jardín del Valle de Uco.",
+   "lineup": [
+    "DJ Lucas G",
+    "Rodrigo Berrios"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.instagram.com/pezdemontana_/",
+   "ticketLabel": "Instagram de Pez de Montaña",
+   "sourceUrl": "https://inmendoza.com/evento/pez-de-montana/",
+   "imageUrl": "https://images.unsplash.com/photo-1788442330682-da5d8774d3ab?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8Zm9vZCUyMG11c2ljJTIwZ2FyZGVufGVufDF8MXx8fDE3OTg0OTExNzB8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "ano-nuevo-en-esqueje",
+   "title": "Año Nuevo en Esqueje",
+   "subtitle": "Cena de fin de año en Esqueje",
+   "group": "Gastronomía",
+   "category": "Cena",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "venue": "Álamo Market Place",
+   "neighborhood": "Luján de Cuyo",
+   "address": "Mariano Boedo y Acceso Sur, Chacras de Coria, Luján de Cuyo, Mendoza",
+   "lineupKind": "people",
+   "artKey": "mesa",
+   "description": "Cena especial de fin de año con platos para compartir y una mesa dulce, a partir de las 20:00 en Álamo Market Place, Luján de Cuyo.",
+   "lineup": [],
+   "tiers": [],
+   "price": {
+    "amount": 195000,
+    "note": "Adultos $195.000 · Niños $95.000"
+   },
+   "ticketUrl": "https://www.instagram.com/esquejemendoza/",
+   "ticketLabel": "Instagram de Esqueje",
+   "sourceUrl": "https://inmendoza.com/evento/ano-nuevo-en-esqueje/",
+   "imageUrl": "https://images.unsplash.com/photo-1605984591610-f9939dc688a9?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8M3x8bmV3JTIweWVhciUyMGRpbm5lcnxlbnwxfDF8fHwxNzk4NDcxMTUwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "ano-nuevo-en-la-finquita-1920",
@@ -294,6 +366,26 @@
    "imageUrl": "https://images.unsplash.com/photo-1573690706484-86f444f0b940?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bmV3JTIweWVhciUyMHBhcnR5fGVufDF8MXx8fDE3OTg0NjU4NTJ8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "la-wan",
+   "title": "La Wan – Holis 2027!",
+   "subtitle": "Fiesta de año nuevo con DJ y show en vivo",
+   "group": "Música",
+   "category": "Electrónica",
+   "date": "2026-12-31",
+   "time": "23:54",
+   "venue": "25 de Mayo 318",
+   "neighborhood": "Dorrego, Ciudad de Mendoza",
+   "address": "25 de Mayo 318, Dorrego",
+   "artKey": "club",
+   "description": "La Wan celebra el año nuevo el 31 de diciembre a las 23:54 en Dorrego. La fiesta incluye DJ's y un show en vivo. Las entradas se compran en Passline.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.passline.com/eventos/la-wan-holis-2027",
+   "ticketLabel": "Passline",
+   "sourceUrl": "https://inmendoza.com/evento/la-wan/",
+   "imageUrl": "https://images.unsplash.com/photo-1535379665706-aea78de84a41?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8bmV3JTIweWVhciUyMHBhcnR5fGVufDF8MXx8fDE3OTg0OTExNzF8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "solomun-en-mendoza",
    "title": "Solomun en Mendoza",
    "subtitle": "Solomun en el Teatro Griego",
@@ -341,6 +433,27 @@
    "imageUrl": "https://images.unsplash.com/photo-1687511844598-165c1fc387cc?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8cGFydHklMjBuaWdodCUyMGNsdWJ8ZW58MXwxfHx8MTc5ODQ2NTg1NHww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "ano-nuevo-en-coqui",
+   "title": "Año Nuevo en Coqui",
+   "subtitle": "Fiesta de Año Nuevo en Coqui",
+   "group": "Música",
+   "category": "Fiesta",
+   "date": "2026-12-31",
+   "time": "23:59",
+   "venue": "Coquimbito Night Club",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "Carril Rodriguez Peña, Arturo González, Ciudad de Mendoza",
+   "lineupKind": "people",
+   "artKey": "club",
+   "description": "El 31 de diciembre a las 23:59 se recibe el 2027 con una gran fiesta en Coquimbito Night Club. Las entradas se gestionan a través de Entradaweb.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/134e16fa/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/ano-nuevo-en-coqui/",
+   "imageUrl": "https://images.unsplash.com/photo-1517263904808-5dc91e3e7044?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8M3x8bmV3JTIweWVhciUyMHBhcnR5fGVufDF8MXx8fDE3OTg0OTExNzF8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "ano-nuevo-new-rock-club",
    "title": "Año Nuevo New Rock Club",
    "subtitle": "Fiesta bajo las estrellas",
@@ -380,6 +493,53 @@
    "ticketLabel": "Venti",
    "sourceUrl": "https://inmendoza.com/evento/open-air-ano-nuevo/",
    "imageUrl": "https://images.unsplash.com/photo-1558355336-905c78a2fae6?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8b3BlbiUyMGFpciUyMGZlc3RpdmFsfGVufDF8MXx8fDE3OTg0NjU4NTV8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "nye-2027-white-edition",
+   "title": "NYE 2027 – White Edition",
+   "subtitle": "Despedí el 2026 y recibí el 2027 al aire libre",
+   "group": "Música",
+   "category": "Fiesta",
+   "date": "2027-01-01",
+   "time": "01:00",
+   "venue": "El Roble Wake Complex",
+   "neighborhood": "Maipú",
+   "address": "Julio Argentino Roca 2787-3767, Coquimbito, Maipú",
+   "lineupKind": "people",
+   "artKey": "club",
+   "description": "La fiesta de Año Nuevo se realizará el 31 de diciembre en la playita del El Roble Wake Complex, a la 01:00. Podés elegir entre cena y baile o solo baile, todo bajo el tema blanco.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://venti.live/evento/nye-2027-white-edition",
+   "ticketLabel": "Venti",
+   "sourceUrl": "https://inmendoza.com/evento/nye-2027-white-edition/",
+   "imageUrl": "https://images.unsplash.com/photo-1609421141185-8a4f37a5d063?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8NHx8bmV3JTIweWVhciUyMHBhcnR5fGVufDF8MXx8fDE3OTg0OTExNzF8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia",
+   "title": "Año Nuevo Brutal en Bodega Bianchi – Brigado Crew y AKA Delicia",
+   "subtitle": "Fiesta de Año Nuevo en Bodega Bianchi",
+   "group": "Música",
+   "category": "Electrónica",
+   "date": "2027-01-01",
+   "time": "01:31",
+   "venue": "Bodega Bianchi",
+   "neighborhood": "San Rafael",
+   "address": "Bodega Bianchi, San Rafael",
+   "artKey": "club",
+   "description": "Fiesta de Año Nuevo en Bodega Bianchi con dos pistas de electrónica y cachengue. Encabezan Brigado Crew y AKA Delicia, y abren Roman, Alex Videla y Julián Giménez.",
+   "lineup": [
+    "Brigado Crew",
+    "AKA Delicia",
+    "Roman",
+    "Alex Videla",
+    "Julián Giménez"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.tickean.com/eventos/ano-nuevo-brutal-bodega-bianchi",
+   "ticketLabel": "Tickean",
+   "sourceUrl": "https://inmendoza.com/evento/ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia/",
+   "imageUrl": "https://images.unsplash.com/photo-1630395822970-acd6a691d97e?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8ZWxlY3Ryb25pYyUyMHBhcnR5fGVufDF8MXx8fDE3OTg0OTExNzJ8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   }
  ],
  "stories": {
@@ -512,6 +672,67 @@
     "Durante la noche se servirán vinos de la finca y alternativas sin alcohol, y a la medianoche habrá un brindis para dar la bienvenida al 2027.",
     "La música al aire libre acompañará la celebración hasta las dos de la mañana. La cita es a las 21:00 en Bali Andino, Guardia Vieja, Luján de Cuyo, y las entradas se pueden conseguir en Entradaweb."
    ]
+  },
+  "alta-fidelidad-edicion-verano": {
+   "headline": "Una noche de discos icónicos en la isla",
+   "teaser": "Se escuchan los álbumes “Doble vida” y “Locura” con sonido de alta fidelidad.",
+   "body": [
+    "Alta fidelidad edición verano propone una escucha atenta de dos discos fundamentales de la música argentina, reproducidos con equipo de primer nivel para una calidad óptima.",
+    "Se invita al público a silenciar los celulares y a llevar repelente, silla o reposera; antes de la reproducción habrá una breve charla que contextualiza cada álbum.",
+    "El evento se realiza el martes 29 de diciembre a las 20:00 en la Isla del Parque General San Martín, Ciudad de Mendoza. La entrada es gratuita y para consultar entradas se dirige al Instagram de cultura.mendoza."
+   ]
+  },
+  "pez-de-montana": {
+   "headline": "Gastro y música en Pez de Montaña",
+   "teaser": "Una noche de comida, cocteles y DJ en el jardín de La Consulta.",
+   "body": [
+    "Las marcas Pez de Montaña y Oso’s se unen para ofrecer una velada gastronómica en el Valle de Uco, con opciones de comida y coctelería.",
+    "El ambiente se acompañará con la música de DJ Lucas G y un B2B de Rodrigo Berrios, que pondrán ritmo al jardín.",
+    "El encuentro es el 30 de diciembre a las 22:00 en Pez de Montaña, en la intersección de Coronel Sasso y Sixto Videla, La Consulta."
+   ]
+  },
+  "ano-nuevo-en-esqueje": {
+   "headline": "Cena de Año Nuevo en Esqueje",
+   "teaser": "El restaurante de Narda Lepes y Juli Caruso propone una cena especial para recibir el 2027.",
+   "body": [
+    "El 31 de diciembre el local abrirá su espacio para una noche de celebración con una mesa de platos para compartir y opciones a elección. Se sirven clásicos de fin de año como vitel toné, langostinos, lengua a la vinagreta y matambre, además de tres platos principales entre porchetta, trucha y gnudis de ricota. Los niños pueden elegir entre spaghettis con albóndigas o milanesitas.",
+    "Para el postre hay una mesa dulce con cerezas merengadas, galette de frutas, mousse, pavlova y más, acompañada de espumantes Saint Felicien Nature, D.V.",
+    "El evento es el 31 de diciembre a las 20:00 en Álamo Market Place (Mariano Boedo y Acceso Sur, Chacras de Coria, Luján de Cuyo)."
+   ]
+  },
+  "ano-nuevo-en-coqui": {
+   "headline": "Despedí el año con música en Coqui",
+   "teaser": "Una noche de fiesta para recibir el 2027 en el Coquimbito Night Club.",
+   "body": [
+    "El evento se lleva a cabo en Coquimbito Night Club, ubicado en Carril Rodriguez Peña y Arturo González, a partir de las 23:59 del 31 de diciembre."
+   ]
+  },
+  "la-wan": {
+   "headline": "Baile sin límites para 2027",
+   "teaser": "La Wan invita a celebrar el año nuevo con música y energía.",
+   "body": [
+    "La Wan organiza una mega fiesta el 31 de diciembre para recibir el 2027. La noche arranca a las 23:54 en la calle 25 de Mayo 318, Dorrego.",
+    "El programa incluye DJ's y un show en vivo, pensado para bailar libremente y sin prejuicios.",
+    "Las entradas se adquieren en Passline a través del enlace indicado."
+   ]
+  },
+  "nye-2027-white-edition": {
+   "headline": "Celebrá el año nuevo en la playita de Mendoza",
+   "teaser": "Una noche blanca con cena, baile y buena energía",
+   "body": [
+    "El 31 de diciembre la zona de Coquimbito se viste de blanco para despedir el 2026 y recibir el 2027 al aire libre, con la arena bajo los pies y una vibra especial.",
+    "Se propone vivir la noche de dos formas: una combinación de cena y baile, o solo baile, siempre con la música y la energía que marca la edición White.",
+    "El evento arranca a la 01:00 en el El Roble Wake Complex (Julio Argentino Roca 2787-3767, Coquimbito, Maipú). Las entradas están disponibles a través de Venti."
+   ]
+  },
+  "ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia": {
+   "headline": "Año Nuevo con electrónica y cachengue en San Rafael",
+   "teaser": "Dos pistas, Brigado Crew y AKA Delicia, y apertura de talento local",
+   "body": [
+    "Se arma una fiesta de Año Nuevo en Bodega Bianchi con dos pistas que alternan electrónica y cachengue.",
+    "Encabezan la noche Brigado Crew y AKA Delicia, mientras Roman, Alex Videla y Julián Giménez abren ambas pistas con música local.",
+    "El evento es el 1 de enero a la 01:31 en Bodega Bianchi, San Rafael; las entradas se adquieren en Tickean."
+   ]
   }
  },
  "translations": {
@@ -609,6 +830,47 @@
      "subtitle": "Intimate night under the stars",
      "category": "Dinner",
      "description": "Festive buffet by stations with vegetarian and gluten‑free options, accompanied by estate wines and non‑alcoholic choices. At midnight a toast is made and outdoor music continues until 2:00 a.m. The spots are intimate and limited."
+    },
+    "alta-fidelidad-edicion-verano": {
+     "title": "High Fidelity Summer Edition – Soda Stereo and Virus",
+     "subtitle": "Listen to Soda Stereo and Virus albums",
+     "category": "Rock",
+     "description": "On Tuesday, December 29 at 8:00 p.m., the albums “Doble vida” by Soda Stereo and “Locura” by Virus will be played on the island of the lake at Parque General San Martín. Admission is free, and it is recommended to bring insect repellent, a chair or a folding seat."
+    },
+    "pez-de-montana": {
+     "subtitle": "Night of gastronomy and DJ",
+     "category": "Gastro",
+     "description": "A night of gastronomy at Pez de Montaña with DJ Lucas G and a B2B from Rodrigo Berrios, starting at 10:00 p.m. on December 30. Promotions and cocktails will be offered in the Valle de Uco garden."
+    },
+    "ano-nuevo-en-esqueje": {
+     "title": "New Year's Eve in Esqueje",
+     "subtitle": "New Year's Eve dinner in Esqueje",
+     "category": "Dinner",
+     "description": "Special New Year's Eve dinner with shared dishes and a dessert table, starting at 8:00 p.m. at Álamo Market Place, Luján de Cuyo.",
+     "priceNote": "Adults ARS 195,000 · Children ARS 95,000"
+    },
+    "ano-nuevo-en-coqui": {
+     "title": "New Year's Eve in Coqui",
+     "subtitle": "New Year's Eve Party in Coqui",
+     "category": "Party",
+     "description": "On December 31 at 11:59 p.m., the 2027 is welcomed with a big celebration at Coquimbito Night Club. Tickets are managed through Entradaweb."
+    },
+    "la-wan": {
+     "subtitle": "New Year's Eve party with DJ and live show",
+     "category": "Electronic",
+     "description": "La Wan celebrates the new year on December 31 at 23:54 in Dorrego. The party features DJs and a live show. Tickets are sold at Passline."
+    },
+    "nye-2027-white-edition": {
+     "subtitle": "Say goodbye to 2026 and welcome 2027 outdoors",
+     "category": "Party",
+     "description": "The New Year’s celebration will take place on December 31 at the beach of El Roble Wake Complex, starting at 01:00. You can choose between dinner and dance or just dance, all under a white theme."
+    },
+    "ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia": {
+     "title": "Brutal New Year's at Bianchi Winery – Brigado Crew and AKA Delicia",
+     "subtitle": "New Year's Party at Bianchi Winery",
+     "category": "Electronic",
+     "description": "New Year's party at Bianchi Winery featuring two electronic dance floors and a lively vibe. Headliners Brigado Crew and AKA Delicia open the night, with Roman, Alex Videla, and Julián Giménez kicking things off.",
+     "venue": "Bianchi Winery"
     }
    },
    "stories": {
@@ -741,6 +1003,67 @@
       "Throughout the night wines from the estate and non‑alcoholic alternatives will be served, and at midnight a toast will welcome 2027.",
       "Outdoor music will accompany the celebration until two a.m. The appointment is at 9:00 p.m. at Bali Andino, Guardia Vieja, Luján de Cuyo, and tickets can be purchased on Entradaweb."
      ]
+    },
+    "alta-fidelidad-edicion-verano": {
+     "headline": "An evening of iconic records on the island",
+     "teaser": "The albums “Doble vida” and “Locura” are heard with high‑fidelity sound.",
+     "body": [
+      "High Fidelity Summer Edition offers a careful listening of two foundational albums of Argentine music, played with top‑class equipment for optimal quality.",
+      "Attendees are invited to silence their phones and bring insect repellent, a chair or a folding seat; before the playback there will be a brief talk that contextualizes each album.",
+      "The event takes place on Tuesday, December 29 at 8:00 p.m. on the island of the lake at Parque General San Martín, Ciudad de Mendoza. Admission is free, and to check tickets, visit the Instagram account @cultura.mendoza."
+     ]
+    },
+    "pez-de-montana": {
+     "headline": "Gastro and music at Pez de Montaña",
+     "teaser": "A night of food, cocktails and DJ in La Consulta’s garden.",
+     "body": [
+      "The brands Pez de Montaña and Oso’s join forces to offer a gastronomic evening in the Valle de Uco, with food and cocktail options.",
+      "The atmosphere will be accompanied by DJ Lucas G and a B2B from Rodrigo Berrios, who will set the rhythm in the garden.",
+      "The event takes place on December 30 at 10:00 p.m. at Pez de Montaña, on the corner of Coronel Sasso and Sixto Videla, La Consulta."
+     ]
+    },
+    "ano-nuevo-en-esqueje": {
+     "headline": "New Year's Eve Dinner in Esqueje",
+     "teaser": "The restaurant of Narda Lepes and Juli Caruso offers a special dinner to welcome 2027.",
+     "body": [
+      "On December 31 the venue will open its space for a night of celebration featuring a shared dishes table and a selection of options. Classic New Year's dishes such as vitel toné, shrimp, tongue in vinaigrette and matambre are served, along with three main courses among porchetta, trout and ricotta gnudis. Children can choose between spaghetti with meatballs or milanesitas.",
+      "For dessert there is a sweet table with meringued cherries, fruit galette, mousse, pavlova and more, accompanied by Saint Felicien Nature sparkling wines, D.V.",
+      "The event takes place on December 31 at 8:00 p.m. at Álamo Market Place (Mariano Boedo and Acceso Sur, Chacras de Coria, Luján de Cuyo)."
+     ]
+    },
+    "ano-nuevo-en-coqui": {
+     "headline": "I said goodbye to the year with music in Coqui",
+     "teaser": "A night of partying to welcome 2027 at Coquimbito Night Club.",
+     "body": [
+      "The event takes place at Coquimbito Night Club, located on Carril Rodriguez Peña and Arturo González, starting at 11:59 p.m. on December 31."
+     ]
+    },
+    "la-wan": {
+     "headline": "Unlimited dancing for 2027",
+     "teaser": "La Wan invites you to celebrate the new year with music and energy.",
+     "body": [
+      "La Wan is hosting a mega party on December 31 to welcome 2027. The night starts at 23:54 at 25 de Mayo 318, Dorrego.",
+      "The program includes DJs and a live show, designed for free and judgment‑free dancing.",
+      "Tickets can be purchased at Passline via the provided link."
+     ]
+    },
+    "nye-2027-white-edition": {
+     "headline": "Celebrate the New Year on Mendoza’s beach",
+     "teaser": "A white night with dinner, dancing and good vibes",
+     "body": [
+      "On December 31 the Coquimbito area will be dressed in white to say goodbye to 2026 and welcome 2027 outdoors, with sand underfoot and a special vibe.",
+      "The night can be experienced in two ways: a dinner-and-dance combo or just dancing, always with the music and energy that defines the White Edition.",
+      "The event starts at 01:00 at El Roble Wake Complex (Julio Argentino Roca 2787-3767, Coquimbito, Maipú). Tickets are available through Venti."
+     ]
+    },
+    "ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia": {
+     "headline": "New Year's with Electronic Beats and Vibes in San Rafael",
+     "teaser": "Two dance floors, Brigado Crew and AKA Delicia, plus a local talent opening act",
+     "body": [
+      "A New Year's celebration is set to erupt at Bianchi Winery, offering two dance floors that switch between electronic music and a vibrant atmosphere.",
+      "The night is led by Brigado Crew and AKA Delicia, while Roman, Alex Videla, and Julián Giménez open both floors with local tunes.",
+      "The event takes place on January 1 at 01:31 at Bianchi Winery, San Rafael; tickets are available on Tickean."
+     ]
     }
    }
   },
@@ -838,6 +1161,47 @@
      "subtitle": "Noite íntima sob as estrelas",
      "category": "Jantar",
      "description": "Buffet festivo por estações com opções vegetarianas e sem glúten, acompanhado de vinhos da propriedade e alternativas sem álcool. À meia‑noite há um brinde e a música ao ar livre continua até 02:00. As vagas são íntimas e limitadas."
+    },
+    "alta-fidelidad-edicion-verano": {
+     "title": "Alta Fidelidade Edição Verão – Soda Stereo e Virus",
+     "subtitle": "Ouça os discos de Soda Stereo e Virus",
+     "category": "Rock",
+     "description": "Na terça-feira, 29 de dezembro, às 20h, serão reproduzidos os álbuns “Doble vida” de Soda Stereo e “Locura” de Virus na ilha do lago do Parque General San Martín. A entrada é gratuita e recomenda‑se levar repelente, cadeira ou deitar."
+    },
+    "pez-de-montana": {
+     "subtitle": "Noite de gastronomia e DJ",
+     "category": "Gastro",
+     "description": "Uma noite de gastronomia no Pez de Montaña com DJ Lucas G e B2B de Rodrigo Berrios, a partir das 22:00 do dia 30 de dezembro. Promoções e coquetéis serão oferecidos no jardim do Valle de Uco."
+    },
+    "ano-nuevo-en-esqueje": {
+     "title": "Ano Novo em Esqueje",
+     "subtitle": "Jantar de Ano Novo em Esqueje",
+     "category": "Jantar",
+     "description": "Jantar especial de fim de ano com pratos para compartilhar e uma mesa doce, a partir das 20:00 no Álamo Market Place, Luján de Cuyo.",
+     "priceNote": "Adultos ARS 195.000 · Crianças ARS 95.000"
+    },
+    "ano-nuevo-en-coqui": {
+     "title": "Ano Novo em Coqui",
+     "subtitle": "Festa de Ano Novo em Coqui",
+     "category": "Festa",
+     "description": "No dia 31 de dezembro, às 23:59, o ano de 2027 é recebido com uma grande festa no Coquimbito Night Club. Os ingressos são gerenciados através do Entradaweb."
+    },
+    "la-wan": {
+     "subtitle": "Festa de Ano Novo com DJ e show ao vivo",
+     "category": "Eletrônica",
+     "description": "La Wan celebra o Ano Novo em 31 de dezembro às 23:54 em Dorrego. A festa inclui DJs e um show ao vivo. Os ingressos são vendidos na Passline."
+    },
+    "nye-2027-white-edition": {
+     "subtitle": "Despeça 2026 e receba 2027 ao ar livre",
+     "category": "Festa",
+     "description": "A celebração de Ano Novo acontecerá em 31 de dezembro na praia do El Roble Wake Complex, a partir das 01:00. Você pode escolher entre jantar e dançar ou apenas dançar, tudo sob o tema branco."
+    },
+    "ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia": {
+     "title": "Ano Novo Brutal na Vinícola Bianchi – Brigado Crew e AKA Delicia",
+     "subtitle": "Festa de Ano Novo na Vinícola Bianchi",
+     "category": "Eletrônica",
+     "description": "Festa de Ano Novo na Vinícola Bianchi com duas pistas de música eletrônica e muita animação. Brigado Crew e AKA Delicia são os headliners, enquanto Roman, Alex Videla e Julián Giménez abrem a noite.",
+     "venue": "Vinícola Bianchi"
     }
    },
    "stories": {
@@ -970,6 +1334,67 @@
       "Durante a noite serão servidos vinhos da propriedade e alternativas sem álcool, e à meia‑noite haverá um brinde para dar as boas‑vindas ao 2027.",
       "A música ao ar livre acompanhará a celebração até as duas da manhã. O encontro é às 21:00 no Bali Andino, Guardia Vieja, Luján de Cuyo, e as entradas podem ser adquiridas no Entradaweb."
      ]
+    },
+    "alta-fidelidad-edicion-verano": {
+     "headline": "Uma noite de discos icônicos na ilha",
+     "teaser": "Ouve os álbuns “Doble vida” e “Locura” com som de alta fidelidade.",
+     "body": [
+      "A edição verão de Alta Fidelidade propõe uma escuta atenta de dois discos fundamentais da música argentina, reproduzidos com equipamento de primeira linha para qualidade ótima.",
+      "Convida o público a silenciar os celulares e a levar repelente, cadeira ou deitar; antes da reprodução haverá uma breve palestra que contextualiza cada álbum.",
+      "O evento acontece na terça-feira, 29 de dezembro, às 20h, na Ilha do Lago do Parque General San Martín, Ciudad de Mendoza. A entrada é gratuita e, para consultar ingressos, dirija‑se ao Instagram @cultura.mendoza."
+     ]
+    },
+    "pez-de-montana": {
+     "headline": "Gastro e música no Pez de Montaña",
+     "teaser": "Uma noite de comida, coquetéis e DJ no jardim da La Consulta.",
+     "body": [
+      "As marcas Pez de Montaña e Oso’s se unem para oferecer uma velada gastronômica no Valle de Uco, com opções de comida e coquetéis.",
+      "O ambiente será acompanhado pela música do DJ Lucas G e um B2B de Rodrigo Berrios, que colocarão ritmo no jardim.",
+      "O encontro acontece no dia 30 de dezembro às 22:00 no Pez de Montaña, na interseção de Coronel Sasso e Sixto Videla, La Consulta."
+     ]
+    },
+    "ano-nuevo-en-esqueje": {
+     "headline": "Jantar de Ano Novo em Esqueje",
+     "teaser": "O restaurante de Narda Lepes e Juli Caruso propõe um jantar especial para receber 2027.",
+     "body": [
+      "No dia 31 de dezembro o local abrirá seu espaço para uma noite de celebração com uma mesa de pratos para compartilhar e opções à escolha. São servidos clássicos de fim de ano como vitel toné, camarões, língua à vinagrete e matambre, além de três pratos principais entre porchetta, truta e gnudis de ricota. As crianças podem escolher entre espaguete com almôndegas ou milanesitas.",
+      "Para a sobremesa há uma mesa doce com cerejas merengadas, galette de frutas, mousse, pavlova e mais, acompanhada de espumantes Saint Felicien Nature, D.V.",
+      "O evento acontece no dia 31 de dezembro às 20:00 no Álamo Market Place (Mariano Boedo e Acceso Sur, Chacras de Coria, Luján de Cuyo)."
+     ]
+    },
+    "ano-nuevo-en-coqui": {
+     "headline": "Despeço o ano com música em Coqui",
+     "teaser": "Uma noite de festa para receber 2027 no Coquimbito Night Club.",
+     "body": [
+      "O evento acontece no Coquimbito Night Club, localizado na Carril Rodriguez Peña e Arturo González, a partir das 23:59 do dia 31 de dezembro."
+     ]
+    },
+    "la-wan": {
+     "headline": "Dança sem limites para 2027",
+     "teaser": "La Wan convida você a celebrar o Ano Novo com música e energia.",
+     "body": [
+      "La Wan organiza uma mega festa em 31 de dezembro para receber 2027. A noite começa às 23:54 na rua 25 de Mayo 318, Dorrego.",
+      "O programa inclui DJs e um show ao vivo, pensado para dançar livremente e sem preconceitos.",
+      "Os ingressos são adquiridos na Passline através do link indicado."
+     ]
+    },
+    "nye-2027-white-edition": {
+     "headline": "Celebre o Ano Novo na praia de Mendoza",
+     "teaser": "Uma noite branca com jantar, dança e boa energia",
+     "body": [
+      "Em 31 de dezembro, a zona de Coquimbito se veste de branco para despedir 2026 e receber 2027 ao ar livre, com areia sob os pés e uma vibração especial.",
+      "Propõe-se viver a noite de duas formas: uma combinação de jantar e dança, ou apenas dança, sempre com a música e a energia que marca a edição White.",
+      "O evento começa às 01:00 no El Roble Wake Complex (Julio Argentino Roca 2787-3767, Coquimbito, Maipú). Os ingressos estão disponíveis através do Venti."
+     ]
+    },
+    "ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia": {
+     "headline": "Ano Novo com música eletrônica e animação em San Rafael",
+     "teaser": "Duas pistas, Brigado Crew e AKA Delicia, e abertura de talentos locais",
+     "body": [
+      "Uma festa de Ano Novo vai explodir na Vinícola Bianchi, com duas pistas que alternam música eletrônica e uma atmosfera vibrante.",
+      "A noite é conduzida por Brigado Crew e AKA Delicia, enquanto Roman, Alex Videla e Julián Giménez abrem ambas as pistas com músicas locais.",
+      "O evento acontece em 1 de janeiro às 01:31 na Vinícola Bianchi, San Rafael; os ingressos são vendidos no Tickean."
+     ]
     }
    }
   },
@@ -1067,6 +1492,47 @@
      "subtitle": "Nuit intime sous les étoiles",
      "category": "Dîner",
      "description": "Buffet festif par stations avec options végétariennes et sans gluten, accompagné de vins de la propriété et d’alternatives sans alcool. À minuit, un toast est offert et la musique en plein air continue jusqu’à 02h00. Les places sont intimes et limitées."
+    },
+    "alta-fidelidad-edicion-verano": {
+     "title": "Haute fidélité Édition Été – Soda Stereo et Virus",
+     "subtitle": "Écoutez les disques de Soda Stereo et Virus",
+     "category": "Rock",
+     "description": "Le mardi 29 décembre à 20h, les albums “Doble vida” de Soda Stereo et “Locura” de Virus seront joués sur l’île du lac du Parc General San Martín. L’entrée est gratuite, et il est conseillé d’apporter un répulsif, une chaise ou un repose‑pieds."
+    },
+    "pez-de-montana": {
+     "subtitle": "Nuit de gastronomie et DJ",
+     "category": "Gastro",
+     "description": "Une soirée de gastronomie au Pez de Montaña avec DJ Lucas G et un B2B de Rodrigo Berrios, à partir de 22h00 le 30 décembre. Des promotions et des cocktails seront proposés dans le jardin du Valle de Uco."
+    },
+    "ano-nuevo-en-esqueje": {
+     "title": "Nouvel An à Esqueje",
+     "subtitle": "Dîner du Nouvel An à Esqueje",
+     "category": "Dîner",
+     "description": "Dîner spécial du Nouvel An avec plats à partager et table de desserts, à partir de 20h00 à l'Álamo Market Place, Luján de Cuyo.",
+     "priceNote": "Adultes 195 000 ARS · Enfants 95 000 ARS"
+    },
+    "ano-nuevo-en-coqui": {
+     "title": "Nouvel An à Coqui",
+     "subtitle": "Fête du Nouvel An à Coqui",
+     "category": "Fête",
+     "description": "Le 31 décembre à 23 h 59, le 2027 est accueilli avec une grande fête au Coquimbito Night Club. Les billets sont gérés via Entradaweb."
+    },
+    "la-wan": {
+     "subtitle": "Fête du Nouvel An avec DJ et spectacle en direct",
+     "category": "Électronique",
+     "description": "La Wan célèbre le Nouvel An le 31 décembre à 23:54 à Dorrego. La soirée comprend des DJs et un spectacle en direct. Les billets sont vendus chez Passline."
+    },
+    "nye-2027-white-edition": {
+     "subtitle": "Dites adieu à 2026 et accueillez 2027 en plein air",
+     "category": "Fête",
+     "description": "La célébration du Nouvel An aura lieu le 31 décembre sur la plage du El Roble Wake Complex, à partir de 01:00. Vous pouvez choisir entre dîner et danse ou simplement danser, le tout dans un thème blanc."
+    },
+    "ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia": {
+     "title": "Nouvel An Brutal à la Vinicole Bianchi – Brigado Crew et AKA Delicia",
+     "subtitle": "Fête du Nouvel An à la Vinicole Bianchi",
+     "category": "Électronique",
+     "description": "Fête du Nouvel An à la Vinicole Bianchi avec deux pistes de musique électronique et une ambiance festive. Brigado Crew et AKA Delicia sont les headliners, tandis que Roman, Alex Videla et Julián Giménez ouvrent la soirée.",
+     "venue": "Vinicole Bianchi"
     }
    },
    "stories": {
@@ -1199,6 +1665,67 @@
       "Tout au long de la soirée, des vins de la propriété et des alternatives sans alcool seront servis, et à minuit un toast accueillera le 2027.",
       "La musique en plein air accompagnera la célébration jusqu’à deux heures du matin. Le rendez‑vous est à 21h00 à Bali Andino, Guardia Vieja, Luján de Cuyo, et les billets peuvent être obtenus sur Entradaweb."
      ]
+    },
+    "alta-fidelidad-edicion-verano": {
+     "headline": "Une soirée de disques iconiques sur l’île",
+     "teaser": "Les albums “Doble vida” et “Locura” sont entendus avec un son haute fidélité.",
+     "body": [
+      "L’édition haute fidélité Été propose une écoute attentive de deux disques fondamentaux de la musique argentine, joués avec un équipement de premier niveau pour une qualité optimale.",
+      "Le public est invité à mettre ses téléphones en silencieux et à apporter un répulsif, une chaise ou un repose‑pieds ; avant la lecture, une brève conférence contextualisera chaque album.",
+      "L’événement se déroule le mardi 29 décembre à 20h sur l’île du lac du Parc General San Martín, Ciudad de Mendoza. L’entrée est gratuite, et pour consulter les billets, consultez le compte Instagram @cultura.mendoza."
+     ]
+    },
+    "pez-de-montana": {
+     "headline": "Gastro et musique au Pez de Montaña",
+     "teaser": "Une soirée de nourriture, cocktails et DJ dans le jardin de La Consulta.",
+     "body": [
+      "Les marques Pez de Montaña et Oso’s s’unissent pour offrir une soirée gastronomique dans le Valle de Uco, avec des options de nourriture et de cocktails.",
+      "L’ambiance sera accompagnée par le DJ Lucas G et un B2B de Rodrigo Berrios, qui mettront le rythme dans le jardin.",
+      "L’événement se déroule le 30 décembre à 22h00 au Pez de Montaña, à l’intersection de Coronel Sasso et Sixto Videla, La Consulta."
+     ]
+    },
+    "ano-nuevo-en-esqueje": {
+     "headline": "Dîner du Nouvel An à Esqueje",
+     "teaser": "Le restaurant de Narda Lepes et Juli Caruso propose un dîner spécial pour accueillir 2027.",
+     "body": [
+      "Le 31 décembre, le local ouvrira son espace pour une soirée de célébration avec une table de plats à partager et des options à choisir. Des classiques du Nouvel An tels que vitel toné, crevettes, langue à la vinaigrette et matambre sont servis, ainsi que trois plats principaux parmi porchetta, truite et gnudis de ricotta. Les enfants peuvent choisir entre spaghetti à la viande hachée ou milanesitas.",
+      "Pour le dessert, il y a une table de douceurs avec cerises meringuées, galette de fruits, mousse, pavlova et plus, accompagnée de vins mousseux Saint Felicien Nature, D.V.",
+      "L'événement se déroule le 31 décembre à 20h00 à l'Álamo Market Place (Mariano Boedo et Acceso Sur, Chacras de Coria, Luján de Cuyo)."
+     ]
+    },
+    "ano-nuevo-en-coqui": {
+     "headline": "J'ai dit au revoir à l'année avec de la musique à Coqui",
+     "teaser": "Une nuit de fête pour accueillir 2027 au Coquimbito Night Club.",
+     "body": [
+      "L'événement se déroule au Coquimbito Night Club, situé sur Carril Rodriguez Peña et Arturo González, à partir de 23 h 59 le 31 décembre."
+     ]
+    },
+    "la-wan": {
+     "headline": "Danse sans limites pour 2027",
+     "teaser": "La Wan vous invite à célébrer le Nouvel An avec musique et énergie.",
+     "body": [
+      "La Wan organise une méga fête le 31 décembre pour accueillir 2027. La nuit commence à 23:54 au 25 de Mayo 318, Dorrego.",
+      "Le programme comprend des DJs et un spectacle en direct, pensé pour danser librement et sans préjugés.",
+      "Les billets sont achetés chez Passline via le lien indiqué."
+     ]
+    },
+    "nye-2027-white-edition": {
+     "headline": "Célébrez le Nouvel An sur la plage de Mendoza",
+     "teaser": "Une nuit blanche avec dîner, danse et bonne énergie",
+     "body": [
+      "Le 31 décembre, la zone de Coquimbito se décore en blanc pour dire adieu à 2026 et accueillir 2027 en plein air, avec du sable sous les pieds et une ambiance particulière.",
+      "La soirée peut se vivre de deux façons : un mélange dîner et danse ou simplement danse, toujours avec la musique et l’énergie qui caractérisent l’édition White.",
+      "L’événement commence à 01:00 au El Roble Wake Complex (Julio Argentino Roca 2787-3767, Coquimbito, Maipú). Les billets sont disponibles via Venti."
+     ]
+    },
+    "ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia": {
+     "headline": "Nouvel An avec musique électronique et ambiance à San Rafael",
+     "teaser": "Deux pistes, Brigado Crew et AKA Delicia, et ouverture par des talents locaux",
+     "body": [
+      "Une fête du Nouvel An va éclater à la Vinicole Bianchi, offrant deux pistes qui alternent musique électronique et ambiance vibrante.",
+      "La soirée est dirigée par Brigado Crew et AKA Delicia, tandis que Roman, Alex Videla et Julián Giménez ouvrent les deux pistes avec des musiques locales.",
+      "L'événement se déroule le 1er janvier à 01:31 à la Vinicole Bianchi, San Rafael ; les billets sont disponibles sur Tickean."
+     ]
     }
    }
   }
@@ -1263,6 +1790,34 @@
   "fin-de-ano-en-bali-andino": {
    "url": "https://inmendoza.com/evento/fin-de-ano-en-bali-andino/",
    "unsplashQuery": "new year dinner"
+  },
+  "alta-fidelidad-edicion-verano": {
+   "url": "https://inmendoza.com/evento/alta-fidelidad-edicion-verano/",
+   "unsplashQuery": "vinyl listening event"
+  },
+  "pez-de-montana": {
+   "url": "https://inmendoza.com/evento/pez-de-montana/",
+   "unsplashQuery": "food music garden"
+  },
+  "ano-nuevo-en-esqueje": {
+   "url": "https://inmendoza.com/evento/ano-nuevo-en-esqueje/",
+   "unsplashQuery": "new year dinner"
+  },
+  "ano-nuevo-en-coqui": {
+   "url": "https://inmendoza.com/evento/ano-nuevo-en-coqui/",
+   "unsplashQuery": "new year party"
+  },
+  "la-wan": {
+   "url": "https://inmendoza.com/evento/la-wan/",
+   "unsplashQuery": "new year party"
+  },
+  "nye-2027-white-edition": {
+   "url": "https://inmendoza.com/evento/nye-2027-white-edition/",
+   "unsplashQuery": "new year party"
+  },
+  "ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia": {
+   "url": "https://inmendoza.com/evento/ano-nuevo-brutal-en-bodega-bianchi-brigado-crew-y-aka-delicia/",
+   "unsplashQuery": "electronic party"
   }
  }
 }
