@@ -23,7 +23,7 @@ export function LineupArtists({ lineup, spotify = true }: { lineup: string[]; sp
   // Un solo nombre de más se muestra directamente: el botón ocuparía lo mismo.
   const collapsible = artists.length > VISIBLE_NAMES + 1;
   const rest = collapsible ? artists.slice(VISIBLE_NAMES) : [];
-  // Sin Spotify las filas no tienen acciones: el resto se lee mejor como texto corrido.
+  // Sin Spotify las filas no tienen acciones: el resto va junto en una sola card, un nombre al lado del otro.
   const asText = showAll && !spotify;
   const rows = collapsible && (!showAll || asText) ? artists.slice(0, VISIBLE_NAMES) : artists;
 
@@ -38,8 +38,17 @@ export function LineupArtists({ lineup, spotify = true }: { lineup: string[]; sp
           onTogglePlayer={() => setPlaying((current) => (current === artist.name ? null : artist.name))}
         />
       ))}
-      {asText && rest.length ? <Text style={styles.rest}>{rest.map((artist) => artist.name).join(' · ')}</Text> : null}
-      {collapsible ? (
+      {asText && rest.length ? (
+        <View style={styles.row}>
+          <View style={[styles.rowTop, styles.restTop]}>
+            <View style={styles.artistIcon}>
+              <Icon name="person" size={18} color={colors.primary} />
+            </View>
+            {/* El espacio duro deja el punto al final del renglón, nunca al principio del siguiente. */}
+            <Text style={[styles.artistName, styles.restNames]}>{rest.map((artist) => artist.name).join('\u00A0· ')}</Text>
+          </View>
+        </View>
+      ) : null}      {collapsible ? (
         <Pressable
           accessibilityRole="button"
           accessibilityState={{ expanded: showAll }}
@@ -136,12 +145,13 @@ const styles = themedStyles(() => ({
     alignItems: 'center',
     gap: 10,
   },
-  rest: {
-    color: colors.muted,
-    fontFamily: font.regular,
-    fontSize: 14,
-    lineHeight: 22,
-    paddingHorizontal: 4,
+  restTop: {
+    alignItems: 'flex-start',
+  },
+  // Centra el primer renglón con el ícono de 34.
+  restNames: {
+    lineHeight: 24,
+    paddingVertical: 5,
   },
   more: {
     alignSelf: 'flex-start',
