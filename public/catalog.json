@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T19:00:43.070Z",
+ "generatedAt": "2026-12-29T19:41:07.725Z",
  "events": [
   {
    "id": "alta-fidelidad-edicion-verano",
@@ -526,6 +526,26 @@
    "imageUrl": "https://images.unsplash.com/photo-1590166771575-5a50c6dd507b?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8d2luZSUyMHN1bnNldCUyMGZlc3RpdmFsfGVufDF8MXx8fDE3OTg1NzA4MzB8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "ai",
+   "title": "AI <3 SUMMER NIGHTS",
+   "subtitle": "Noches de verano con sushi, cocktails y DJ",
+   "group": "Gastronomía",
+   "category": "Sushi",
+   "date": "2027-01-02",
+   "endDate": "2027-01-29",
+   "time": "20:00",
+   "venue": "Ai Sushi Carrodilla",
+   "neighborhood": "Luján de Cuyo",
+   "address": "Ai Sushi Carrodilla, Luján de Cuyo",
+   "artKey": "club",
+   "description": "Se presentan las noches de verano en Ai Sushi Carrodilla a las 20:00, con sushi, cocktails y DJ en vivo. Para reservar o consultar, ingresá al Instagram de Ai Sushi.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.instagram.com/aisushi.ar/",
+   "ticketLabel": "Instagram de Ai Sushi",
+   "sourceUrl": "https://inmendoza.com/evento/ai/"
+  },
+  {
    "id": "sabado-cachengue-bosco-sunset-2",
    "title": "Sábado Cachengue Bosco Sunset",
    "subtitle": "Sunset de cachengue en Bosco",
@@ -598,6 +618,29 @@
    "ticketLabel": "Venti",
    "sourceUrl": "https://inmendoza.com/evento/colyn-x-el-atico-club/",
    "imageUrl": "https://images.unsplash.com/photo-1570872626485-d8ffea69f463?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8ZWxlY3Ryb25pYyUyMGNsdWIlMjBuaWdodHxlbnwxfDF8fHwxNzk4NTcwODMyfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "hasta-el-17-02-muestra-animalurgia",
+   "title": "Muestra Animalurgia",
+   "subtitle": "Esculturas de metal de Pancho Portnoy",
+   "group": "Espectáculos",
+   "category": "Escultura",
+   "date": "2027-01-04",
+   "endDate": "2027-02-17",
+   "time": "",
+   "venue": "ASH Espacio Cultural",
+   "neighborhood": "Maipú",
+   "address": "Azcuénaga 2002, La Vacherie Country Golf, Lunlunta, Maipú",
+   "lineupKind": "people",
+   "artKey": "escenario",
+   "description": "Animalurgia, la muestra individual de Pancho Portnoy, se exhibe en ASH Espacio Cultural, Maipú, del 4 de enero al 17 de febrero. La exposición reúne esculturas de metal curadas por Romina Iacobucci.",
+   "lineup": [
+    "Pancho Portnoy"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.instagram.com/arte.vash/",
+   "ticketLabel": "Instagram de @arte.vash",
+   "sourceUrl": "https://inmendoza.com/evento/hasta-el-17-02-muestra-animalurgia/"
   },
   {
    "id": "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole",
@@ -720,6 +763,26 @@
    "ticketLabel": "Instagram de @andrescasciani_ilustraciones",
    "sourceUrl": "https://inmendoza.com/evento/muestra-de-barro-y-silencio/",
    "imageUrl": "https://images.unsplash.com/photo-1662486551474-24530b0a26c6?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8YXJ0JTIwZXhoaWJpdGlvbiUyMGdhbGxlcnl8ZW58MXwxfHx8MTc5ODU3MDgzM3ww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "cementerio-nocturno-cantar-de-las-acequias",
+   "title": "Cementerio Nocturno",
+   "subtitle": "Recorrido nocturno de simbología funeraria",
+   "group": "Excursiones",
+   "category": "Tours",
+   "date": "2027-01-05",
+   "time": "20:00",
+   "venue": "Cementerio de la Ciudad",
+   "neighborhood": "Las Heras",
+   "address": "San Martín 1100, Las Heras",
+   "lineupKind": "people",
+   "artKey": "excursion",
+   "description": "El 5 de enero a las 20:00 se realizará un recorrido temático sobre la simbología funeraria en el Cementerio de la Ciudad. Tras iniciar, el portón se cierra sin excepción; las entradas se gestionan en Entradaweb.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/b2e11ef0/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/cementerio-nocturno-cantar-de-las-acequias/"
   },
   {
    "id": "vino-sin-mantel",
@@ -1677,6 +1740,33 @@
     "La gira “Otra noche en Argentina” pone el foco en el presente, resaltando la riqueza geográfica y humana de la Argentina.",
     "El concierto será el 15 de mayo a las 21:00 en la Arena Maipú, Maipú. Para conseguir entradas, ingresá al sitio de Ticketek."
    ]
+  },
+  "cementerio-nocturno-cantar-de-las-acequias": {
+   "headline": "Explorá la simbología funeraria del Cementerio de la Ciudad",
+   "teaser": "Un recorrido nocturno centrado en la simbología del cementerio",
+   "body": [
+    "El tour arranca a las veinte horas del 5 de enero y se enfoca en la simbología funeraria presente en el Cementerio de la Ciudad.",
+    "Una vez iniciado, el portón se cierra sin excepción, garantizando la continuidad del recorrido.",
+    "Para participar, se deben adquirir entradas en Entradaweb; el evento se lleva a cabo en el Cementerio de la Ciudad, San Martín 1100, Las Heras."
+   ]
+  },
+  "ai": {
+   "headline": "Noches de verano con sushi y música",
+   "teaser": "Sushi, cocktails y DJ en vivo en Ai Sushi Carrodilla",
+   "body": [
+    "El ciclo AI <3 SUMMER NIGHTS trae una propuesta gastronómica y musical para arrancar el verano.",
+    "Durante cada jornada, se podrá degustar la tabla limitada Summer, acompañada de cocktails y el sonido de un DJ en vivo.",
+    "Los encuentros son a las 20:00 en Ai Sushi Carrodilla, Luján de Cuyo; para reservar o consultar, visitá su Instagram."
+   ]
+  },
+  "hasta-el-17-02-muestra-animalurgia": {
+   "headline": "Esculturas de metal que conservan la huella del artista",
+   "teaser": "Pancho Portnoy muestra animales de chapa soldada y martillada, dejando visibles las marcas del proceso.",
+   "body": [
+    "Portnoy, escultor mendocino, inaugura su primera muestra individual, Animalurgia, donde la chapa batida se transforma en figuras animales que parecen descansar o acechar, con las soldaduras a la vista como recuerdo del trabajo.",
+    "La curaduría de Romina Iacobucci reúne obras realizadas en distintos momentos y las sitúa en diálogo con los breves preludios de Erik Satie, creando una atmósfera que invita a observar el metal como memoria.",
+    "La exposición está abierta al público en ASH Espacio Cultural, Maipú, hasta el 17 de febrero."
+   ]
   }
  },
  "translations": {
@@ -2001,6 +2091,24 @@
      "subtitle": "Duki concert at Arena Maipú",
      "category": "Trap",
      "description": "Duki will perform his “Otra noche en Argentina” tour show at Arena Maipú on May 15 at 9:00 p.m. Tickets are sold at Ticketek."
+    },
+    "cementerio-nocturno-cantar-de-las-acequias": {
+     "title": "Night Cemetery",
+     "subtitle": "Night tour of funerary symbolism",
+     "category": "Tours",
+     "description": "On January 5 at 8:00 p.m., a themed tour on funerary symbolism will take place at the City Cemetery. Once started, the gate closes without exception; tickets are managed via Entradaweb.",
+     "venue": "City Cemetery"
+    },
+    "ai": {
+     "subtitle": "Summer nights with sushi, cocktails and DJ",
+     "category": "Sushi",
+     "description": "Enjoy the summer nights at Ai Sushi Carrodilla starting at 8:00 p.m., featuring sushi, cocktails and a live DJ. To book or inquire, visit Ai Sushi’s Instagram."
+    },
+    "hasta-el-17-02-muestra-animalurgia": {
+     "title": "Animalurgia Exhibition",
+     "subtitle": "Metal Sculptures by Pancho Portnoy",
+     "category": "Sculpture",
+     "description": "Animalurgia, Pancho Portnoy’s solo show, is on display at ASH Espacio Cultural, Maipú, from January 4 to February 17. The exhibition features metal sculptures curated by Romina Iacobucci."
     }
    },
    "stories": {
@@ -2462,6 +2570,33 @@
       "The “Otra noche en Argentina” tour focuses on the present, highlighting Argentina’s geographic and human richness.",
       "The concert will take place on May 15 at 9:00 p.m. at Arena Maipú, Maipú. To get tickets, visit the Ticketek site."
      ]
+    },
+    "cementerio-nocturno-cantar-de-las-acequias": {
+     "headline": "Explore the funerary symbolism of the City Cemetery",
+     "teaser": "A nighttime tour focused on cemetery symbolism",
+     "body": [
+      "The tour starts at 8:00 p.m. on January 5 and focuses on the funerary symbolism present in the City Cemetery.",
+      "Once started, the gate closes without exception, ensuring the continuity of the tour.",
+      "To participate, tickets must be purchased on Entradaweb; the event takes place at the City Cemetery, San Martín 1100, Las Heras."
+     ]
+    },
+    "ai": {
+     "headline": "Summer nights with sushi and music",
+     "teaser": "Sushi, cocktails and a live DJ at Ai Sushi Carrodilla",
+     "body": [
+      "The AI <3 SUMMER NIGHTS series offers a culinary and musical experience to kick off the summer.",
+      "Each evening you can taste the limited Summer platter, paired with cocktails and the sound of a live DJ.",
+      "The events start at 8:00 p.m. at Ai Sushi Carrodilla, Luján de Cuyo; to book or inquire, visit their Instagram."
+     ]
+    },
+    "hasta-el-17-02-muestra-animalurgia": {
+     "headline": "Metal sculptures that keep the artist’s mark",
+     "teaser": "Pancho Portnoy displays welded and hammered sheet-metal animals, leaving the process marks visible.",
+     "body": [
+      "Portnoy, a Mendoza sculptor, opens his first solo exhibition, Animalurgia, where beaten sheet metal turns into animal figures that seem to rest or lurk, with welds visible as a reminder of the work.",
+      "Curator Romina Iacobucci brings together works made at different times and places them in dialogue with brief preludes by Erik Satie, creating an atmosphere that invites viewers to see metal as memory.",
+      "The exhibition is open to the public at ASH Espacio Cultural, Maipú, until February 17."
+     ]
     }
    }
   },
@@ -2782,6 +2917,24 @@
      "subtitle": "Show de Duki na Arena Maipú",
      "category": "Trap",
      "description": "Duki apresentará seu show da turnê “Outra noite em Argentina” na Arena Maipú em 15 de maio às 21:00. Os ingressos são vendidos na Ticketek."
+    },
+    "cementerio-nocturno-cantar-de-las-acequias": {
+     "title": "Cemitério Noturno",
+     "subtitle": "Passeio noturno de simbologia funerária",
+     "category": "Tours",
+     "description": "Em 5 de janeiro, às 20h, será realizado um passeio temático sobre a simbologia funerária no Cemitério da Cidade. Após iniciar, o portão fecha sem exceção; as entradas são gerenciadas via Entradaweb.",
+     "venue": "Cemitério da Cidade"
+    },
+    "ai": {
+     "subtitle": "Noites de verão com sushi, coquetéis e DJ",
+     "category": "Sushi",
+     "description": "Desfrute das noites de verão no Ai Sushi Carrodilla a partir das 20:00, com sushi, coquetéis e DJ ao vivo. Para reservar ou consultar, acesse o Instagram do Ai Sushi."
+    },
+    "hasta-el-17-02-muestra-animalurgia": {
+     "title": "Exposição Animalurgia",
+     "subtitle": "Esculturas de metal de Pancho Portnoy",
+     "category": "Escultura",
+     "description": "Animalurgia, a mostra individual de Pancho Portnoy, está em exibição no ASH Espacio Cultural, Maipú, de 4 de janeiro a 17 de fevereiro. A exposição reúne esculturas de metal curadas por Romina Iacobucci."
     }
    },
    "stories": {
@@ -3243,6 +3396,33 @@
       "A turnê “Outra noite em Argentina” coloca o foco no presente, destacando a riqueza geográfica e humana da Argentina.",
       "O show será em 15 de maio às 21:00 na Arena Maipú, Maipú. Para conseguir ingressos, acesse o site da Ticketek."
      ]
+    },
+    "cementerio-nocturno-cantar-de-las-acequias": {
+     "headline": "Explore a simbologia funerária do Cemitério da Cidade",
+     "teaser": "Um passeio noturno focado na simbologia do cemitério",
+     "body": [
+      "O passeio começa às 20h do dia 5 de janeiro e foca na simbologia funerária presente no Cemitério da Cidade.",
+      "Uma vez iniciado, o portão fecha sem exceção, garantindo a continuidade do passeio.",
+      "Para participar, é necessário adquirir ingressos na Entradaweb; o evento ocorre no Cemitério da Cidade, San Martín 1100, Las Heras."
+     ]
+    },
+    "ai": {
+     "headline": "Noites de verão com sushi e música",
+     "teaser": "Sushi, coquetéis e DJ ao vivo no Ai Sushi Carrodilla",
+     "body": [
+      "A série AI <3 SUMMER NIGHTS traz uma experiência gastronômica e musical para começar o verão.",
+      "Em cada noite, você pode degustar a tábua limitada Summer, acompanhada de coquetéis e o som de um DJ ao vivo.",
+      "Os encontros começam às 20:00 no Ai Sushi Carrodilla, Luján de Cuyo; para reservar ou consultar, visite o Instagram."
+     ]
+    },
+    "hasta-el-17-02-muestra-animalurgia": {
+     "headline": "Esculturas de metal que mantêm a marca do artista",
+     "teaser": "Pancho Portnoy apresenta animais de chapa soldada e martelada, deixando visíveis as marcas do processo.",
+     "body": [
+      "Portnoy, escultor mendocino, abre sua primeira mostra individual, Animalurgia, onde a chapa batida se transforma em figuras animais que parecem descansar ou vigiar, com as soldaduras visíveis como lembrança do trabalho.",
+      "A curadoria de Romina Iacobucci reúne obras realizadas em momentos diferentes e as coloca em diálogo com breves prelúdios de Erik Satie, criando uma atmosfera que convida a observar o metal como memória.",
+      "A exposição está aberta ao público no ASH Espacio Cultural, Maipú, até 17 de fevereiro."
+     ]
     }
    }
   },
@@ -3567,6 +3747,24 @@
      "subtitle": "Concert de Duki à l’Arena Maipú",
      "category": "Trap",
      "description": "Duki présentera son show de la tournée « Otra noche en Argentina » à l’Arena Maipú le 15 mai à 21 h. Les billets sont vendus sur Ticketek."
+    },
+    "cementerio-nocturno-cantar-de-las-acequias": {
+     "title": "Cimetière Nocturne",
+     "subtitle": "Visite nocturne de la symbolique funéraire",
+     "category": "Tours",
+     "description": "Le 5 janvier à 20h, une visite thématique sur la symbolique funéraire aura lieu au Cimetière de la Ville. Une fois commencée, la porte se ferme sans exception ; les billets sont gérés via Entradaweb.",
+     "venue": "Cimetière de la Ville"
+    },
+    "ai": {
+     "subtitle": "Nuits d'été avec sushi, cocktails et DJ",
+     "category": "Sushi",
+     "description": "Profitez des nuits d'été à Ai Sushi Carrodilla à partir de 20h, avec sushi, cocktails et DJ en direct. Pour réserver ou demander des renseignements, consultez le compte Instagram d’Ai Sushi."
+    },
+    "hasta-el-17-02-muestra-animalurgia": {
+     "title": "Exposition Animalurgia",
+     "subtitle": "Sculptures en métal de Pancho Portnoy",
+     "category": "Sculpture",
+     "description": "Animalurgia, la première exposition individuelle de Pancho Portnoy, se présente à l’ASH Espacio Cultural, Maipú, du 4 janvier au 17 février. L’exposition rassemble des sculptures en métal curées par Romina Iacobucci."
     }
    },
    "stories": {
@@ -4028,6 +4226,33 @@
       "La tournée « Otra noche en Argentina » met l’accent sur le présent, soulignant la richesse géographique et humaine de l’Argentine.",
       "Le concert aura lieu le 15 mai à 21 h à l’Arena Maipú, Maipú. Pour obtenir des billets, rendez‑vous sur le site de Ticketek."
      ]
+    },
+    "cementerio-nocturno-cantar-de-las-acequias": {
+     "headline": "Explorez la symbolique funéraire du Cimetière de la Ville",
+     "teaser": "Une visite nocturne centrée sur la symbolique du cimetière",
+     "body": [
+      "La visite commence à 20h le 5 janvier et se concentre sur la symbolique funéraire présente au Cimetière de la Ville.",
+      "Une fois commencée, la porte se ferme sans exception, assurant la continuité de la visite.",
+      "Pour participer, il faut acheter des billets sur Entradaweb ; l'événement se déroule au Cimetière de la Ville, San Martín 1100, Las Heras."
+     ]
+    },
+    "ai": {
+     "headline": "Nuits d'été avec sushi et musique",
+     "teaser": "Sushi, cocktails et DJ en direct à Ai Sushi Carrodilla",
+     "body": [
+      "La série AI <3 SUMMER NIGHTS propose une expérience culinaire et musicale pour démarrer l'été.",
+      "Chaque soir, vous pourrez déguster la table limitée Summer, accompagnée de cocktails et du son d’un DJ en direct.",
+      "Les rencontres commencent à 20h au Ai Sushi Carrodilla, Luján de Cuyo ; pour réserver ou demander des renseignements, visitez leur Instagram."
+     ]
+    },
+    "hasta-el-17-02-muestra-animalurgia": {
+     "headline": "Sculptures en métal qui gardent la trace de l’artiste",
+     "teaser": "Pancho Portnoy expose des animaux en feuille de métal soudée et martelée, laissant visibles les marques du processus.",
+     "body": [
+      "Portnoy, sculpteur de Mendoza, ouvre sa première exposition individuelle, Animalurgia, où la feuille de métal battue se transforme en figures animales qui semblent reposer ou guetter, avec les soudures visibles comme souvenir du travail.",
+      "La curatelle de Romina Iacobucci rassemble des œuvres réalisées à différents moments et les place en dialogue avec de brèves préludes d’Erik Satie, créant une atmosphère qui invite à voir le métal comme mémoire.",
+      "L’exposition est ouverte au public à l’ASH Espacio Cultural, Maipú, jusqu’au 17 février."
+     ]
     }
    }
   }
@@ -4244,6 +4469,18 @@
   "duki-en-mendoza": {
    "url": "https://inmendoza.com/evento/duki-en-mendoza/",
    "unsplashQuery": "concert live stage"
+  },
+  "cementerio-nocturno-cantar-de-las-acequias": {
+   "url": "https://inmendoza.com/evento/cementerio-nocturno-cantar-de-las-acequias/",
+   "unsplashQuery": "cemetery night"
+  },
+  "ai": {
+   "url": "https://inmendoza.com/evento/ai/",
+   "unsplashQuery": "sushi summer night"
+  },
+  "hasta-el-17-02-muestra-animalurgia": {
+   "url": "https://inmendoza.com/evento/hasta-el-17-02-muestra-animalurgia/",
+   "unsplashQuery": "metal sculpture exhibition"
   }
  }
 }
