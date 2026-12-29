@@ -405,7 +405,8 @@ function findFalseOffers(value, page) {
 
 export function findTranslationProblems(translations, { event, story }, page) {
   const problems = findFalseOffers(translations, page);
-  if (strings(translations).some((value) => /(?<!US)\$/.test(value))) problems.push('las traducciones tienen que usar "ARS", no "$"');
+  // Sólo junto a un número: hay nombres que llevan "$" ("BARDERO$").
+  if (strings(translations).some((value) => /(?<!US)\$\s*\d|\d\s*\$/.test(value))) problems.push('las traducciones tienen que usar "ARS", no "$"');
   for (const lang of LANGUAGES) {
     if (event.price?.note && !translations[lang].event.priceNote) problems.push(`falta priceNote en ${lang}`);
     if (translations[lang].story.body.length !== story.body.length) problems.push(`la nota en ${lang} tiene que tener ${story.body.length} párrafos`);
@@ -451,6 +452,21 @@ class StopError extends Error {
   }
 }
 
+/**
+ * El verificador a veces responde {"errores":[] sin la llave final, sobre todo cuando no hay errores.
+ * Agrega sólo esa llave: si quedó cortado en otra parte sigue sin ser JSON y devuelve null.
+ */
+export function closeJson(partial) {
+  if (typeof partial !== 'string') return null;
+  const closed = `${partial.trim()}}`;
+  try {
+    JSON.parse(closed);
+    return closed;
+  } catch {
+    return null;
+  }
+}
+
 async function askGroq(options, system, user, key) {
   for (let attempt = 1; ; attempt += 1) {
     const response = await fetch(GROQ_URL, {
@@ -472,8 +488,8 @@ async function askGroq(options, system, user, key) {
     }
     const { error } = await response.json().catch(() => ({}));
     const detail = `Groq (${options.model}) respondió HTTP ${response.status}: ${error?.message ?? 'sin detalle'}`;
-    // El modelo no llegó a armar un JSON válido: cuenta como intento fallido.
-    if (error?.code === 'json_validate_failed') return null;
+    // El modelo no armó un JSON válido: si sólo faltó la llave final se usa igual; si no, cuenta como intento fallido.
+    if (error?.code === 'json_validate_failed') return closeJson(error.failed_generation);
     if ([401, 403, 404].includes(response.status)) throw new StopError(detail);
     const wait = Number(response.headers.get('retry-after')) || attempt * 5;
     if (response.status === 429 && wait > MAX_WAIT_SECONDS) {
