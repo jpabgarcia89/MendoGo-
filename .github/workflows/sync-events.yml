@@ -2,7 +2,7 @@ name: Actualizar eventos
 
 on:
   schedule:
-    - cron: '0 11 * * *' # 08:00 en Mendoza
+    - cron: '17 8 * * *' # 05:17 en Mendoza (GitHub puede demorarla varias horas)
   workflow_dispatch:
 
 permissions:
