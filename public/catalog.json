@@ -1,50 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-29T19:41:07.725Z",
+ "generatedAt": "2026-12-30T16:16:43.509Z",
  "events": [
-  {
-   "id": "alta-fidelidad-edicion-verano",
-   "title": "Alta fidelidad Edición Verano – Soda Stereo y Virus",
-   "subtitle": "Escucha de discos de Soda Stereo y Virus",
-   "group": "Música",
-   "category": "Rock",
-   "date": "2026-12-29",
-   "time": "20:00",
-   "venue": "Isla del Parque General San Martín",
-   "neighborhood": "Ciudad de Mendoza",
-   "address": "Isla del Parque General San Martín, Ciudad de Mendoza",
-   "artKey": "escenario",
-   "description": "El martes 29 de diciembre a las 20:00 se reproducirán los álbumes “Doble vida” de Soda Stereo y “Locura” de Virus en la isla del lago del Parque General San Martín. La entrada es gratuita y se sugiere llevar repelente, silla o reposera.",
-   "lineup": [],
-   "tiers": [],
-   "free": true,
-   "ticketUrl": "https://www.instagram.com/cultura.mendoza/",
-   "ticketLabel": "Instagram de cultura.mendoza",
-   "sourceUrl": "https://inmendoza.com/evento/alta-fidelidad-edicion-verano/",
-   "imageUrl": "https://images.unsplash.com/photo-1616714109948-c74fe5029a4d?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8dmlueWwlMjBsaXN0ZW5pbmclMjBldmVudHxlbnwxfDF8fHwxNzk4NDkxMTcwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
-  },
-  {
-   "id": "cachengueoo-2",
-   "title": "Cachengueoo – Néstor en Bloque",
-   "subtitle": "Néstor en Bloque en Cachengueoo",
-   "group": "Música",
-   "category": "Fiesta",
-   "date": "2026-12-29",
-   "time": "21:00",
-   "venue": "Cachengueoo",
-   "neighborhood": "Ciudad de Mendoza",
-   "address": "Acceso Este 5521, Mendoza",
-   "artKey": "club",
-   "description": "El 29 de diciembre a las 21:00, Cachengueoo abre su espacio al aire libre en Acceso Este 5521 para una noche de música y baile con Néstor en Bloque. El Cache se prepara para dar inicio al fin de semana con buena música y mucho baile.",
-   "lineup": [
-    "Néstor en Bloque"
-   ],
-   "tiers": [],
-   "ticketUrl": "https://www.passline.com/sitio-evento/cachengueoo-outdoor-nestor-en-bloque-en-vivo",
-   "ticketLabel": "Passline",
-   "sourceUrl": "https://inmendoza.com/evento/cachengueoo-2/",
-   "imageUrl": "https://images.unsplash.com/photo-1634361178167-77c8f459103e?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMG11c2ljJTIwY29uY2VydHxlbnwxfDF8fHwxNzk4NDY1ODQ4fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
-  },
   {
    "id": "hasta-el-24-12-muestra-generos-del-genero",
    "title": "Muestra Géneros del género",
@@ -129,6 +86,27 @@
    "ticketLabel": "Entradaweb",
    "sourceUrl": "https://inmendoza.com/evento/planazo-en-el-parque/",
    "imageUrl": "https://images.unsplash.com/photo-1593034509785-5b17ba49f683?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMGNpbmVtYSUyMHBpY25pY3xlbnwxfDF8fHwxNzk4NDY1ODQ5fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "la-canada",
+   "title": "Un Ciclo Redondo en La Cañada – Oktubre",
+   "subtitle": "Disco completo de Los Redondos con visuales",
+   "group": "Música",
+   "category": "Rock",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "venue": "La Cañada Bar",
+   "neighborhood": "Mendoza",
+   "address": "La Cañada Bar, Mendoza",
+   "artKey": "club",
+   "description": "Se reproducirá el disco completo de Los Redondos en orden original, acompañado de visuales, a partir de las 21:00 en La Cañada Bar. La entrada es libre y gratuita hasta agotar la capacidad del local.",
+   "lineup": [],
+   "tiers": [],
+   "free": true,
+   "ticketUrl": "https://www.instagram.com/lacanadabar/",
+   "ticketLabel": "Instagram de La Cañada Bar",
+   "sourceUrl": "https://inmendoza.com/evento/la-canada/",
+   "imageUrl": "https://images.unsplash.com/photo-1717978227391-fe68c7a9e02a?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8cm9jayUyMGNvbmNlcnQlMjBiYXJ8ZW58MXwxfHx8MTc5ODY0NzM4N3ww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "pez-de-montana",
@@ -440,6 +418,27 @@
    "imageUrl": "https://images.unsplash.com/photo-1630395822970-acd6a691d97e?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8ZWxlY3Ryb25pYyUyMHBhcnR5fGVufDF8MXx8fDE3OTg0OTExNzJ8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "sunset-el-roble-3",
+   "title": "Sunset El Roble",
+   "subtitle": "Sunset en El Roble Wake Complex",
+   "group": "Música",
+   "category": "Sunset",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "venue": "El Roble Wake Complex",
+   "neighborhood": "Maipú",
+   "address": "Julio Argentino Roca 2787-3767, Coquimbito, Maipú",
+   "lineupKind": "people",
+   "artKey": "club",
+   "description": "El 1 de enero a las 18:00 la playita del El Roble Wake Complex abre sus puertas para que disfrutes y bailes con tus amigos. Es una propuesta clásica que siempre funciona para pasar un buen rato.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://venti.live/evento/sunset-el-roble-2-01",
+   "ticketLabel": "Venti",
+   "sourceUrl": "https://inmendoza.com/evento/sunset-el-roble-3/",
+   "imageUrl": "https://images.unsplash.com/photo-1610816931633-564daed99c91?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8c3Vuc2V0JTIwcGFydHklMjBiZWFjaHxlbnwxfDF8fHwxNzk4NjQ3Mzg4fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "hiper-jump",
    "title": "Hiper Jump",
    "subtitle": "Inflable gigante en Arena Maipú",
@@ -543,7 +542,8 @@
    "tiers": [],
    "ticketUrl": "https://www.instagram.com/aisushi.ar/",
    "ticketLabel": "Instagram de Ai Sushi",
-   "sourceUrl": "https://inmendoza.com/evento/ai/"
+   "sourceUrl": "https://inmendoza.com/evento/ai/",
+   "imageUrl": "https://images.unsplash.com/photo-1615361200098-9e630ec29b4e?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8c3VzaGklMjBzdW1tZXIlMjBuaWdodHxlbnwxfDF8fHwxNzk4NjQ3Mzg4fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "sabado-cachengue-bosco-sunset-2",
@@ -640,7 +640,8 @@
    "tiers": [],
    "ticketUrl": "https://www.instagram.com/arte.vash/",
    "ticketLabel": "Instagram de @arte.vash",
-   "sourceUrl": "https://inmendoza.com/evento/hasta-el-17-02-muestra-animalurgia/"
+   "sourceUrl": "https://inmendoza.com/evento/hasta-el-17-02-muestra-animalurgia/",
+   "imageUrl": "https://images.unsplash.com/photo-1788145749363-376805f927f2?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bWV0YWwlMjBzY3VscHR1cmUlMjBleGhpYml0aW9ufGVufDF8MXx8fDE3OTg2NDczODl8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole",
@@ -740,6 +741,31 @@
    "imageUrl": "https://images.unsplash.com/photo-1738391788925-d130a4993d50?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8YXJ0JTIwZXhoaWJpdGlvbiUyMGdhbGxlcnl8ZW58MXwxfHx8MTc5ODU3MDgzM3ww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "muestra-lo-intimo-de-lo-humano",
+   "title": "Muestra Lo íntimo de lo humano",
+   "subtitle": "Exposición de Magdalena Benegas",
+   "group": "Espectáculos",
+   "category": "Muestra",
+   "date": "2027-01-04",
+   "endDate": "2027-03-31",
+   "time": "19:00",
+   "venue": "Espacio Contemporáneo de Arte Eliana Molinelli",
+   "neighborhood": "Ciudad",
+   "address": "Espacio Contemporáneo de Arte Eliana Molinelli, Ciudad, Mendoza",
+   "lineupKind": "people",
+   "artKey": "escenario",
+   "description": "La muestra de Magdalena Benegas se presenta en el Espacio Contemporáneo de Arte Eliana Molinelli, Ciudad, del 4 de enero al 31 de marzo, con horario de apertura a las 19:00. La entrada es gratuita.",
+   "lineup": [
+    "Magdalena Benegas"
+   ],
+   "tiers": [],
+   "free": true,
+   "ticketUrl": "https://inmendoza.com/evento/muestra-lo-intimo-de-lo-humano/",
+   "ticketLabel": "inMendoza",
+   "sourceUrl": "https://inmendoza.com/evento/muestra-lo-intimo-de-lo-humano/",
+   "imageUrl": "https://images.unsplash.com/photo-1605999081451-4436bf1d0d88?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8Y29udGVtcG9yYXJ5JTIwYXJ0JTIwZXhoaWJpdGlvbnxlbnwxfDF8fHwxNzk4NjQ3MzkwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "muestra-de-barro-y-silencio",
    "title": "Muestra «De barro y silencio»",
    "subtitle": "Obras de Ángeles Díaz y Andrés Casciani",
@@ -782,7 +808,8 @@
    "tiers": [],
    "ticketUrl": "https://www.entradaweb.com.ar/evento/b2e11ef0/step/1",
    "ticketLabel": "Entradaweb",
-   "sourceUrl": "https://inmendoza.com/evento/cementerio-nocturno-cantar-de-las-acequias/"
+   "sourceUrl": "https://inmendoza.com/evento/cementerio-nocturno-cantar-de-las-acequias/",
+   "imageUrl": "https://images.unsplash.com/photo-1697808375768-a4f640376b17?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8Y2VtZXRlcnklMjBuaWdodHxlbnwxfDF8fHwxNzk4NjQ3MzkwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "vino-sin-mantel",
@@ -825,6 +852,27 @@
    "ticketLabel": "Venti",
    "sourceUrl": "https://inmendoza.com/evento/bosco-sunset-viernes-2/",
    "imageUrl": "https://images.unsplash.com/photo-1708449530105-ea7d453a6f89?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8c3Vuc2V0JTIwY2x1YiUyMHBhcnR5fGVufDF8MXx8fDE3OTg1NzA4MzR8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "sunset-el-roble",
+   "title": "Sunset El Roble",
+   "subtitle": "Sunset con cachengue en El Roble",
+   "group": "Música",
+   "category": "Cachengue",
+   "date": "2027-01-09",
+   "time": "18:00",
+   "venue": "El Roble Wake Complex",
+   "neighborhood": "Maipú",
+   "address": "Julio Argentino Roca 2787-3767, Coquimbito, Maipú",
+   "lineupKind": "people",
+   "artKey": "club",
+   "description": "El complejo El Roble Wake abre su playita para un sunset a las 18:00, con música y ambiente de cachengue. Es una buena excusa para juntarse con amigos, divertirse y bailar.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://venti.live/evento/sunset-el-roble-9-12",
+   "ticketLabel": "Venti",
+   "sourceUrl": "https://inmendoza.com/evento/sunset-el-roble/",
+   "imageUrl": "https://images.unsplash.com/photo-1633946344351-658f1043b211?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8c3Vuc2V0JTIwcGFydHklMjBiZWFjaHxlbnwxfDF8fHwxNzk4NjQ3Mzg4fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "sabado-cachengue-by-bosco-sunset-2",
@@ -913,6 +961,53 @@
    "imageUrl": "https://images.unsplash.com/photo-1770520871616-d7379585fc9a?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMGNpbmVtYXxlbnwxfDF8fHwxNzk4NTcwODM3fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "relatos-nocturnos-clasicos-del-suspenso",
+   "title": "Relatos Nocturnos: Clásicos del Suspenso",
+   "subtitle": "Cuentos de misterio en la Reserva Natural",
+   "group": "Espectáculos",
+   "category": "Narrativa",
+   "date": "2027-01-14",
+   "endDate": "2027-01-28",
+   "time": "20:30",
+   "venue": "Reserva Natural Divisadero Largo",
+   "neighborhood": "Mendoza",
+   "address": "Reserva Natural Divisadero Largo, Mendoza",
+   "lineupKind": "people",
+   "artKey": "escenario",
+   "description": "Funciones el 14 y el 28 de enero a las 20:30 en la Reserva Natural Divisadero Largo. Relatos de suspenso narrados por el actor Pedro Contreras, dirigidos a mayores de 16 años. Se recomienda llevar manta, colchoneta o reposera liviana, agua, mate, abrigo y repelente.",
+   "lineup": [
+    "Pedro Contreras"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/5e8e4ee9/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/relatos-nocturnos-clasicos-del-suspenso/",
+   "imageUrl": "https://images.unsplash.com/photo-1536152470836-b943b246224c?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bmlnaHQlMjBzdG9yeXRlbGxpbmclMjBuYXR1cmV8ZW58MXwxfHx8MTc5ODY0NzM5MXww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "astroturismo-snack-wine",
+   "title": "Astroturismo Snack & Wine",
+   "subtitle": "Snack & Wine bajo las estrellas",
+   "group": "Gastronomía",
+   "category": "Vino",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "venue": "Club Tapiz",
+   "neighborhood": "Mendoza",
+   "address": "Ruta 60 Km 2.5 Pedro Molina s/n, Mendoza",
+   "lineupKind": "people",
+   "artKey": "vino",
+   "description": "El 15 de enero a las 19:00 en Club Tapiz (Ruta 60 Km 2.5) se ofrece un snack con tabla de quesos y fiambres, una copa de espumante y una degustación de vinos de la casa, acompañados de una charla de astronomía y observación del cielo con telescopios o software interactivo.",
+   "lineup": [
+    "Walter García"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/7df74678/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/astroturismo-snack-wine/",
+   "imageUrl": "https://images.unsplash.com/photo-1595075747380-39a2f9d2a009?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8d2luZSUyMGFzdHJvbm9teSUyMG5pZ2h0fGVufDF8MXx8fDE3OTg2NDczOTJ8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "bosco-sunset-viernes",
    "title": "Bosco Sunset Viernes",
    "subtitle": "Sunset con baile hasta la madrugada",
@@ -973,6 +1068,27 @@
    "ticketLabel": "Fever",
    "sourceUrl": "https://inmendoza.com/evento/the-jazz-room-tributo-a-frank-sinatra-y-louis-armstrong/",
    "imageUrl": "https://images.unsplash.com/photo-1526749464606-83091e34a261?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8amF6eiUyMGNvbmNlcnR8ZW58MXwxfHx8MTc5ODU3MDgzOHww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "tour-divisadero",
+   "title": "Tour Divisadero",
+   "subtitle": "Trekking nocturno en la Reserva Divisadero",
+   "group": "Excursiones",
+   "category": "Trekking",
+   "date": "2027-01-16",
+   "time": "19:30",
+   "venue": "Reserva Divisadero Largo",
+   "neighborhood": "Mendoza",
+   "address": "Ruta Prov. 99, Mendoza",
+   "lineupKind": "people",
+   "artKey": "excursion",
+   "description": "El 16 de enero a las 19:30 se parte desde la Reserva Divisadero Largo, Ruta Prov. 99. El recorrido dura 2 h 30 min, con dificultad media. Para reservar, ingresá al sitio de Entradaweb.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/6df3eea8/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/tour-divisadero/",
+   "imageUrl": "https://images.unsplash.com/photo-1623228676065-7d44db19768b?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bmlnaHQlMjB0cmVra2luZyUyMG5hdHVyZXxlbnwxfDF8fHwxNzk4NjQ3MzkyfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "concierto-secreto-por-nomade",
@@ -1040,6 +1156,27 @@
    "imageUrl": "https://images.unsplash.com/photo-1622743941533-cde694bff56a?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Nnx8ZWxlY3Ryb25pYyUyMGNsdWIlMjBuaWdodHxlbnwxfDF8fHwxNzk4NTcwODMyfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "tour-aventura-villavicencio-park",
+   "title": "Tour Aventura: Villavicencio Park",
+   "subtitle": "Montaña, naturaleza y adrenalina",
+   "group": "Excursiones",
+   "category": "Aventura",
+   "date": "2027-01-17",
+   "time": "08:00",
+   "venue": "Explanada De La Municipalidad Capital",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "9 de Julio 500, Ciudad",
+   "lineupKind": "people",
+   "artKey": "excursion",
+   "description": "El tour parte a las 08:00 desde la Explanada de la Municipalidad (9 de Julio 500) y se extiende hasta las 18:00. Incluye traslado en Andes Truck, ingreso a la Reserva Natural Villavicencio, actividad de arborismo (peso máximo 100 kg), almuerzo de hamburguesa con papas y bebida, y recorrido al Segundo Mirador.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/373f24f6/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/tour-aventura-villavicencio-park/",
+   "imageUrl": "https://images.unsplash.com/photo-1610715897403-6bd03a9002a9?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bW91bnRhaW4lMjBhZHZlbnR1cmUlMjB0cmVrfGVufDF8MXx8fDE3OTg2NDczOTN8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "konstantin-sibold-en-las-palapas",
    "title": "Konstantin Sibold en Las Palapas",
    "subtitle": "Opening 2027 en Las Palapas",
@@ -1060,6 +1197,116 @@
    "ticketLabel": "laspalapastickets.com",
    "sourceUrl": "https://inmendoza.com/evento/konstantin-sibold-en-las-palapas/",
    "imageUrl": "https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8M3x8Y29uY2VydCUyMGxpdmUlMjBzdGFnZXxlbnwxfDF8fHwxNzk4NTcwODQwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "clasicos-eternos-lentos-inolvidables",
+   "title": "Clásicos Eternos – Lentos Inolvidables",
+   "subtitle": "Nave Cultural con clásicos de los 80, 90 y 2000",
+   "group": "Música",
+   "category": "Danza",
+   "date": "2027-01-17",
+   "time": "19:00",
+   "venue": "Nave Cultural",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "Av. España 2110, Ciudad de Mendoza",
+   "lineupKind": "people",
+   "artKey": "club",
+   "description": "El evento se realizará en la Nave Cultural de la Ciudad de Mendoza, a partir de las 19:00 y hasta la medianoche. Se recorrerá la música de los ‘80, ‘90 y 2000, con ritmo para bailar. Las entradas se gestionan en Entradaweb.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/1bc9cd76/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/clasicos-eternos-lentos-inolvidables/",
+   "imageUrl": "https://images.unsplash.com/photo-1795589473431-1353fe25eb18?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8cmV0cm8lMjBkYW5jZSUyMHBhcnR5fGVufDF8MXx8fDE3OTg2NDczOTR8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "cementerio-nocturno",
+   "title": "Cementerio Nocturno: Gobernadores",
+   "subtitle": "Recorrido nocturno por el Cementerio",
+   "group": "Excursiones",
+   "category": "Tours",
+   "date": "2027-01-19",
+   "time": "20:00",
+   "venue": "Cementerio de la Ciudad",
+   "neighborhood": "Las Heras",
+   "address": "San Martín 1100, Las Heras",
+   "lineupKind": "people",
+   "artKey": "excursion",
+   "description": "El recorrido nocturno inicia a las 20:00 en el Cementerio de la Ciudad y es gratuito, con cupos limitados. El portón se cierra una vez comenzada la visita, sin excepción. Las entradas pueden reservarse en Entradaweb a partir del lunes 18 de enero a las 09:00.",
+   "lineup": [],
+   "tiers": [],
+   "free": true,
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/63c025b7/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/cementerio-nocturno/",
+   "imageUrl": "https://images.unsplash.com/photo-1640437117448-c3d5acd64d25?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bmlnaHQlMjBjZW1ldGVyeSUyMHRvdXJ8ZW58MXwxfHx8MTc5ODY0NzM5NXww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "yoga-entre-cerros",
+   "title": "Yoga entre Cerros",
+   "subtitle": "Yoga al atardecer en la Reserva Natural",
+   "group": "Excursiones",
+   "category": "Yoga",
+   "date": "2027-01-20",
+   "time": "19:30",
+   "venue": "Reserva Natural Divisadero Largo",
+   "neighborhood": "Mendoza",
+   "address": "Reserva Natural Divisadero Largo, Mendoza",
+   "lineupKind": "people",
+   "artKey": "taller",
+   "description": "Clase de yoga al atardecer en la Reserva Natural Divisadero Largo, el 20 de enero a las 19:30. La sesión dura 1 h 30 min y está abierta a todos los niveles; basta con llevar mat o colchoneta.",
+   "lineup": [
+    "Natalia Chacón"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/40219826/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/yoga-entre-cerros/",
+   "imageUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8eW9nYSUyMG5hdHVyZSUyMHN1bnNldHxlbnwxfDF8fHwxNzk4NjQ3Mzk1fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "astroturismo",
+   "title": "Astroturismo",
+   "subtitle": "Recorrido guiado y observación de la Superluna",
+   "group": "Excursiones",
+   "category": "Astronomía",
+   "date": "2027-01-22",
+   "time": "19:00",
+   "venue": "Terraza Mirador Jardín Arq. Gerardo Andía",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "Terraza Mirador Jardín Arq. Gerardo Andía (Municipalidad de Ciudad)",
+   "lineupKind": "people",
+   "artKey": "excursion",
+   "description": "El 22 de enero a las 19:00 se realizará en la Terraza Mirador Jardín Arq. Gerardo Andía, de la Municipalidad de Ciudad, un recorrido guiado con observación de la Superluna y charlas de divulgación científica. Se ofrecerá un cóctel de bienvenida antes de iniciar la actividad.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/ee0db8d6/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/astroturismo/",
+   "imageUrl": "https://images.unsplash.com/photo-1472552944129-b035e9ea3744?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bmlnaHQlMjBza3klMjBvYnNlcnZhdGlvbnxlbnwxfDF8fHwxNzk4NjQ3Mzk2fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "obra-risa-maestra",
+   "title": "Risa Maestra",
+   "subtitle": "Marita Parangachully vuelve al aula",
+   "group": "Espectáculos",
+   "category": "Teatro",
+   "date": "2027-01-22",
+   "time": "22:00",
+   "venue": "Teatro Municipal Julio Quintanilla",
+   "neighborhood": "Ciudad",
+   "address": "Plaza Independencia, Ciudad",
+   "lineupKind": "people",
+   "artKey": "escenario",
+   "description": "Risa Maestra se presenta el 22 de enero a las 22:00 en el Teatro Municipal Julio Quintanilla, Plaza Independencia, Ciudad. Las entradas se compran en Entradaweb.",
+   "lineup": [
+    "Víctor Di Nasso"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/8cdd9ecc/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/obra-risa-maestra/",
+   "imageUrl": "https://images.unsplash.com/photo-1545129139-1beb780cf337?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8dGhlYXRlciUyMGNvbWVkeSUyMHN0YWdlfGVufDF8MXx8fDE3OTg2NDczOTZ8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "isidris-sunset",
@@ -1105,6 +1352,30 @@
    "imageUrl": "https://images.unsplash.com/photo-1744921051330-19ca331b27a5?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8Y2FuZGxlbGlnaHQlMjBjb25jZXJ0JTIwbXVzaWN8ZW58MXwxfHx8MTc5ODU3MDg0MXww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "amor-a-primera-risa",
+   "title": "Amor a primera risa",
+   "subtitle": "Stand‑up interactivo de Leti Gili y Esteban Agnello",
+   "group": "Espectáculos",
+   "category": "Stand up",
+   "date": "2027-01-23",
+   "time": "22:00",
+   "venue": "Teatro Municipal Julio Quintanilla",
+   "neighborhood": "Ciudad",
+   "address": "Plaza Independencia, Ciudad",
+   "lineupKind": "people",
+   "artKey": "escenario",
+   "description": "Obra de humor interactivo con Leti Gili y Esteban Agnello. Se presenta el 23 de enero a las 22:00 en el Teatro Municipal Julio Quintanilla. Las entradas se gestionan en Entradaweb.",
+   "lineup": [
+    "Leti Gili",
+    "Esteban Agnello"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/4c2f0045/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/amor-a-primera-risa/",
+   "imageUrl": "https://images.unsplash.com/photo-1565798846807-2af22c843402?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8Y29tZWR5JTIwdGhlYXRlciUyMGxpdmV8ZW58MXwxfHx8MTc5ODY0NzM5N3ww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "soundexile-en-el-atico-club",
    "title": "Soundexile en El Ático Club",
    "subtitle": "Soundexile en El Ático Club, noche de música y baile",
@@ -1125,6 +1396,96 @@
    "ticketLabel": "Venti",
    "sourceUrl": "https://inmendoza.com/evento/soundexile-en-el-atico-club/",
    "imageUrl": "https://images.unsplash.com/photo-1699730164892-d7c433524ff3?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8NHx8bmlnaHQlMjBjbHViJTIwcGFydHl8ZW58MXwxfHx8MTc5ODU3MDg0MHww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari",
+   "title": "Rivadavia canta al país: Abel Pintos y Rodrigo Tapari",
+   "subtitle": "Abel Pintos y Rodrigo Tapari",
+   "group": "Música",
+   "category": "Música popular",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "venue": "Polideportivo Municipal De Rivadavia",
+   "neighborhood": "Rivadavia",
+   "address": "Dr. Musino, Rivadavia",
+   "artKey": "escenario",
+   "description": "El 30 de enero a las 19:00 el Polideportivo Municipal de Rivadavia acoge el Festival Nacional Rivadavia Canta al País con Abel Pintos y Rodrigo Tapari. Las entradas están disponibles en Entradaweb.",
+   "lineup": [
+    "Abel Pintos",
+    "Rodrigo Tapari"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/4077130d/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari/",
+   "imageUrl": "https://images.unsplash.com/photo-1634361178167-77c8f459103e?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bXVzaWMlMjBmZXN0aXZhbCUyMG91dGRvb3J8ZW58MXwxfHx8MTc5ODY0NzM5OHww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "agustin-saitta-presenta-precuela",
+   "title": "Precuela",
+   "subtitle": "Mentalismo, humor y participación del público",
+   "group": "Espectáculos",
+   "category": "Magia",
+   "date": "2027-01-30",
+   "time": "22:00",
+   "venue": "Teatro Municipal Julio Quintanilla",
+   "neighborhood": "Ciudad",
+   "address": "Plaza Independencia, Ciudad",
+   "lineupKind": "people",
+   "artKey": "escenario",
+   "description": "El espectáculo se realizará el 30 de enero a las 22:00 en el Teatro Municipal Julio Quintanilla, en Plaza Independencia, Ciudad.",
+   "lineup": [
+    "Agustín Saitta"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/08464e40/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/agustin-saitta-presenta-precuela/",
+   "imageUrl": "https://images.unsplash.com/photo-1731703848263-23446635043c?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8bWFnaWMlMjB0aGVhdGVyJTIwc2hvd3xlbnwxfDF8fHwxNzk4NjQ3Mzk4fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "tour-aventura-potrerillos",
+   "title": "Tour Aventura: Potrerillos",
+   "subtitle": "Rafting, yoga y paisaje en Potrerillos",
+   "group": "Excursiones",
+   "category": "Aventura",
+   "date": "2027-01-31",
+   "time": "09:00",
+   "venue": "Explanada Municipal",
+   "neighborhood": "Ciudad de Mendoza",
+   "address": "9 de Julio 500, Ciudad de Mendoza",
+   "lineupKind": "people",
+   "artKey": "excursion",
+   "description": "El 31 de enero sale a las 09:00 desde la Explanada Municipal. El tour incluye un descenso de 12 km en rafting por el Río Mendoza y una sesión de yoga con vista al lago. Además tendrás tiempo libre para disfrutar del paisaje y la oferta gastronómica del parador.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/3c722aa3/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/tour-aventura-potrerillos/",
+   "imageUrl": "https://images.unsplash.com/photo-1570634345576-3510d21d244f?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8cml2ZXIlMjBhZHZlbnR1cmUlMjB0b3VyfGVufDF8MXx8fDE3OTg2NDczOTl8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
+   "id": "rivadavia-canta-al-pais-damas-gratis-y-desakta2",
+   "title": "Rivadavia canta al país: Damas Gratis y Desakta2",
+   "subtitle": "Dos noches en el Polideportivo Municipal",
+   "group": "Música",
+   "category": "Música popular",
+   "date": "2027-01-31",
+   "time": "19:00",
+   "venue": "Polideportivo Municipal De Rivadavia",
+   "neighborhood": "Rivadavia",
+   "address": "Dr. Musino, Rivadavia",
+   "artKey": "escenario",
+   "description": "El 31 de enero a las 19:00 se realizará el Festival Nacional Rivadavia Canta al País en el Polideportivo Municipal de Rivadavia (Dr. Musino). En el cartel actúan Damas Gratis y Desakta2. Las entradas se adquieren en Entradaweb.",
+   "lineup": [
+    "Damas Gratis",
+    "Desakta2"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/4077130d/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/rivadavia-canta-al-pais-damas-gratis-y-desakta2/",
+   "imageUrl": "https://images.unsplash.com/photo-1619229725920-ac8b63b0631a?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8bXVzaWMlMjBmZXN0aXZhbCUyMGNyb3dkfGVufDF8MXx8fDE3OTg2NDc0MDB8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "reik-en-mendoza",
@@ -1188,7 +1549,8 @@
    "tiers": [],
    "ticketUrl": "https://feverup.com/m/802971",
    "ticketLabel": "Fever",
-   "sourceUrl": "https://inmendoza.com/evento/ricardo-montaner-en-mendoza/"
+   "sourceUrl": "https://inmendoza.com/evento/ricardo-montaner-en-mendoza/",
+   "imageUrl": "https://images.unsplash.com/photo-1577648884063-1d3d1477b8a7?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8N3x8Y29uY2VydCUyMGxpdmUlMjBtdXNpY3xlbnwxfDF8fHwxNzk4NjQ3NDAwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "marcela-morelo-en-mendoza",
@@ -1214,7 +1576,8 @@
    "tiers": [],
    "ticketUrl": "https://www.tuentrada.com/marcela-morelo-mza",
    "ticketLabel": "Tu Entrada",
-   "sourceUrl": "https://inmendoza.com/evento/marcela-morelo-en-mendoza/"
+   "sourceUrl": "https://inmendoza.com/evento/marcela-morelo-en-mendoza/",
+   "imageUrl": "https://images.unsplash.com/photo-1509824227185-9c5a01ceba0d?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8M3x8bGl2ZSUyMG11c2ljJTIwY29uY2VydHxlbnwxfDF8fHwxNzk4NjQ3NDAxfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "la-vin-los-totora",
@@ -1236,7 +1599,8 @@
    "tiers": [],
    "ticketUrl": "https://www.ticketek.com.ar/la-vin/arena-maipu",
    "ticketLabel": "Ticketek",
-   "sourceUrl": "https://inmendoza.com/evento/la-vin-los-totora/"
+   "sourceUrl": "https://inmendoza.com/evento/la-vin-los-totora/",
+   "imageUrl": "https://images.unsplash.com/photo-1610065333275-b3e5c63fc872?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8d2luZSUyMGZlc3RpdmFsJTIwbmlnaHR8ZW58MXwxfHx8MTc5ODY0NzQwMnww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "god-save-the-queen",
@@ -1257,7 +1621,8 @@
    "tiers": [],
    "ticketUrl": "https://www.ticketek.com.ar/dios-salve-la-reina/arena-maipu",
    "ticketLabel": "Ticketek",
-   "sourceUrl": "https://inmendoza.com/evento/god-save-the-queen/"
+   "sourceUrl": "https://inmendoza.com/evento/god-save-the-queen/",
+   "imageUrl": "https://images.unsplash.com/photo-1583795311768-2ef98ac78740?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8NHx8cm9jayUyMGNvbmNlcnQlMjB0cmlidXRlfGVufDF8MXx8fDE3OTg2NDc0MDN8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "duki-en-mendoza",
@@ -1279,6 +1644,28 @@
    "ticketUrl": "https://www.ticketek.com.ar/duki/arena-maipu",
    "ticketLabel": "Ticketek",
    "sourceUrl": "https://inmendoza.com/evento/duki-en-mendoza/"
+  },
+  {
+   "id": "bardero-en-mendoza",
+   "title": "BARDERO$",
+   "subtitle": "Dúo de rap C.R.O y Homer El Mero Mero",
+   "group": "Música",
+   "category": "Rap",
+   "date": "2027-06-19",
+   "time": "22:00",
+   "venue": "Arena Maipú",
+   "neighborhood": "Maipú",
+   "address": "Arena Maipú, Maipú, Mendoza",
+   "artKey": "escenario",
+   "description": "Bardero$ se presentará en Arena Maipú el 19 de junio a las 22:00, como parte de su World Tour 2027 tras el lanzamiento del álbum “MALA VIDA”. El dúo está formado por C.R.O y Homer El Mero Mero.",
+   "lineup": [
+    "C.R.O",
+    "Homer El Mero Mero"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.ticketek.com.ar/barderos/arena-maipu",
+   "ticketLabel": "Ticketek",
+   "sourceUrl": "https://inmendoza.com/evento/bardero-en-mendoza/"
   }
  ],
  "stories": {
@@ -1305,14 +1692,6 @@
    "body": [
     "Basándose en los planteos de la historiadora Griselda Pollock, la exposición analiza los géneros tradicionales – desnudos, maternidades, alegorías, retratos – y cómo han servido de signo dentro de sociedades patriarcales.",
     "A través de obras del patrimonio institucional, el recorrido muestra tensiones y miradas críticas que cuestionan los modelos establecidos, invitando al público a reconocer contradicciones y posibilidades de transformación."
-   ]
-  },
-  "cachengueoo-2": {
-   "headline": "Néstor en Bloque en Cachengueoo",
-   "teaser": "Una noche de música y baile al aire libre en el Cache.",
-   "body": [
-    "El ambiente será de cielo abierto, con buena música y mucho baile para arrancar el fin de semana.",
-    "El encuentro es el 29 de diciembre a las 21:00 en Acceso Este 5521, Mendoza. Las entradas se adquieren en Passline."
    ]
   },
   "planazo-en-el-parque": {
@@ -1391,15 +1770,6 @@
     "El evento propone recibir el nuevo año bajo las estrellas de Vistalba, con un buffet por estaciones que incluye opciones vegetarianas y sin TACC.",
     "Durante la noche se servirán vinos de la finca y alternativas sin alcohol, y a la medianoche habrá un brindis para dar la bienvenida al 2027.",
     "La música al aire libre acompañará la celebración hasta las dos de la mañana. La cita es a las 21:00 en Bali Andino, Guardia Vieja, Luján de Cuyo, y las entradas se pueden conseguir en Entradaweb."
-   ]
-  },
-  "alta-fidelidad-edicion-verano": {
-   "headline": "Una noche de discos icónicos en la isla",
-   "teaser": "Se escuchan los álbumes “Doble vida” y “Locura” con sonido de alta fidelidad.",
-   "body": [
-    "Alta fidelidad edición verano propone una escucha atenta de dos discos fundamentales de la música argentina, reproducidos con equipo de primer nivel para una calidad óptima.",
-    "Antes de cada disco hay una charla breve para ponerlo en contexto, y durante la escucha la idea es silenciar los celulares. Conviene llevar repelente, silla o reposera.",
-    "Es el martes 29 de diciembre a las 20:00 en la isla del lago del Parque General San Martín. La entrada es gratuita."
    ]
   },
   "pez-de-montana": {
@@ -1767,6 +2137,174 @@
     "La curaduría de Romina Iacobucci reúne obras realizadas en distintos momentos y las sitúa en diálogo con los breves preludios de Erik Satie, creando una atmósfera que invita a observar el metal como memoria.",
     "La exposición está abierta al público en ASH Espacio Cultural, Maipú, hasta el 17 de febrero."
    ]
+  },
+  "la-canada": {
+   "headline": "Ciclo Redondo: Los Redondos completo en La Cañada",
+   "teaser": "El álbum de Los Redondos se escucha de principio a fin con visuales.",
+   "body": [
+    "El ciclo propone despedir el año reproduciendo íntegramente el disco icónico de Los Redondos, manteniendo el orden original de las canciones.",
+    "Durante la noche se proyectarán visuales que complementan la música, creando una atmósfera más completa.",
+    "El evento será el 30 de diciembre a las 21:00 en La Cañada Bar, con entrada libre y gratuita hasta que se llene el local. Para consultar entradas, visitá el Instagram de La Cañada Bar."
+   ]
+  },
+  "sunset-el-roble-3": {
+   "headline": "Sunset con música en El Roble",
+   "teaser": "Sunset en El Roble Wake Complex",
+   "body": [
+    "Se trata de un plan sencillo y divertido, ideal para organizar con amigos/as y disfrutar del ambiente de la zona.",
+    "El evento se realiza el 1 de enero a partir de las 18:00 en El Roble Wake Complex, Coquimbito, Maipú. Las entradas se gestionan a través de Venti."
+   ]
+  },
+  "sunset-el-roble": {
+   "headline": "Sunset con cachengue en El Roble",
+   "teaser": "Una tarde de música y baile en la playita de Maipú.",
+   "body": [
+    "Cada fin de semana la zona de la playita del Wake Complex se llena de música y buen ambiente para compartir con amigos.",
+    "El evento arranca a las 18:00 del 9 de enero en El Roble Wake Complex, Coquimbito. Las entradas se gestionan a través de Venti."
+   ]
+  },
+  "astroturismo-snack-wine": {
+   "headline": "Noche de astroturismo con vino y snack",
+   "teaser": "Una velada donde el cielo y la copa se encuentran.",
+   "body": [
+    "Se brinda una bienvenida con copa de espumante, seguida de un snack de quesos, fiambres y otras delicias, y la degustación de vinos exclusivos de Club Tapiz.",
+    "Se observará la Luna y otros cuerpos celestes a través de telescopios o, si el clima lo impide, mediante un software interactivo. Cupos limitados; la cita es el 15 de enero a las 19:00 en Club Tapiz (Ruta 60 Km 2.5, Mendoza). Las entradas se gestionan por Entradaweb."
+   ]
+  },
+  "tour-divisadero": {
+   "headline": "Recorrido nocturno por la montaña",
+   "teaser": "Un trekking bajo la luz de la luna para sentir la reserva de forma distinta.",
+   "body": [
+    "Durante la caminata se seguirán circuitos de interpretación que permiten observar los paisajes al atardecer y escuchar la fauna nocturna. La propuesta está pensada para conectar los sentidos con el entorno natural.",
+    "La actividad, de dificultad media, tiene una duración aproximada de dos horas y media y está diseñada para quienes buscan una experiencia distinta en la montaña.",
+    "El encuentro es el 16 de enero a las 19:30 en la Reserva Divisadero Largo (Ruta Prov. 99, Mendoza). Las entradas se gestionan a través de Entradaweb."
+   ]
+  },
+  "tour-aventura-villavicencio-park": {
+   "headline": "Descubrí la montaña de Mendoza en un día",
+   "teaser": "Un tour de aventura que combina arborismo, almuerzo y vistas panorámicas.",
+   "body": [
+    "El recorrido arranca a las 08:00 en la explanada de la Municipalidad (9 de Julio 500) y se extiende hasta las 18:00; el traslado se realiza en vehículos Andes Truck hasta la Reserva Natural Villavicencio.",
+    "Dentro de la reserva se lleva a cabo una actividad de arborismo en Villavicencio Park, con límite de peso de 100 kg, y luego se recorre el panorama hasta el Segundo Mirador.",
+    "El paquete incluye un almuerzo de hamburguesa con papas fritas y bebida, para recargar energías antes de seguir explorando.",
+    "Las entradas se gestionan en Entradaweb, donde podés reservar tu lugar."
+   ]
+  },
+  "clasicos-eternos-lentos-inolvidables": {
+   "headline": "Baile y nostalgia en la Nave Cultural",
+   "teaser": "Clásicos de los 80, 90 y 2000 acompañarán la pista hasta la medianoche.",
+   "body": [
+    "El encuentro reúne los sonidos más recordados de tres décadas, invitando a revivir la energía de la pista de baile.",
+    "Desde las 19:00 hasta la medianoche, los asistentes podrán disfrutar de una selección que combina nostalgia y movimiento.",
+    "El evento se lleva a cabo en la Nave Cultural, Av. España 2110, Ciudad de Mendoza; las entradas se compran en Entradaweb."
+   ]
+  },
+  "cementerio-nocturno": {
+   "headline": "Historias de amor y odio entre lápidas",
+   "teaser": "Un paseo nocturno para conocer vidas de personajes emblemáticos de Mendoza.",
+   "body": [
+    "En esta edición del Cementerio Nocturno se exploran los pasillos del cementerio de la capital, descubriendo anécdotas de amores, desamores y enfrentamientos que marcaron la historia provincial.",
+    "El recorrido arranca a las 20:00 y, sin excepción, el portón se cierra al iniciar la visita, por lo que es importante llegar a tiempo.",
+    "La actividad es gratuita pero con cupos limitados; las entradas se pueden reservar en Entradaweb a partir del lunes 18 de enero a las 09:00."
+   ]
+  },
+  "yoga-entre-cerros": {
+   "headline": "Yoga entre cerros para recargar energía",
+   "teaser": "Una clase guiada por Natalia Chacón que combina posturas restaurativas y respiración en medio de la naturaleza.",
+   "body": [
+    "El objetivo es aliviar tensiones, mejorar la postura y recuperar la movilidad mediante una práctica consciente y suave.",
+    "La sesión está adaptada a todos los niveles, sin necesidad de experiencia previa, y se realiza mientras se contempla el atardecer entre los cerros.",
+    "Se lleva a cabo el 20 de enero a las 19:30 en la Reserva Natural Divisadero Largo; las entradas se pueden adquirir en Entradaweb."
+   ]
+  },
+  "astroturismo": {
+   "headline": "Astroturismo bajo la Superluna",
+   "teaser": "Observación del cielo y charlas científicas en la terraza municipal.",
+   "body": [
+    "Se convoca a la comunidad y a los visitantes a sumarse al primer encuentro de astroturismo del año, con la Superluna como protagonista.",
+    "El programa incluye un cóctel de bienvenida, un paseo guiado por la terraza y sesiones de observación del firmamento acompañadas de charlas de divulgación científica.",
+    "El encuentro es el 22 de enero a las 19:00 en la Terraza Mirador Jardín Arq. Gerardo Andía (Municipalidad de Ciudad). Las entradas se gestionan a través de Entradaweb."
+   ]
+  },
+  "obra-risa-maestra": {
+   "headline": "Humor y nostalgia con Marita Parangachully",
+   "teaser": "Una noche de risas que celebra a los docentes y recuerdos escolares",
+   "body": [
+    "Risa Maestra revive a Marita Parangachully, el personaje creado por Víctor Di Nasso, que vuelve al escenario con una puesta en escena que simula el primer día de clases. La obra combina sátira, ironía y observaciones del día a día, invitando al público a reconocer situaciones comunes.",
+    "A través de preguntas, anécdotas y relatos de viajes por Latinoamérica, la maestra recorre tres décadas de historia, sumando temas de actualidad y recuerdos nostálgicos. Cada intervención busca provocar la risa y la complicidad del espectador.",
+    "El espectáculo se presenta el 22 de enero a las 22:00 en el Teatro Municipal Julio Quintanilla, Plaza Independencia, Ciudad. Las entradas se gestionan en Entradaweb."
+   ]
+  },
+  "amor-a-primera-risa": {
+   "headline": "Humor interactivo en la Plaza Independencia",
+   "teaser": "Leti Gili y Esteban Agnello convierten cada idea del público en escena improvisada.",
+   "body": [
+    "La pareja cómica número uno propone una comedia disparatada donde la imaginación del público es el motor del espectáculo.",
+    "El formato es totalmente interactivo: cualquier palabra o anécdota que propongan se transforma en una escena al instante, generando momentos divertidísimos.",
+    "El 23 de enero a las 22:00 se presentará en el Teatro Municipal Julio Quintanilla (Plaza Independencia, Ciudad). Las entradas están disponibles en Entradaweb."
+   ]
+  },
+  "relatos-nocturnos-clasicos-del-suspenso": {
+   "headline": "Misterio bajo las estrellas en Divisadero Largo",
+   "teaser": "Historias de suspenso cobran vida en la noche mendocina.",
+   "body": [
+    "Tras el éxito del verano pasado, Relatos Nocturnos vuelve para envolver al público en cuentos inquietantes, guiados por la voz del reconocido actor Pedro Contreras.",
+    "Cada función se sitúa en escenarios naturales del piedemonte, donde la oscuridad y el silencio potencian la tensión de las narraciones, con una duración aproximada de una hora y media.",
+    "Las funciones son el 14 y el 28 de enero a las 20:30 en la Reserva Natural Divisadero Largo; la edad mínima es de 16 años y el estacionamiento está vigilado. Para conseguir entradas, consultá el sitio de Entradaweb."
+   ]
+  },
+  "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari": {
+   "headline": "Abel Pintos y Rodrigo Tapari encabezan el festival de Rivadavia",
+   "teaser": "Abel Pintos y Rodrigo Tapari",
+   "body": [
+    "El Festival Nacional Rivadavia Canta al País vuelve a su predio del Polideportivo Municipal para celebrar la tradición musical del departamento.",
+    "El encuentro es el 30 de enero a las 19:00 en el Polideportivo Municipal de Rivadavia, Dr. Musino. Las entradas se gestionan en Entradaweb."
+   ]
+  },
+  "agustin-saitta-presenta-precuela": {
+   "headline": "Mentalismo e humor en Precuela",
+   "teaser": "Una noche donde la mente y la risa se encuentran",
+   "body": [
+    "Precuela combina mentalismo, ilusionismo y humor en una experiencia interactiva que pone al público en el centro de la acción.",
+    "Agustín Saitta, mago mendocino con más de 800 presentaciones y una comunidad de 20 000 seguidores, aporta su estilo único que cruza la lógica con la diversión.",
+    "El 30 de enero a las 22:00, el espectáculo tendrá lugar en el Teatro Municipal Julio Quintanilla (Plaza Independencia, Ciudad). Las entradas se pueden adquirir en Entradaweb."
+   ]
+  },
+  "tour-aventura-potrerillos": {
+   "headline": "Aventura y relax en Potrerillos",
+   "teaser": "Una jornada que combina rafting, yoga y naturaleza en la cordillera mendocina.",
+   "body": [
+    "Comenzarás con la adrenalina del rafting, navegando aproximadamente 12 km de aguas de deshielo bajo la guía de profesionales.",
+    "Después, una sesión de yoga frente al lago te permitirá conectar con el entorno y recuperar energías.",
+    "El resto del día podrás recorrer el paisaje, descansar y disfrutar de la gastronomía del parador, con opción de llevar tu propia comida.",
+    "El encuentro es el 31 de enero a las 09:00 en la Explanada Municipal (9 de Julio 500). Las entradas se adquieren en Entradaweb a partir del 23 de diciembre a las 10:00 h."
+   ]
+  },
+  "rivadavia-canta-al-pais-damas-gratis-y-desakta2": {
+   "headline": "Festival de música popular en Rivadavia",
+   "teaser": "Damas Gratis y Desakta2 encabezan la noche del 31 de enero",
+   "body": [
+    "El Festival Nacional Rivadavia Canta al País regresa este verano como punto de encuentro del departamento y de la zona Este de Mendoza, celebrando la tradición musical local.",
+    "En el predio del Polideportivo Municipal de Rivadavia, a partir de las 19:00, se presentan Damas Gratis y Desakta2.",
+    "Las entradas están disponibles en Entradaweb."
+   ]
+  },
+  "muestra-lo-intimo-de-lo-humano": {
+   "headline": "Un recorrido íntimo por la figura humana",
+   "teaser": "Magdalena Benegas exhibe más de veinte años de dibujo y grabado.",
+   "body": [
+    "La muestra reúne una selección de obras que exploran la identidad, el cuerpo y la condición humana mediante el dibujo y el grabado.",
+    "Torsos, piernas, zapatos, esqueletos y multitudes forman una iconografía que combina ironía, crudeza y sensibilidad, manteniéndose alejada de tendencias y enfocada en la línea y el silencio del papel.",
+    "La exposición está abierta al público del 4 de enero al 31 de marzo, con horario de apertura a las 19:00, en el Espacio Contemporáneo de Arte Eliana Molinelli, Ciudad."
+   ]
+  },
+  "bardero-en-mendoza": {
+   "headline": "Bardero$ vuelve a Mendoza con su World Tour 2027",
+   "teaser": "El dúo de rap C.R.O y Homer El Mero Mero llega a la Arena Maipú.",
+   "body": [
+    "Después del álbum “MALA VIDA”, el dúo vuelve a los escenarios con nueva energía.",
+    "El concierto es el 19 de junio a las 22:00 en Arena Maipú, Maipú. Las entradas se venden en Ticketek."
+   ]
   }
  },
  "translations": {
@@ -1791,11 +2329,6 @@
      "subtitle": "Exhibition on the representation of women",
      "category": "Show",
      "description": "Works from the museum’s own collection that look at how women have been portrayed in modern and contemporary art: nudes, motherhood, allegories and portraits. Until December 30 at Casa Fader."
-    },
-    "cachengueoo-2": {
-     "subtitle": "Néstor en Bloque at Cachengueoo",
-     "category": "Party",
-     "description": "On December 29 at 9:00 p.m., Cachengueoo opens its outdoor space at Acceso Este 5521 for a night of music and dancing with Néstor en Bloque. The Cache is ready to kick off the weekend with great music and plenty of dancing."
     },
     "planazo-en-el-parque": {
      "title": "Big Plan at the Park",
@@ -1851,12 +2384,6 @@
      "subtitle": "Intimate night under the stars",
      "category": "Dinner",
      "description": "Festive buffet by stations with vegetarian and gluten‑free options, accompanied by estate wines and non‑alcoholic choices. At midnight a toast is made and outdoor music continues until 2:00 a.m. The spots are intimate and limited."
-    },
-    "alta-fidelidad-edicion-verano": {
-     "title": "High Fidelity Summer Edition – Soda Stereo and Virus",
-     "subtitle": "Listen to Soda Stereo and Virus albums",
-     "category": "Rock",
-     "description": "On Tuesday, December 29 at 8:00 p.m., the albums “Doble vida” by Soda Stereo and “Locura” by Virus will be played on the island of the lake at Parque General San Martín. Admission is free, and it is recommended to bring insect repellent, a chair or deck chair."
     },
     "pez-de-montana": {
      "subtitle": "Night of gastronomy and DJ",
@@ -2109,6 +2636,123 @@
      "subtitle": "Metal Sculptures by Pancho Portnoy",
      "category": "Sculpture",
      "description": "Animalurgia, Pancho Portnoy’s solo show, is on display at ASH Espacio Cultural, Maipú, from January 4 to February 17. The exhibition features metal sculptures curated by Romina Iacobucci."
+    },
+    "la-canada": {
+     "title": "A Full Circle in La Cañada – October",
+     "subtitle": "Full album of Los Redondos with visuals",
+     "category": "Rock",
+     "description": "The complete Los Redondos album will be played in its original order, accompanied by visuals, starting at 9:00 p.m. at La Cañada Bar. Admission is free and open until the venue reaches capacity."
+    },
+    "sunset-el-roble-3": {
+     "subtitle": "Sunset at El Roble Wake Complex",
+     "category": "Sunset",
+     "description": "On January 1 at 6:00 p.m., the beach at El Roble Wake Complex opens its doors so you can enjoy and dance with your friends. It’s a classic proposal that always works for a good time."
+    },
+    "sunset-el-roble": {
+     "subtitle": "Sunset with cachengue at El Roble",
+     "category": "Cachengue",
+     "description": "El complejo El Roble Wake opens its beach for a sunset at 18:00, with music and a cachengue vibe. It’s a great excuse to get together with friends, have fun, and dance."
+    },
+    "astroturismo-snack-wine": {
+     "title": "Astrotourism Snack & Wine",
+     "subtitle": "Snack & Wine under the stars",
+     "category": "Wine",
+     "description": "On January 15 at 7:00 p.m. at Club Tapiz (Route 60 Km 2.5) a snack with a cheese and cold cuts board, a glass of sparkling wine and a tasting of house wines will be offered, accompanied by an astronomy talk and sky observation with telescopes or interactive software."
+    },
+    "tour-divisadero": {
+     "title": "Divisadero Tour",
+     "subtitle": "Night trekking in the Divisadero Reserve",
+     "category": "Trekking",
+     "description": "On January 16 at 7:30 p.m. the tour starts from Reserva Divisadero Largo, Ruta Prov. 99. The route lasts 2 h 30 min, with medium difficulty. To book, visit the Entradaweb site."
+    },
+    "tour-aventura-villavicencio-park": {
+     "title": "Adventure Tour: Villavicencio Park",
+     "subtitle": "Mountain, nature and adrenaline",
+     "category": "Adventure",
+     "description": "The tour starts at 08:00 from the Municipal Plaza (9 de Julio 500) and runs until 18:00. It includes transport in Andes Truck, admission to Villavicencio Natural Reserve, tree‑climbing activity (maximum weight 100 kg), a burger lunch with fries and drink, and a visit to the Second Lookout.",
+     "venue": "Municipal Plaza Capital",
+     "neighborhood": "City of Mendoza"
+    },
+    "clasicos-eternos-lentos-inolvidables": {
+     "title": "Eternal Classics – Unforgettable Slow Beats",
+     "subtitle": "Cultural Hall with classics from the 80s, 90s and 2000s",
+     "category": "Dance",
+     "description": "The event will take place at the Cultural Hall in the city of Mendoza, starting at 7:00 p.m. and running until midnight. It will feature music from the ’80s, ’90s and 2000s, with rhythms to dance to. Tickets are managed through Entradaweb.",
+     "venue": "Cultural Hall",
+     "neighborhood": "City of Mendoza"
+    },
+    "cementerio-nocturno": {
+     "title": "Cemetery Night: Governors",
+     "subtitle": "Night tour of the Cemetery",
+     "category": "Tours",
+     "description": "The night tour starts at 20:00 in the City Cemetery and is free, with limited spots. The gate closes once the visit begins, no exceptions. Tickets can be booked on Entradaweb starting Monday, January 18 at 09:00.",
+     "venue": "City Cemetery"
+    },
+    "yoga-entre-cerros": {
+     "title": "Yoga Between Hills",
+     "subtitle": "Sunset yoga in the Natural Reserve",
+     "category": "Yoga",
+     "description": "A sunset yoga class at the Reserva Natural Divisadero Largo on January 20 at 7:30 PM. The session lasts 1 h 30 min and is open to all levels; just bring a mat or cushion."
+    },
+    "astroturismo": {
+     "title": "Astrotourism",
+     "subtitle": "Guided tour and Supermoon observation",
+     "category": "Astronomy",
+     "description": "On January 22 at 7:00 p.m. a guided tour with Supermoon observation and science talks will take place at the Terraza Mirador Jardín Arq. Gerardo Andía, City Hall. A welcome cocktail will be offered before the activity."
+    },
+    "obra-risa-maestra": {
+     "title": "Master of Laughter",
+     "subtitle": "Marita Parangachully Returns to the Classroom",
+     "category": "Theatre",
+     "description": "Master of Laughter will be presented on January 22 at 10:00 p.m. at the Julio Quintanilla Municipal Theatre, Plaza Independencia, Ciudad. Tickets can be purchased on Entradaweb.",
+     "venue": "Julio Quintanilla Municipal Theatre"
+    },
+    "amor-a-primera-risa": {
+     "title": "Love at First Laugh",
+     "subtitle": "Interactive Stand‑up with Leti Gili and Esteban Agnello",
+     "category": "Stand up",
+     "description": "An interactive comedy show featuring Leti Gili and Esteban Agnello. It takes place on January 23 at 10:00 p.m. at the Teatro Municipal Julio Quintanilla. Tickets are handled through Entradaweb."
+    },
+    "relatos-nocturnos-clasicos-del-suspenso": {
+     "title": "Night Tales: Classic Suspense",
+     "subtitle": "Mystery stories in the Natural Reserve",
+     "category": "Narrative",
+     "description": "Shows on January 14 and 28 at 8:30 p.m. at Reserva Natural Divisadero Largo. Suspense tales narrated by actor Pedro Contreras, for those over 16. Bring a blanket, mat or light lounger, water, mate, coat and insect repellent."
+    },
+    "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari": {
+     "title": "Rivadavia sings the country: Abel Pintos and Rodrigo Tapari",
+     "subtitle": "Abel Pintos and Rodrigo Tapari",
+     "category": "Popular music",
+     "description": "On January 30 at 7:00 p.m., the Municipal Sports Complex of Rivadavia hosts the National Rivadavia Sings the Country Festival with Abel Pintos and Rodrigo Tapari. Tickets are available on Entradaweb.",
+     "venue": "Municipal Sports Complex of Rivadavia"
+    },
+    "agustin-saitta-presenta-precuela": {
+     "subtitle": "Mentalism, humor and audience participation",
+     "category": "Magic",
+     "description": "The show will take place on January 30 at 10:00 p.m. at the Teatro Municipal Julio Quintanilla, in Plaza Independencia, Ciudad."
+    },
+    "tour-aventura-potrerillos": {
+     "title": "Adventure Tour: Potrerillos",
+     "subtitle": "Rafting, yoga and scenery in Potrerillos",
+     "category": "Adventure",
+     "description": "On January 31st the tour departs at 09:00 from the Explanada Municipal. It includes a 12 km rafting descent on the Mendoza River and a yoga session overlooking the lake. You’ll also have free time to enjoy the landscape and the parador’s culinary offerings."
+    },
+    "rivadavia-canta-al-pais-damas-gratis-y-desakta2": {
+     "title": "Rivadavia sings to the country: Damas Gratis and Desakta2",
+     "subtitle": "Two nights at the Municipal Sports Complex",
+     "category": "Popular music",
+     "description": "On January 31 at 7:00 p.m. the National Festival Rivadavia Canta al País will take place at the Municipal Sports Complex in Rivadavia (Dr. Musino). The lineup features Damas Gratis and Desakta2. Tickets can be purchased on Entradaweb.",
+     "venue": "Municipal Sports Complex of Rivadavia"
+    },
+    "muestra-lo-intimo-de-lo-humano": {
+     "subtitle": "Exposición de Magdalena Benegas",
+     "category": "Muestra",
+     "description": "The exhibition by Magdalena Benegas is on display at the Espacio Contemporáneo de Arte Eliana Molinelli in Ciudad from January 4 to March 31, opening at 7 p.m. Admission is free."
+    },
+    "bardero-en-mendoza": {
+     "subtitle": "Rap duo C.R.O and Homer El Mero Mero",
+     "category": "Rap",
+     "description": "Bardero$ will perform at Arena Maipú on June 19 at 10:00 p.m., as part of its 2027 World Tour following the release of the album “MALA VIDA”. The duo consists of C.R.O and Homer El Mero Mero."
     }
    },
    "stories": {
@@ -2135,14 +2779,6 @@
      "body": [
       "Based on the arguments of historian Griselda Pollock, the exhibition analyzes traditional genres – nudes, maternities, allegories, portraits – and how they have served as signs within patriarchal societies.",
       "Through works from the institutional collection, the tour showcases tensions and critical perspectives that question established models, inviting the public to recognize contradictions and possibilities for transformation."
-     ]
-    },
-    "cachengueoo-2": {
-     "headline": "Néstor en Bloque at Cachengueoo",
-     "teaser": "An outdoor night of music and dancing at the Cache.",
-     "body": [
-      "The atmosphere will be open‑air, with great music and plenty of dancing to start the weekend.",
-      "The event is on December 29 at 9:00 p.m. at Acceso Este 5521, Mendoza. Tickets are sold at Passline."
      ]
     },
     "planazo-en-el-parque": {
@@ -2221,15 +2857,6 @@
       "The event invites you to welcome the new year under Vistalba's stars, with a station‑by‑station buffet that includes vegetarian and gluten‑free options.",
       "Throughout the night wines from the estate and non‑alcoholic alternatives will be served, and at midnight a toast will welcome 2027.",
       "Outdoor music will accompany the celebration until two a.m. The appointment is at 9:00 p.m. at Bali Andino, Guardia Vieja, Luján de Cuyo, and tickets can be purchased on Entradaweb."
-     ]
-    },
-    "alta-fidelidad-edicion-verano": {
-     "headline": "An evening of iconic records on the island",
-     "teaser": "The albums “Doble vida” and “Locura” are heard with high‑fidelity sound.",
-     "body": [
-      "High Fidelity Summer Edition offers a careful listening of two foundational albums of Argentine music, played with top‑class equipment for optimal quality.",
-      "A short talk puts the albums in context before the listening session, when phones go silent. Bring insect repellent and a chair or deck chair.",
-      "It takes place on Tuesday, December 29 at 8:00 p.m. on the lake island in Parque General San Martín. Admission is free."
      ]
     },
     "pez-de-montana": {
@@ -2597,6 +3224,174 @@
       "Curator Romina Iacobucci brings together works made at different times and places them in dialogue with brief preludes by Erik Satie, creating an atmosphere that invites viewers to see metal as memory.",
       "The exhibition is open to the public at ASH Espacio Cultural, Maipú, until February 17."
      ]
+    },
+    "la-canada": {
+     "headline": "Full Circle: Los Redondos in Full at La Cañada",
+     "teaser": "Listen to the Los Redondos album from start to finish with visuals.",
+     "body": [
+      "The event proposes to close the year by playing the iconic Los Redondos album in its entirety, preserving the original track order.",
+      "Throughout the night, visuals will be projected to complement the music, creating a richer atmosphere.",
+      "The event takes place on December 30 at 9:00 p.m. at La Cañada Bar, with free admission until the venue is full. For tickets, check La Cañada Bar’s Instagram."
+     ]
+    },
+    "sunset-el-roble-3": {
+     "headline": "Sunset with music at El Roble",
+     "teaser": "Sunset at El Roble Wake Complex",
+     "body": [
+      "It’s a simple and fun plan, ideal for organizing with friends and enjoying the vibe of the area.",
+      "The event takes place on January 1 from 6:00 p.m. at El Roble Wake Complex, Coquimbito, Maipú. Tickets are handled through Venti."
+     ]
+    },
+    "sunset-el-roble": {
+     "headline": "Sunset with cachengue at El Roble",
+     "teaser": "An afternoon of music and dance on Maipú’s beach.",
+     "body": [
+      "Every weekend the beach area of the Wake Complex fills with music and a great atmosphere to share with friends.",
+      "The event starts at 18:00 on January 9 at El Roble Wake Complex, Coquimbito. Tickets are managed through Venti."
+     ]
+    },
+    "astroturismo-snack-wine": {
+     "headline": "Astrotourism night with wine and snack",
+     "teaser": "An evening where the sky and the glass meet.",
+     "body": [
+      "A welcome with a glass of sparkling wine is followed by a snack of cheeses, cold cuts and other delights, and a tasting of exclusive wines from Club Tapiz.",
+      "The Moon and other celestial bodies will be observed through telescopes or, if weather conditions prevent it, via interactive software. Spots are limited; the event is on January 15 at 7:00 p.m. at Club Tapiz (Route 60 Km 2.5, Mendoza). Tickets are managed through Entradaweb."
+     ]
+    },
+    "tour-divisadero": {
+     "headline": "Night walk through the mountain",
+     "teaser": "A trek under the moonlight to experience the reserve differently.",
+     "body": [
+      "During the walk, interpretive circuits will guide you through sunset landscapes and the nocturnal wildlife. The proposal is designed to connect your senses with the natural environment.",
+      "The activity, of medium difficulty, lasts about two and a half hours and is aimed at those seeking a unique mountain experience.",
+      "The meeting is on January 16 at 7:30 p.m. at Reserva Divisadero Largo (Ruta Prov. 99, Mendoza). Tickets are managed through Entradaweb."
+     ]
+    },
+    "tour-aventura-villavicencio-park": {
+     "headline": "Discover Mendoza’s mountain in one day",
+     "teaser": "An adventure tour that combines tree‑climbing, lunch and panoramic views.",
+     "body": [
+      "The route starts at 08:00 at the Municipal Plaza (9 de Julio 500) and runs until 18:00; transport is provided in Andes Truck vehicles to Villavicencio Natural Reserve.",
+      "Within the reserve a tree‑climbing activity takes place in Villavicencio Park, with a 100 kg weight limit, followed by a walk to the Second Lookout.",
+      "The package includes a burger lunch with fries and drink, to recharge before continuing exploring.",
+      "Tickets are managed at Entradaweb, where you can reserve your spot."
+     ]
+    },
+    "clasicos-eternos-lentos-inolvidables": {
+     "headline": "Dance and nostalgia at the Cultural Hall",
+     "teaser": "Classics from the 80s, 90s and 2000s will keep the dance floor alive until midnight.",
+     "body": [
+      "The event brings together the most memorable sounds from three decades, inviting attendees to relive the energy of the dance floor.",
+      "From 7:00 p.m. until midnight, guests can enjoy a selection that blends nostalgia and movement.",
+      "The event takes place at the Cultural Hall, Av. España 2110, City of Mendoza; tickets are purchased on Entradaweb."
+     ]
+    },
+    "cementerio-nocturno": {
+     "headline": "Love and Hate Stories Between Tombstones",
+     "teaser": "A nighttime walk to discover the lives of Mendoza’s iconic figures.",
+     "body": [
+      "In this edition of Cemetery Night, we explore the corridors of the capital’s cemetery, uncovering anecdotes of love, heartbreak, and confrontations that shaped provincial history.",
+      "The tour begins at 20:00 and, without exception, the gate closes when the visit starts, so it’s important to arrive on time.",
+      "The activity is free but with limited spots; tickets can be booked on Entradaweb starting Monday, January 18 at 09:00."
+     ]
+    },
+    "yoga-entre-cerros": {
+     "headline": "Yoga between hills to recharge energy",
+     "teaser": "A guided class by Natalia Chacón that blends restorative poses and breathing amid nature.",
+     "body": [
+      "The goal is to relieve tension, improve posture, and regain mobility through a gentle, conscious practice.",
+      "The session is adapted to all levels, no prior experience needed, and takes place while watching the sunset among the hills.",
+      "It takes place on January 20 at 7:30 PM at the Reserva Natural Divisadero Largo; tickets can be purchased on Entradaweb."
+     ]
+    },
+    "astroturismo": {
+     "headline": "Astrotourism under the Supermoon",
+     "teaser": "Stargazing and science talks on the municipal terrace.",
+     "body": [
+      "The community and visitors are invited to join the first astrotourism event of the year, with the Supermoon as the star.",
+      "The program includes a welcome cocktail, a guided walk around the terrace, and sky‑watching sessions accompanied by science talks.",
+      "The event is on January 22 at 7:00 p.m. at Terraza Mirador Jardín Arq. Gerardo Andía (Municipalidad de Ciudad). Tickets are managed through Entradaweb."
+     ]
+    },
+    "obra-risa-maestra": {
+     "headline": "Humor and Nostalgia with Marita Parangachully",
+     "teaser": "An evening of laughter celebrating teachers and school memories",
+     "body": [
+      "Master of Laughter brings back Marita Parangachully, the character created by Víctor Di Nasso, who returns to the stage with a set that simulates the first day of school. The play blends satire, irony, and everyday observations, inviting the audience to recognize common situations.",
+      "Through questions, anecdotes, and travel stories across Latin America, the teacher traverses three decades of history, adding contemporary topics and nostalgic memories. Each intervention aims to provoke laughter and complicity from the viewer.",
+      "The show takes place on January 22 at 10:00 p.m. at the Julio Quintanilla Municipal Theatre, Plaza Independencia, Ciudad. Tickets are managed on Entradaweb."
+     ]
+    },
+    "amor-a-primera-risa": {
+     "headline": "Interactive Humor in Plaza Independencia",
+     "teaser": "Leti Gili and Esteban Agnello turn every audience idea into an improvised scene.",
+     "body": [
+      "The top comedy duo presents a wild comedy where the audience’s imagination powers the show.",
+      "The format is fully interactive: any word or anecdote they suggest instantly turns into a scene, creating hilarious moments.",
+      "On January 23 at 10:00 p.m. the show will be held at the Teatro Municipal Julio Quintanilla (Plaza Independencia, Ciudad). Tickets are available on Entradaweb."
+     ]
+    },
+    "relatos-nocturnos-clasicos-del-suspenso": {
+     "headline": "Mystery under the stars in Divisadero Largo",
+     "teaser": "Suspense stories come alive in the Mendoza night.",
+     "body": [
+      "After last summer’s success, Night Tales returns to wrap audiences in unsettling tales, guided by the voice of renowned actor Pedro Contreras.",
+      "Each performance takes place in the natural settings of the foothills, where darkness and silence heighten the tension of the narratives, lasting about an hour and a half.",
+      "The shows are on January 14 and 28 at 8:30 p.m. at Reserva Natural Divisadero Largo; the minimum age is 16 and parking is monitored. To get tickets, visit the Entradaweb site."
+     ]
+    },
+    "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari": {
+     "headline": "Abel Pintos and Rodrigo Tapari headline Rivadavia’s festival",
+     "teaser": "Abel Pintos and Rodrigo Tapari",
+     "body": [
+      "The National Rivadavia Sings the Country Festival returns to its venue at the Municipal Sports Complex to celebrate the department’s musical tradition.",
+      "The event takes place on January 30 at 7:00 p.m. at the Municipal Sports Complex of Rivadavia, Dr. Musino. Tickets are managed on Entradaweb."
+     ]
+    },
+    "agustin-saitta-presenta-precuela": {
+     "headline": "Mentalism and humor in Precuela",
+     "teaser": "An evening where the mind and laughter meet",
+     "body": [
+      "Precuela blends mentalism, illusion and humor into an interactive experience that puts the audience at the center of the action.",
+      "Agustín Saitta, a Mendoza magician with over 800 performances and a community of 20 000 followers, brings his unique style that crosses logic with fun.",
+      "On January 30 at 10:00 p.m., the show will take place at the Teatro Municipal Julio Quintanilla (Plaza Independencia, Ciudad). Tickets can be purchased on Entradaweb."
+     ]
+    },
+    "tour-aventura-potrerillos": {
+     "headline": "Adventure and relaxation in Potrerillos",
+     "teaser": "A day that blends rafting, yoga and nature in the Mendoza mountains.",
+     "body": [
+      "You’ll start with the adrenaline of rafting, navigating roughly 12 km of meltwater under the guidance of professionals.",
+      "Then, a yoga session by the lake will let you connect with the surroundings and recharge your energy.",
+      "The rest of the day is yours to explore the scenery, rest, and enjoy the parador’s gastronomy, with the option to bring your own food.",
+      "The event takes place on January 31st at 09:00 in the Explanada Municipal (9 de Julio 500). Tickets are available on Entradaweb from December 23rd at 10:00 h."
+     ]
+    },
+    "rivadavia-canta-al-pais-damas-gratis-y-desakta2": {
+     "headline": "Popular music festival in Rivadavia",
+     "teaser": "Damas Gratis and Desakta2 headline the night of January 31",
+     "body": [
+      "The National Festival Rivadavia Canta al País returns this summer as a gathering point for the department and the Eastern zone of Mendoza, celebrating local musical tradition.",
+      "At the Municipal Sports Complex of Rivadavia, starting at 7:00 p.m., Damas Gratis and Desakta2 will perform.",
+      "Tickets are available on Entradaweb."
+     ]
+    },
+    "muestra-lo-intimo-de-lo-humano": {
+     "headline": "An Intimate Journey Through the Human Figure",
+     "teaser": "Magdalena Benegas showcases over twenty years of drawing and printmaking.",
+     "body": [
+      "The show brings together a selection of works that explore identity, the body, and the human condition through drawing and printmaking.",
+      "Torso, legs, shoes, skeletons, and crowds form an iconography that blends irony, rawness, and sensitivity, staying away from trends and focusing on line and the silence of paper.",
+      "The exhibition is open to the public from January 4 to March 31, opening at 7 p.m., at the Espacio Contemporáneo de Arte Eliana Molinelli in Ciudad."
+     ]
+    },
+    "bardero-en-mendoza": {
+     "headline": "Bardero$ returns to Mendoza with its 2027 World Tour",
+     "teaser": "The rap duo C.R.O and Homer El Mero Mero arrives at Arena Maipú.",
+     "body": [
+      "After the album “MALA VIDA”, the duo returns to the stages with new energy.",
+      "The concert is on June 19 at 10:00 p.m. at Arena Maipú, Maipú. Tickets are sold at Ticketek."
+     ]
     }
    }
   },
@@ -2621,11 +3416,6 @@
      "subtitle": "Exposição sobre a representação feminina",
      "category": "Mostra",
      "description": "Obras do acervo do museu para rever como a mulher foi representada na arte moderna e contemporânea: nus, maternidades, alegorias e retratos. Até 30 de dezembro na Casa Fader."
-    },
-    "cachengueoo-2": {
-     "subtitle": "Néstor en Bloque no Cachengueoo",
-     "category": "Festa",
-     "description": "No dia 29 de dezembro, às 21h, o Cachengueoo abre seu espaço ao ar livre na Acceso Este 5521 para uma noite de música e dança com Néstor en Bloque. O Cache está pronto para começar o fim de semana com ótima música e muita dança."
     },
     "planazo-en-el-parque": {
      "title": "Plano Grande no Parque",
@@ -2681,12 +3471,6 @@
      "subtitle": "Noite íntima sob as estrelas",
      "category": "Jantar",
      "description": "Buffet festivo por estações com opções vegetarianas e sem glúten, acompanhado de vinhos da propriedade e alternativas sem álcool. À meia‑noite há um brinde e a música ao ar livre continua até 02:00. As vagas são íntimas e limitadas."
-    },
-    "alta-fidelidad-edicion-verano": {
-     "title": "Alta Fidelidade Edição Verão – Soda Stereo e Virus",
-     "subtitle": "Ouça os discos de Soda Stereo e Virus",
-     "category": "Rock",
-     "description": "Na terça-feira, 29 de dezembro, às 20h, serão reproduzidos os álbuns “Doble vida” de Soda Stereo e “Locura” de Virus na ilha do lago do Parque General San Martín. A entrada é gratuita e recomenda‑se levar repelente, cadeira ou espreguiçadeira."
     },
     "pez-de-montana": {
      "subtitle": "Noite de gastronomia e DJ",
@@ -2935,6 +3719,118 @@
      "subtitle": "Esculturas de metal de Pancho Portnoy",
      "category": "Escultura",
      "description": "Animalurgia, a mostra individual de Pancho Portnoy, está em exibição no ASH Espacio Cultural, Maipú, de 4 de janeiro a 17 de fevereiro. A exposição reúne esculturas de metal curadas por Romina Iacobucci."
+    },
+    "la-canada": {
+     "title": "Um Ciclo Completo em La Cañada – Outubro",
+     "subtitle": "Álbum completo dos Los Redondos com visuais",
+     "category": "Rock",
+     "description": "O álbum completo dos Los Redondos será reproduzido em sua ordem original, acompanhado de visuais, a partir das 21:00 no La Cañada Bar. A entrada é livre e gratuita até a capacidade do local ser atingida."
+    },
+    "sunset-el-roble-3": {
+     "subtitle": "Sunset no El Roble Wake Complex",
+     "category": "Sunset",
+     "description": "No dia 1 de janeiro, às 18h, a praia do El Roble Wake Complex abre suas portas para que você possa aproveitar e dançar com seus amigos. É uma proposta clássica que sempre funciona para um bom momento."
+    },
+    "sunset-el-roble": {
+     "subtitle": "Sunset com cachengue no El Roble",
+     "category": "Cachengue",
+     "description": "O complexo El Roble Wake abre sua praia para um sunset às 18:00, com música e clima de cachengue. É uma ótima desculpa para se reunir com amigos, se divertir e dançar."
+    },
+    "astroturismo-snack-wine": {
+     "subtitle": "Snack & Wine sob as estrelas",
+     "category": "Vinho",
+     "description": "No dia 15 de janeiro, às 19:00, no Club Tapiz (Rota 60 Km 2.5), será oferecido um snack com tábua de queijos e frios, uma taça de espumante e uma degustação de vinhos da casa, acompanhados de uma palestra de astronomia e observação do céu com telescópios ou software interativo."
+    },
+    "tour-divisadero": {
+     "subtitle": "Trilha noturna na Reserva Divisadero",
+     "category": "Trekking",
+     "description": "No dia 16 de janeiro, às 19:30, a partida será feita da Reserva Divisadero Largo, Ruta Prov. 99. A rota tem duração de 2 h 30 min, com dificuldade média. Para reservar, acesse o site Entradaweb."
+    },
+    "tour-aventura-villavicencio-park": {
+     "title": "Tour Aventura: Parque Villavicencio",
+     "subtitle": "Montanha, natureza e adrenalina",
+     "category": "Aventura",
+     "description": "O tour parte às 08:00 da Praça Municipal (9 de Julio 500) e se estende até as 18:00. Inclui transporte em Andes Truck, entrada na Reserva Natural Villavicencio, atividade de arborismo (peso máximo 100 kg), almoço de hambúrguer com batata frita e bebida, e visita ao Segundo Mirante.",
+     "venue": "Praça Municipal Capital",
+     "neighborhood": "Cidade de Mendoza"
+    },
+    "clasicos-eternos-lentos-inolvidables": {
+     "title": "Clássicos Eternos – Lentos Inesquecíveis",
+     "subtitle": "Nave Cultural com clássicos dos anos 80, 90 e 2000",
+     "category": "Dança",
+     "description": "O evento será realizado na Nave Cultural da cidade de Mendoza, a partir das 19:00 e até a meia-noite. Serão tocadas músicas dos anos 80, 90 e 2000, com ritmos para dançar. Os ingressos são gerenciados pela Entradaweb.",
+     "neighborhood": "Cidade de Mendoza"
+    },
+    "cementerio-nocturno": {
+     "title": "Cemitério Noturno: Governadores",
+     "subtitle": "Passeio noturno pelo Cemitério",
+     "category": "Tours",
+     "description": "O passeio noturno começa às 20:00 no Cemitério da Cidade e é gratuito, com vagas limitadas. O portão fecha assim que a visita começa, sem exceções. Os ingressos podem ser reservados no Entradaweb a partir de segunda-feira, 18 de janeiro, às 09:00.",
+     "venue": "Cemitério da Cidade"
+    },
+    "yoga-entre-cerros": {
+     "title": "Yoga Entre Colinas",
+     "subtitle": "Yoga ao pôr do sol na Reserva Natural",
+     "category": "Yoga",
+     "description": "Uma aula de yoga ao pôr do sol na Reserva Natural Divisadero Largo em 20 de janeiro às 19:30. A sessão dura 1 h 30 min e está aberta a todos os níveis; basta levar um tapete ou colchonete."
+    },
+    "astroturismo": {
+     "subtitle": "Passeio guiado e observação da Superlua",
+     "category": "Astronomia",
+     "description": "No dia 22 de janeiro, às 19h, ocorrerá na Terraza Mirador Jardín Arq. Gerardo Andía, da Prefeitura da Cidade, um passeio guiado com observação da Superlua e palestras de divulgação científica. Um coquetel de boas‑vindas será oferecido antes da atividade."
+    },
+    "obra-risa-maestra": {
+     "title": "Mestre da Risada",
+     "subtitle": "Marita Parangachully volta à sala de aula",
+     "category": "Teatro",
+     "description": "Mestre da Risada será apresentado em 22 de janeiro às 22:00 no Teatro Municipal Julio Quintanilla, Plaza Independencia, Ciudad. Os ingressos podem ser comprados no Entradaweb."
+    },
+    "amor-a-primera-risa": {
+     "title": "Amor à primeira risada",
+     "subtitle": "Stand‑up interativo com Leti Gili e Esteban Agnello",
+     "category": "Stand up",
+     "description": "Uma apresentação de humor interativo com Leti Gili e Esteban Agnello. O evento acontece em 23 de janeiro às 22:00 no Teatro Municipal Julio Quintanilla. Os ingressos são gerenciados pelo Entradaweb."
+    },
+    "relatos-nocturnos-clasicos-del-suspenso": {
+     "title": "Contos Noturnos: Clássicos do Suspense",
+     "subtitle": "Histórias de mistério na Reserva Natural",
+     "category": "Narrativa",
+     "description": "Apresentações em 14 e 28 de janeiro às 20:30 na Reserva Natural Divisadero Largo. Contos de suspense narrados pelo ator Pedro Contreras, para maiores de 16 anos. Traga um cobertor, colchonete ou descanso leve, água, mate, casaco e repelente de insetos."
+    },
+    "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari": {
+     "title": "Rivadavia canta ao país: Abel Pintos e Rodrigo Tapari",
+     "subtitle": "Abel Pintos e Rodrigo Tapari",
+     "category": "Música popular",
+     "description": "No dia 30 de janeiro, às 19h, o Complexo Polideportivo Municipal de Rivadavia recebe o Festival Nacional Rivadavia Canta ao País com Abel Pintos e Rodrigo Tapari. Os ingressos estão disponíveis na Entradaweb.",
+     "venue": "Complexo Polideportivo Municipal de Rivadavia"
+    },
+    "agustin-saitta-presenta-precuela": {
+     "subtitle": "Mentalismo, humor e participação do público",
+     "category": "Magia",
+     "description": "O espetáculo acontecerá em 30 de janeiro às 22:00 no Teatro Municipal Julio Quintanilla, em Plaza Independencia, Ciudad."
+    },
+    "tour-aventura-potrerillos": {
+     "subtitle": "Rafting, yoga e paisagem em Potrerillos",
+     "category": "Aventura",
+     "description": "No dia 31 de janeiro o tour sai às 09:00 da Explanada Municipal. Inclui uma descida de 12 km de rafting pelo Rio Mendoza e uma sessão de yoga com vista para o lago. Você também terá tempo livre para aproveitar a paisagem e a oferta gastronômica do parador."
+    },
+    "rivadavia-canta-al-pais-damas-gratis-y-desakta2": {
+     "title": "Rivadavia canta ao país: Damas Gratis e Desakta2",
+     "subtitle": "Duas noites no Polideportivo Municipal",
+     "category": "Música popular",
+     "description": "No dia 31 de janeiro, às 19:00, será realizado o Festival Nacional Rivadavia Canta ao País no Polideportivo Municipal de Rivadavia (Dr. Musino). No cartaz, Damas Gratis e Desakta2. As entradas podem ser adquiridas na Entradaweb.",
+     "venue": "Polideportivo Municipal de Rivadavia"
+    },
+    "muestra-lo-intimo-de-lo-humano": {
+     "subtitle": "Exposição de Magdalena Benegas",
+     "category": "Muestra",
+     "description": "A exposição de Magdalena Benegas acontece no Espacio Contemporâneo de Arte Eliana Molinelli em Ciudad, de 4 de janeiro a 31 de março, com horário de abertura às 19h. A entrada é gratuita.",
+     "venue": "Espacio Contemporâneo de Arte Eliana Molinelli"
+    },
+    "bardero-en-mendoza": {
+     "subtitle": "Duo de rap C.R.O e Homer El Mero Mero",
+     "category": "Rap",
+     "description": "Bardero$ se apresentará na Arena Maipú no dia 19 de junho às 22:00, como parte de sua World Tour 2027 após o lançamento do álbum “MALA VIDA”. O duo é composto por C.R.O e Homer El Mero Mero."
     }
    },
    "stories": {
@@ -2961,14 +3857,6 @@
      "body": [
       "Baseando-se nos planteios da historiadora Griselda Pollock, a exposição analisa os gêneros tradicionais – desnudos, maternidades, alegorias, retratos – e como eles serviram de sinal dentro de sociedades patriarcais.",
       "Através de obras do patrimônio institucional, a visita mostra tensões e olhares críticos que questionam os modelos estabelecidos, convidando o público a reconhecer contradições e possibilidades de transformação."
-     ]
-    },
-    "cachengueoo-2": {
-     "headline": "Néstor en Bloque no Cachengueoo",
-     "teaser": "Uma noite de música e dança ao ar livre no Cache.",
-     "body": [
-      "O ambiente será ao ar livre, com ótima música e muita dança para começar o fim de semana.",
-      "O encontro acontece no dia 29 de dezembro às 21h na Acceso Este 5521, Mendoza. As entradas são adquiridas na Passline."
      ]
     },
     "planazo-en-el-parque": {
@@ -3047,15 +3935,6 @@
       "O evento propõe receber o novo ano sob as estrelas de Vistalba, com um buffet por estações que inclui opções vegetarianas e sem glúten.",
       "Durante a noite serão servidos vinhos da propriedade e alternativas sem álcool, e à meia‑noite haverá um brinde para dar as boas‑vindas ao 2027.",
       "A música ao ar livre acompanhará a celebração até as duas da manhã. O encontro é às 21:00 no Bali Andino, Guardia Vieja, Luján de Cuyo, e as entradas podem ser adquiridas no Entradaweb."
-     ]
-    },
-    "alta-fidelidad-edicion-verano": {
-     "headline": "Uma noite de discos icônicos na ilha",
-     "teaser": "Os álbuns “Doble vida” e “Locura” com som de alta fidelidade.",
-     "body": [
-      "A edição verão de Alta Fidelidade propõe uma escuta atenta de dois discos fundamentais da música argentina, reproduzidos com equipamento de primeira linha para qualidade ótima.",
-      "Antes da audição há uma breve conversa para contextualizar os discos, e a ideia é silenciar os celulares. Vale levar repelente, cadeira ou espreguiçadeira.",
-      "É na terça-feira, 29 de dezembro, às 20h, na ilha do lago do Parque General San Martín. A entrada é gratuita."
      ]
     },
     "pez-de-montana": {
@@ -3423,6 +4302,174 @@
       "A curadoria de Romina Iacobucci reúne obras realizadas em momentos diferentes e as coloca em diálogo com breves prelúdios de Erik Satie, criando uma atmosfera que convida a observar o metal como memória.",
       "A exposição está aberta ao público no ASH Espacio Cultural, Maipú, até 17 de fevereiro."
      ]
+    },
+    "la-canada": {
+     "headline": "Ciclo Completo: Los Redondos em Pleno no La Cañada",
+     "teaser": "Ouça o álbum dos Los Redondos do começo ao fim com visuais.",
+     "body": [
+      "O evento propõe encerrar o ano reproduzindo integralmente o álbum icônico dos Los Redondos, mantendo a ordem original das faixas.",
+      "Ao longo da noite, visuais serão projetados para complementar a música, criando uma atmosfera mais completa.",
+      "O evento acontece no dia 30 de dezembro às 21:00 no La Cañada Bar, com entrada livre e gratuita até o local ficar cheio. Para consultar ingressos, visite o Instagram do La Cañada Bar."
+     ]
+    },
+    "sunset-el-roble-3": {
+     "headline": "Sunset com música no El Roble",
+     "teaser": "Sunset no El Roble Wake Complex",
+     "body": [
+      "É um plano simples e divertido, ideal para organizar com amigos e curtir o clima da região.",
+      "O evento acontece no dia 1 de janeiro a partir das 18h no El Roble Wake Complex, Coquimbito, Maipú. Os ingressos são gerenciados pela Venti."
+     ]
+    },
+    "sunset-el-roble": {
+     "headline": "Sunset com cachengue no El Roble",
+     "teaser": "Uma tarde de música e dança na praia de Maipú.",
+     "body": [
+      "Todo fim de semana a zona da praia do Wake Complex se enche de música e bom clima para compartilhar com amigos.",
+      "O evento começa às 18:00 do dia 9 de janeiro no El Roble Wake Complex, Coquimbito. Os ingressos são gerenciados via Venti."
+     ]
+    },
+    "astroturismo-snack-wine": {
+     "headline": "Noite de astroturismo com vinho e snack",
+     "teaser": "Uma noite onde o céu e a taça se encontram.",
+     "body": [
+      "É oferecida uma recepção com taça de espumante, seguida de um snack de queijos, frios e outras delícias, e a degustação de vinhos exclusivos do Club Tapiz.",
+      "Será observada a Lua e outros corpos celestes através de telescópios ou, se o clima impedir, por meio de um software interativo. Vagas limitadas; o evento é no dia 15 de janeiro às 19:00 no Club Tapiz (Rota 60 Km 2.5, Mendoza). As entradas são gerenciadas pelo Entradaweb."
+     ]
+    },
+    "tour-divisadero": {
+     "headline": "Percurso noturno pela montanha",
+     "teaser": "Uma trilha sob a luz da lua para sentir a reserva de forma diferente.",
+     "body": [
+      "Durante a caminhada, serão seguidos circuitos de interpretação que permitem observar as paisagens ao entardecer e ouvir a fauna noturna. A proposta é pensada para conectar os sentidos com o entorno natural.",
+      "A atividade, de dificuldade média, tem duração aproximada de duas horas e meia e é projetada para quem busca uma experiência diferente na montanha.",
+      "O encontro acontece no dia 16 de janeiro, às 19:30, na Reserva Divisadero Largo (Ruta Prov. 99, Mendoza). As entradas são gerenciadas através do Entradaweb."
+     ]
+    },
+    "tour-aventura-villavicencio-park": {
+     "headline": "Descubra a montanha de Mendoza em um dia",
+     "teaser": "Um tour de aventura que combina arborismo, almoço e vistas panorâmicas.",
+     "body": [
+      "O percurso começa às 08:00 na Praça Municipal (9 de Julio 500) e vai até as 18:00; o traslado é feito em veículos Andes Truck até a Reserva Natural Villavicencio.",
+      "Dentro da reserva, realiza-se uma atividade de arborismo no Parque Villavicencio, com limite de peso de 100 kg, e depois segue-se o panorama até o Segundo Mirante.",
+      "O pacote inclui um almoço de hambúrguer com batata frita e bebida, para recarregar energias antes de continuar explorando.",
+      "Os ingressos são gerenciados no Entradaweb, onde você pode reservar seu lugar."
+     ]
+    },
+    "clasicos-eternos-lentos-inolvidables": {
+     "headline": "Dança e nostalgia na Nave Cultural",
+     "teaser": "Clássicos dos anos 80, 90 e 2000 acompanharão a pista até a meia-noite.",
+     "body": [
+      "O encontro reúne os sons mais lembrados de três décadas, convidando a reviver a energia da pista de dança.",
+      "Das 19:00 até a meia-noite, os participantes poderão desfrutar de uma seleção que combina nostalgia e movimento.",
+      "O evento acontece na Nave Cultural, Av. Espanha 2110, Cidade de Mendoza; os ingressos são comprados na Entradaweb."
+     ]
+    },
+    "cementerio-nocturno": {
+     "headline": "Histórias de Amor e Ódio Entre Túmulos",
+     "teaser": "Um passeio noturno para conhecer as vidas de personagens emblemáticos de Mendoza.",
+     "body": [
+      "Nesta edição do Cemitério Noturno, exploramos os corredores do cemitério da capital, descobrindo anedotas de amores, desamores e confrontos que marcaram a história provincial.",
+      "O passeio começa às 20:00 e, sem exceção, o portão fecha ao iniciar a visita, portanto é importante chegar a tempo.",
+      "A atividade é gratuita, mas com vagas limitadas; os ingressos podem ser reservados no Entradaweb a partir de segunda-feira, 18 de janeiro, às 09:00."
+     ]
+    },
+    "yoga-entre-cerros": {
+     "headline": "Yoga entre colinas para recarregar energia",
+     "teaser": "Uma aula guiada por Natalia Chacón que combina posturas restaurativas e respiração em meio à natureza.",
+     "body": [
+      "O objetivo é aliviar tensões, melhorar a postura e recuperar a mobilidade por meio de uma prática consciente e suave.",
+      "A sessão está adaptada a todos os níveis, sem necessidade de experiência prévia, e ocorre enquanto se contempla o pôr do sol entre as colinas.",
+      "Ela acontece em 20 de janeiro às 19:30 na Reserva Natural Divisadero Largo; as entradas podem ser adquiridas no Entradaweb."
+     ]
+    },
+    "astroturismo": {
+     "headline": "Astroturismo sob a Superlua",
+     "teaser": "Observação do céu e palestras científicas na cobertura municipal.",
+     "body": [
+      "Convoca a comunidade e os visitantes a participar do primeiro encontro de astroturismo do ano, com a Superlua como protagonista.",
+      "O programa inclui um coquetel de boas‑vindas, uma caminhada guiada pela cobertura e sessões de observação do firmamento acompanhadas de palestras de divulgação científica.",
+      "O encontro acontece no dia 22 de janeiro, às 19h, na Terraza Mirador Jardín Arq. Gerardo Andía (Municipalidad de Ciudad). As entradas são gerenciadas via Entradaweb."
+     ]
+    },
+    "obra-risa-maestra": {
+     "headline": "Humor e nostalgia com Marita Parangachully",
+     "teaser": "Uma noite de risadas que celebra os professores e as memórias escolares",
+     "body": [
+      "Mestre da Risada traz de volta Marita Parangachully, o personagem criado por Víctor Di Nasso, que retorna ao palco com uma cena que simula o primeiro dia de aula. A peça combina sátira, ironia e observações do cotidiano, convidando o público a reconhecer situações comuns.",
+      "Através de perguntas, anedotas e relatos de viagens pela América Latina, a professora percorre três décadas de história, adicionando temas atuais e lembranças nostálgicas. Cada intervenção busca provocar risadas e complicidade do espectador.",
+      "O espetáculo acontece em 22 de janeiro às 22:00 no Teatro Municipal Julio Quintanilla, Plaza Independencia, Ciudad. Os ingressos são gerenciados no Entradaweb."
+     ]
+    },
+    "amor-a-primera-risa": {
+     "headline": "Humor interativo na Plaza Independencia",
+     "teaser": "Leti Gili e Esteban Agnello transformam cada ideia do público em cena improvisada.",
+     "body": [
+      "O duo de comédia número um propõe uma comédia disparatada onde a imaginação do público é o motor do espetáculo.",
+      "O formato é totalmente interativo: qualquer palavra ou anedota que proporem se transforma em uma cena instantaneamente, gerando momentos divertidíssimos.",
+      "Em 23 de janeiro às 22:00 será apresentado no Teatro Municipal Julio Quintanilla (Plaza Independencia, Ciudad). Os ingressos estão disponíveis no Entradaweb."
+     ]
+    },
+    "relatos-nocturnos-clasicos-del-suspenso": {
+     "headline": "Mistério sob as estrelas em Divisadero Largo",
+     "teaser": "Histórias de suspense ganham vida na noite mendocina.",
+     "body": [
+      "Após o sucesso do verão passado, Contos Noturnos volta para envolver o público em contos inquietantes, guiados pela voz do renomado ator Pedro Contreras.",
+      "Cada apresentação ocorre em cenários naturais do piedemonte, onde a escuridão e o silêncio aumentam a tensão das narrações, com duração aproximada de uma hora e meia.",
+      "As apresentações são em 14 e 28 de janeiro às 20:30 na Reserva Natural Divisadero Largo; a idade mínima é 16 anos e o estacionamento está vigilado. Para conseguir ingressos, consulte o site Entradaweb."
+     ]
+    },
+    "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari": {
+     "headline": "Abel Pintos e Rodrigo Tapari lideram o festival de Rivadavia",
+     "teaser": "Abel Pintos e Rodrigo Tapari",
+     "body": [
+      "O Festival Nacional Rivadavia Canta ao País volta ao seu local no Complexo Polideportivo Municipal para celebrar a tradição musical do departamento.",
+      "O encontro acontece no dia 30 de janeiro, às 19h, no Complexo Polideportivo Municipal de Rivadavia, Dr. Musino. Os ingressos são gerenciados na Entradaweb."
+     ]
+    },
+    "agustin-saitta-presenta-precuela": {
+     "headline": "Mentalismo e humor em Precuela",
+     "teaser": "Uma noite onde a mente e a risada se encontram",
+     "body": [
+      "Precuela combina mentalismo, ilusionismo e humor em uma experiência interativa que coloca o público no centro da ação.",
+      "Agustín Saitta, mágico mendocino com mais de 800 apresentações e uma comunidade de 20 000 seguidores, traz seu estilo único que cruza a lógica com a diversão.",
+      "Em 30 de janeiro às 22:00, o espetáculo terá lugar no Teatro Municipal Julio Quintanilla (Plaza Independencia, Ciudad). As entradas podem ser adquiridas no Entradaweb."
+     ]
+    },
+    "tour-aventura-potrerillos": {
+     "headline": "Aventura e relaxamento em Potrerillos",
+     "teaser": "Um dia que combina rafting, yoga e natureza na cordilheira mendocina.",
+     "body": [
+      "Você começará com a adrenalina do rafting, navegando aproximadamente 12 km de águas de derretimento sob a orientação de profissionais.",
+      "Em seguida, uma sessão de yoga à beira do lago permitirá que você se conecte com o entorno e recupere energia.",
+      "O resto do dia pode ser dedicado a explorar a paisagem, descansar e desfrutar da gastronomia do parador, com a opção de levar sua própria comida.",
+      "O encontro acontece no dia 31 de janeiro às 09:00 na Explanada Municipal (9 de Julio 500). As entradas são adquiridas na Entradaweb a partir de 23 de dezembro às 10:00 h."
+     ]
+    },
+    "rivadavia-canta-al-pais-damas-gratis-y-desakta2": {
+     "headline": "Festival de música popular em Rivadavia",
+     "teaser": "Damas Gratis e Desakta2 lideram a noite de 31 de janeiro",
+     "body": [
+      "O Festival Nacional Rivadavia Canta ao País volta neste verão como ponto de encontro do departamento e da zona Leste de Mendoza, celebrando a tradição musical local.",
+      "No recinto do Polideportivo Municipal de Rivadavia, a partir das 19:00, Damas Gratis e Desakta2 se apresentam.",
+      "As entradas estão disponíveis na Entradaweb."
+     ]
+    },
+    "muestra-lo-intimo-de-lo-humano": {
+     "headline": "Uma jornada íntima pela figura humana",
+     "teaser": "Magdalena Benegas exibe mais de vinte anos de desenho e gravura.",
+     "body": [
+      "A mostra reúne uma seleção de obras que exploram a identidade, o corpo e a condição humana por meio do desenho e da gravura.",
+      "Torsos, pernas, sapatos, esqueletos e multidões formam uma iconografia que combina ironia, crueldade e sensibilidade, mantendo-se afastada de tendências e focada na linha e no silêncio do papel.",
+      "A exposição está aberta ao público de 4 de janeiro a 31 de março, com horário de abertura às 19h, no Espacio Contemporâneo de Arte Eliana Molinelli, Ciudad."
+     ]
+    },
+    "bardero-en-mendoza": {
+     "headline": "Bardero$ volta a Mendoza com sua World Tour 2027",
+     "teaser": "O duo de rap C.R.O e Homer El Mero Mero chega à Arena Maipú.",
+     "body": [
+      "Após o álbum “MALA VIDA”, o duo volta aos palcos com nova energia.",
+      "O show acontece no dia 19 de junho às 22:00 na Arena Maipú, Maipú. Os ingressos são vendidos na Ticketek."
+     ]
     }
    }
   },
@@ -3447,11 +4494,6 @@
      "subtitle": "Exposition sur la représentation féminine",
      "category": "Exposition",
      "description": "Des œuvres de la collection du musée pour revoir la représentation de la femme dans l’art moderne et contemporain : nus, maternités, allégories et portraits. Jusqu’au 30 décembre à la Casa Fader."
-    },
-    "cachengueoo-2": {
-     "subtitle": "Néstor en Bloque au Cachengueoo",
-     "category": "Fête",
-     "description": "Le 29 décembre à 21h, le Cachengueoo ouvre son espace extérieur à Acceso Este 5521 pour une soirée de musique et de danse avec Néstor en Bloque. Le Cache est prêt à lancer le week‑end avec une excellente musique et beaucoup de danse."
     },
     "planazo-en-el-parque": {
      "title": "Plan Grand au Parc",
@@ -3507,12 +4549,6 @@
      "subtitle": "Nuit intime sous les étoiles",
      "category": "Dîner",
      "description": "Buffet festif par stations avec options végétariennes et sans gluten, accompagné de vins de la propriété et d’alternatives sans alcool. À minuit, un toast est offert et la musique en plein air continue jusqu’à 02h00. Les places sont intimes et limitées."
-    },
-    "alta-fidelidad-edicion-verano": {
-     "title": "Haute fidélité Édition Été – Soda Stereo et Virus",
-     "subtitle": "Écoutez les disques de Soda Stereo et Virus",
-     "category": "Rock",
-     "description": "Le mardi 29 décembre à 20h, les albums “Doble vida” de Soda Stereo et “Locura” de Virus seront joués sur l’île du lac du Parc General San Martín. L’entrée est gratuite, et il est conseillé d’apporter un répulsif, une chaise ou un transat."
     },
     "pez-de-montana": {
      "subtitle": "Nuit de gastronomie et DJ",
@@ -3765,6 +4801,122 @@
      "subtitle": "Sculptures en métal de Pancho Portnoy",
      "category": "Sculpture",
      "description": "Animalurgia, la première exposition individuelle de Pancho Portnoy, se présente à l’ASH Espacio Cultural, Maipú, du 4 janvier au 17 février. L’exposition rassemble des sculptures en métal curées par Romina Iacobucci."
+    },
+    "la-canada": {
+     "title": "Un Cycle Complet à La Cañada – Octobre",
+     "subtitle": "Album complet des Los Redondos avec visuels",
+     "category": "Rock",
+     "description": "L’album complet des Los Redondos sera joué dans son ordre original, accompagné de visuels, à partir de 21 h au La Cañada Bar. L’entrée est libre et gratuite jusqu’à ce que le lieu soit complet."
+    },
+    "sunset-el-roble-3": {
+     "subtitle": "Sunset au El Roble Wake Complex",
+     "category": "Sunset",
+     "description": "Le 1 janvier à 18h00, la plage du El Roble Wake Complex ouvre ses portes pour que vous puissiez profiter et danser avec vos amis. C’est une proposition classique qui fonctionne toujours pour passer un bon moment."
+    },
+    "sunset-el-roble": {
+     "subtitle": "Sunset avec cachengue à El Roble",
+     "category": "Cachengue",
+     "description": "Le complexe El Roble Wake ouvre sa plage pour un sunset à 18h00, avec musique et ambiance de cachengue. C’est une excellente excuse pour se retrouver entre amis, s’amuser et danser."
+    },
+    "astroturismo-snack-wine": {
+     "title": "Astrotourisme Snack & Wine",
+     "subtitle": "Snack & Wine sous les étoiles",
+     "category": "Vin",
+     "description": "Le 15 janvier à 19h00, au Club Tapiz (Route 60 Km 2.5), un snack avec planche de fromages et charcuterie, une coupe de vin mousseux et une dégustation de vins de la maison seront proposés, accompagnés d’une conférence d’astronomie et d’une observation du ciel avec des télescopes ou un logiciel interactif."
+    },
+    "tour-divisadero": {
+     "subtitle": "Randonnée nocturne dans la Réserve Divisadero",
+     "category": "Trekking",
+     "description": "Le 16 janvier à 19h30, le départ se fait depuis la Reserva Divisadero Largo, Ruta Prov. 99. Le parcours dure 2 h 30 min, difficulté moyenne. Pour réserver, rendez‑vous sur le site Entradaweb."
+    },
+    "tour-aventura-villavicencio-park": {
+     "title": "Visite Aventure: Parc Villavicencio",
+     "subtitle": "Montagne, nature et adrénaline",
+     "category": "Aventure",
+     "description": "Le tour commence à 08:00 depuis la Place de la Municipalité (9 de Julio 500) et se poursuit jusqu’à 18:00. Il comprend le transport en Andes Truck, l’entrée dans la Réserve Naturelle Villavicencio, une activité d’arborisme (poids maximum 100 kg), un déjeuner de hamburger avec frites et boisson, ainsi qu’une visite du Deuxième Mirador.",
+     "venue": "Place de la Municipalité Capital",
+     "neighborhood": "Ville de Mendoza"
+    },
+    "clasicos-eternos-lentos-inolvidables": {
+     "title": "Classiques Éternels – Rythmes Lents Inoubliables",
+     "subtitle": "Nave Culturelle avec des classiques des années 80, 90 et 2000",
+     "category": "Danse",
+     "description": "L'événement se déroulera à la Nave Culturelle de la ville de Mendoza, à partir de 19h00 jusqu'à minuit. Il proposera de la musique des années 80, 90 et 2000, avec des rythmes pour danser. Les billets sont gérés via Entradaweb.",
+     "venue": "Nave Culturelle",
+     "neighborhood": "Ville de Mendoza"
+    },
+    "cementerio-nocturno": {
+     "title": "Cimetière Nocturne : Gouverneurs",
+     "subtitle": "Visite nocturne du cimetière",
+     "category": "Tours",
+     "description": "La visite nocturne commence à 20h00 au Cimetière de la Ville et est gratuite, avec des places limitées. La porte se ferme dès le début de la visite, sans exception. Les billets peuvent être réservés sur Entradaweb à partir du lundi 18 janvier à 09h00.",
+     "venue": "Cimetière de la Ville"
+    },
+    "yoga-entre-cerros": {
+     "title": "Yoga Entre Collines",
+     "subtitle": "Yoga au coucher du soleil dans la réserve naturelle",
+     "category": "Yoga",
+     "description": "Un cours de yoga au coucher du soleil à la Reserva Natural Divisadero Largo le 20 janvier à 19 h 30. La séance dure 1 h 30 min et est ouverte à tous les niveaux ; il suffit d’apporter un tapis ou un coussin."
+    },
+    "astroturismo": {
+     "title": "Astrotourisme",
+     "subtitle": "Visite guidée et observation de la Superlune",
+     "category": "Astronomie",
+     "description": "Le 22 janvier à 19h00, une visite guidée avec observation de la Superlune et des conférences scientifiques aura lieu à la Terraza Mirador Jardín Arq. Gerardo Andía, Mairie de la Ville. Un cocktail de bienvenue sera proposé avant l’activité."
+    },
+    "obra-risa-maestra": {
+     "title": "Maître du Rire",
+     "subtitle": "Marita Parangachully revient à la salle de classe",
+     "category": "Théâtre",
+     "description": "Maître du Rire se présentera le 22 janvier à 22h00 au Théâtre Municipal Julio Quintanilla, Plaza Independencia, Ciudad. Les billets peuvent être achetés sur Entradaweb.",
+     "venue": "Théâtre Municipal Julio Quintanilla"
+    },
+    "amor-a-primera-risa": {
+     "title": "Amour à première blague",
+     "subtitle": "Stand‑up interactif avec Leti Gili et Esteban Agnello",
+     "category": "Stand up",
+     "description": "Une pièce de comédie interactive avec Leti Gili et Esteban Agnello. Elle se déroule le 23 janvier à 22h00 au Teatro Municipal Julio Quintanilla. Les billets sont gérés via Entradaweb."
+    },
+    "relatos-nocturnos-clasicos-del-suspenso": {
+     "title": "Contes Nocturnes : Classiques du Suspense",
+     "subtitle": "Histoires de mystère dans la Réserve Naturelle",
+     "category": "Narrative",
+     "description": "Fonctions les 14 et 28 janvier à 20h30 à la Reserva Natural Divisadero Largo. Récits de suspense narrés par l’acteur Pedro Contreras, pour les plus de 16 ans. Apportez une couverture, un tapis ou un repose-légère, de l’eau, du mate, un manteau et un répulsif anti-insectes."
+    },
+    "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari": {
+     "title": "Rivadavia chante le pays : Abel Pintos et Rodrigo Tapari",
+     "subtitle": "Abel Pintos et Rodrigo Tapari",
+     "category": "Musique populaire",
+     "description": "Le 30 janvier à 19h00, le Complexe sportif municipal de Rivadavia accueille le Festival national Rivadavia Canta al País avec Abel Pintos et Rodrigo Tapari. Les billets sont disponibles sur Entradaweb.",
+     "venue": "Complexe sportif municipal de Rivadavia"
+    },
+    "agustin-saitta-presenta-precuela": {
+     "subtitle": "Mentalisme, humour et participation du public",
+     "category": "Magie",
+     "description": "Le spectacle se déroulera le 30 janvier à 22h00 au Teatro Municipal Julio Quintanilla, à Plaza Independencia, Ciudad."
+    },
+    "tour-aventura-potrerillos": {
+     "title": "Tour Aventure : Potrerillos",
+     "subtitle": "Rafting, yoga et paysage à Potrerillos",
+     "category": "Aventure",
+     "description": "Le 31 janvier, le tour part à 09:00 depuis l'Explanada Municipal. Il comprend une descente de 12 km en rafting sur la rivière Mendoza et une séance de yoga avec vue sur le lac. Vous disposerez également de temps libre pour profiter du paysage et de la gastronomie du parador."
+    },
+    "rivadavia-canta-al-pais-damas-gratis-y-desakta2": {
+     "title": "Rivadavia chante au pays : Damas Gratis et Desakta2",
+     "subtitle": "Deux nuits au Polideportivo Municipal",
+     "category": "Musique populaire",
+     "description": "Le 31 janvier à 19h00, le Festival National Rivadavia Canta al País se tiendra au Polideportivo Municipal de Rivadavia (Dr. Musino). Le programme comprend Damas Gratis et Desakta2. Les billets sont disponibles sur Entradaweb.",
+     "venue": "Polideportivo Municipal de Rivadavia"
+    },
+    "muestra-lo-intimo-de-lo-humano": {
+     "subtitle": "Exposition de Magdalena Benegas",
+     "category": "Muestra",
+     "description": "L’exposition de Magdalena Benegas se tient à l’Espacio Contemporáneo de Arte Eliana Molinelli à Ciudad du 4 janvier au 31 mars, avec ouverture à 19h. L’entrée est gratuite."
+    },
+    "bardero-en-mendoza": {
+     "subtitle": "Duo de rap C.R.O et Homer El Mero Mero",
+     "category": "Rap",
+     "description": "Bardero$ se produira à Arena Maipú le 19 juin à 22 h, dans le cadre de son World Tour 2027 après le lancement de l’album “MALA VIDA”. Le duo est composé de C.R.O et Homer El Mero Mero."
     }
    },
    "stories": {
@@ -3791,14 +4943,6 @@
      "body": [
       "S’appuyant sur les propos de l’historienne Griselda Pollock, l’exposition analyse les genres traditionnels – nus, maternités, allégories, portraits – et comment ils ont servi de signe dans les sociétés patriarcales.",
       "À travers des œuvres du patrimoine institutionnel, le parcours montre des tensions et des perspectives critiques qui questionnent les modèles établis, invitant le public à reconnaître les contradictions et les possibilités de transformation."
-     ]
-    },
-    "cachengueoo-2": {
-     "headline": "Néstor en Bloque au Cachengueoo",
-     "teaser": "Une soirée de musique et de danse en plein air au Cache.",
-     "body": [
-      "L’ambiance sera en plein air, avec une excellente musique et beaucoup de danse pour démarrer le week‑end.",
-      "L’événement aura lieu le 29 décembre à 21h à Acceso Este 5521, Mendoza. Les billets sont vendus chez Passline."
      ]
     },
     "planazo-en-el-parque": {
@@ -3877,15 +5021,6 @@
       "L’événement propose de recevoir la nouvelle année sous les étoiles de Vistalba, avec un buffet par stations incluant des options végétariennes et sans gluten.",
       "Tout au long de la soirée, des vins de la propriété et des alternatives sans alcool seront servis, et à minuit un toast accueillera le 2027.",
       "La musique en plein air accompagnera la célébration jusqu’à deux heures du matin. Le rendez‑vous est à 21h00 à Bali Andino, Guardia Vieja, Luján de Cuyo, et les billets peuvent être obtenus sur Entradaweb."
-     ]
-    },
-    "alta-fidelidad-edicion-verano": {
-     "headline": "Une soirée de disques iconiques sur l’île",
-     "teaser": "Les albums “Doble vida” et “Locura” sont entendus avec un son haute fidélité.",
-     "body": [
-      "L’édition haute fidélité Été propose une écoute attentive de deux disques fondamentaux de la musique argentine, joués avec un équipement de premier niveau pour une qualité optimale.",
-      "Une brève présentation remet les disques dans leur contexte avant l’écoute, pendant laquelle les téléphones restent silencieux. Prévoyez un répulsif et une chaise ou un transat.",
-      "Rendez-vous le mardi 29 décembre à 20h sur l’île du lac du Parc General San Martín. L’entrée est gratuite."
      ]
     },
     "pez-de-montana": {
@@ -4253,6 +5388,174 @@
       "La curatelle de Romina Iacobucci rassemble des œuvres réalisées à différents moments et les place en dialogue avec de brèves préludes d’Erik Satie, créant une atmosphère qui invite à voir le métal comme mémoire.",
       "L’exposition est ouverte au public à l’ASH Espacio Cultural, Maipú, jusqu’au 17 février."
      ]
+    },
+    "la-canada": {
+     "headline": "Cycle Complet : Los Redondos en Plein à La Cañada",
+     "teaser": "Écoutez l’album des Los Redondos du début à la fin avec des visuels.",
+     "body": [
+      "L’événement propose de clôturer l’année en jouant l’album iconique des Los Redondos en entier, en conservant l’ordre original des chansons.",
+      "Tout au long de la nuit, des visuels seront projetés pour compléter la musique, créant une atmosphère plus complète.",
+      "L’événement se déroule le 30 décembre à 21 h au La Cañada Bar, avec entrée libre et gratuite jusqu’à ce que le lieu soit plein. Pour consulter les billets, visitez l’Instagram du La Cañada Bar."
+     ]
+    },
+    "sunset-el-roble-3": {
+     "headline": "Sunset avec musique à El Roble",
+     "teaser": "Sunset au El Roble Wake Complex",
+     "body": [
+      "C’est un plan simple et amusant, idéal pour organiser avec des amis et profiter de l’ambiance du quartier.",
+      "L’événement se déroule le 1 janvier à partir de 18h00 au El Roble Wake Complex, Coquimbito, Maipú. Les billets sont gérés via Venti."
+     ]
+    },
+    "sunset-el-roble": {
+     "headline": "Sunset avec cachengue à El Roble",
+     "teaser": "Une après-midi de musique et de danse sur la plage de Maipú.",
+     "body": [
+      "Chaque week-end, la zone de la plage du Wake Complex se remplit de musique et d’une bonne ambiance pour partager avec des amis.",
+      "L’événement commence à 18h00 le 9 janvier au El Roble Wake Complex, Coquimbito. Les billets sont gérés via Venti."
+     ]
+    },
+    "astroturismo-snack-wine": {
+     "headline": "Nuit d’astrotourisme avec vin et snack",
+     "teaser": "Une soirée où le ciel et le verre se rencontrent.",
+     "body": [
+      "Un accueil avec une coupe de vin mousseux est suivi d’un snack de fromages, charcuterie et autres délices, ainsi que d’une dégustation de vins exclusifs du Club Tapiz.",
+      "La Lune et d’autres corps célestes seront observés à travers des télescopes ou, si le climat l’empêche, via un logiciel interactif. Places limitées ; l’événement est le 15 janvier à 19h00 au Club Tapiz (Route 60 Km 2.5, Mendoza). Les billets sont gérés via Entradaweb."
+     ]
+    },
+    "tour-divisadero": {
+     "headline": "Promenade nocturne dans la montagne",
+     "teaser": "Une randonnée sous la lumière de la lune pour ressentir la réserve différemment.",
+     "body": [
+      "Au cours de la marche, des circuits d’interprétation vous guideront à travers les paysages au coucher du soleil et l’écologie nocturne. La proposition vise à connecter vos sens à l’environnement naturel.",
+      "L’activité, de difficulté moyenne, dure environ deux heures et demie et est conçue pour ceux qui recherchent une expérience unique en montagne.",
+      "La rencontre a lieu le 16 janvier à 19h30 à la Reserva Divisadero Largo (Ruta Prov. 99, Mendoza). Les billets sont gérés via Entradaweb."
+     ]
+    },
+    "tour-aventura-villavicencio-park": {
+     "headline": "Découvrez la montagne de Mendoza en une journée",
+     "teaser": "Une visite d’aventure qui combine arborisme, déjeuner et vues panoramiques.",
+     "body": [
+      "Le parcours débute à 08:00 à la Place de la Municipalité (9 de Julio 500) et se poursuit jusqu’à 18:00 ; le transport est assuré en véhicules Andes Truck jusqu’à la Réserve Naturelle Villavicencio.",
+      "Dans la réserve, une activité d’arborisme se déroule au Parc Villavicencio, avec une limite de poids de 100 kg, puis on parcourt le panorama jusqu’au Deuxième Mirador.",
+      "Le forfait inclut un déjeuner de hamburger avec frites et boisson, pour recharger les énergies avant de continuer l’exploration.",
+      "Les billets sont gérés sur Entradaweb, où vous pouvez réserver votre place."
+     ]
+    },
+    "clasicos-eternos-lentos-inolvidables": {
+     "headline": "Danse et nostalgie à la Nave Culturelle",
+     "teaser": "Les classiques des années 80, 90 et 2000 accompagneront la piste jusqu'à minuit.",
+     "body": [
+      "L'événement rassemble les sons les plus mémorables de trois décennies, invitant les participants à revivre l'énergie de la piste de danse.",
+      "De 19h00 jusqu'à minuit, les invités pourront profiter d'une sélection qui combine nostalgie et mouvement.",
+      "L'événement se tient à la Nave Culturelle, Av. España 2110, Ville de Mendoza ; les billets sont achetés sur Entradaweb."
+     ]
+    },
+    "cementerio-nocturno": {
+     "headline": "Histoires d’amour et de haine entre tombes",
+     "teaser": "Une promenade nocturne pour découvrir les vies de personnages emblématiques de Mendoza.",
+     "body": [
+      "Dans cette édition du Cimetière Nocturne, nous explorons les couloirs du cimetière de la capitale, découvrant des anecdotes d’amour, de désamour et de confrontations qui ont marqué l’histoire provinciale.",
+      "La visite commence à 20h00 et, sans exception, la porte se ferme dès le début de la visite, il est donc important d’arriver à temps.",
+      "L’activité est gratuite mais avec des places limitées ; les billets peuvent être réservés sur Entradaweb à partir du lundi 18 janvier à 09h00."
+     ]
+    },
+    "yoga-entre-cerros": {
+     "headline": "Yoga entre collines pour recharger votre énergie",
+     "teaser": "Un cours guidé par Natalia Chacón qui combine postures restauratrices et respiration au cœur de la nature.",
+     "body": [
+      "L’objectif est de soulager les tensions, améliorer la posture et récupérer la mobilité grâce à une pratique consciente et douce.",
+      "La séance est adaptée à tous les niveaux, sans expérience préalable, et se déroule tout en contemplant le coucher du soleil entre les collines.",
+      "Elle se tient le 20 janvier à 19 h 30 à la Reserva Natural Divisadero Largo ; les billets peuvent être achetés sur Entradaweb."
+     ]
+    },
+    "astroturismo": {
+     "headline": "Astrotourisme sous la Superlune",
+     "teaser": "Observation du ciel et conférences scientifiques sur la terrasse municipale.",
+     "body": [
+      "La communauté et les visiteurs sont invités à participer à la première rencontre d’astrotourisme de l’année, avec la Superlune comme protagoniste.",
+      "Le programme comprend un cocktail de bienvenue, une promenade guidée sur la terrasse et des sessions d’observation du firmament accompagnées de conférences scientifiques.",
+      "L’événement se tient le 22 janvier à 19h00 à la Terraza Mirador Jardín Arq. Gerardo Andía (Municipalidad de Ciudad). Les billets sont gérés via Entradaweb."
+     ]
+    },
+    "obra-risa-maestra": {
+     "headline": "Humour et nostalgie avec Marita Parangachully",
+     "teaser": "Une soirée de rires célébrant les enseignants et les souvenirs d'école",
+     "body": [
+      "Maître du Rire ramène Marita Parangachully, le personnage créé par Víctor Di Nasso, qui revient sur scène avec une mise en scène qui simule le premier jour d'école. La pièce mêle satire, ironie et observations du quotidien, invitant le public à reconnaître des situations communes.",
+      "À travers des questions, anecdotes et récits de voyages à travers l'Amérique latine, l'enseignante parcourt trois décennies d'histoire, ajoutant des thèmes actuels et des souvenirs nostalgiques. Chaque intervention vise à provoquer le rire et la complicité du spectateur.",
+      "Le spectacle se déroule le 22 janvier à 22h00 au Théâtre Municipal Julio Quintanilla, Plaza Independencia, Ciudad. Les billets sont gérés sur Entradaweb."
+     ]
+    },
+    "amor-a-primera-risa": {
+     "headline": "Humour interactif à la Plaza Independencia",
+     "teaser": "Leti Gili et Esteban Agnello transforment chaque idée du public en scène improvisée.",
+     "body": [
+      "Le duo comique numéro un propose une comédie délirante où l’imagination du public est le moteur du spectacle.",
+      "Le format est totalement interactif : tout mot ou anecdote qu’ils proposent se transforme instantanément en scène, créant des moments très drôles.",
+      "Le 23 janvier à 22h00, le spectacle se tiendra au Teatro Municipal Julio Quintanilla (Plaza Independencia, Ciudad). Les billets sont disponibles sur Entradaweb."
+     ]
+    },
+    "relatos-nocturnos-clasicos-del-suspenso": {
+     "headline": "Mystère sous les étoiles à Divisadero Largo",
+     "teaser": "Les histoires de suspense prennent vie dans la nuit mendocine.",
+     "body": [
+      "Après le succès de l’été dernier, Contes Nocturnes revient pour envelopper le public dans des récits inquiétants, guidés par la voix du célèbre acteur Pedro Contreras.",
+      "Chaque représentation se déroule dans les décors naturels du piedmont, où l’obscurité et le silence amplifient la tension des narrations, d’une durée d’environ une heure et demie.",
+      "Les représentations ont lieu les 14 et 28 janvier à 20h30 à la Reserva Natural Divisadero Largo ; l’âge minimum est de 16 ans et le parking est surveillé. Pour obtenir des billets, consultez le site Entradaweb."
+     ]
+    },
+    "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari": {
+     "headline": "Abel Pintos et Rodrigo Tapari dirigent le festival de Rivadavia",
+     "teaser": "Abel Pintos et Rodrigo Tapari",
+     "body": [
+      "Le Festival national Rivadavia Canta al País revient à son site au Complexe sportif municipal pour célébrer la tradition musicale du département.",
+      "L’événement se tient le 30 janvier à 19h00 au Complexe sportif municipal de Rivadavia, Dr. Musino. Les billets sont gérés sur Entradaweb."
+     ]
+    },
+    "agustin-saitta-presenta-precuela": {
+     "headline": "Mentalisme et humour dans Precuela",
+     "teaser": "Une soirée où l’esprit et le rire se rencontrent",
+     "body": [
+      "Precuela combine mentalisme, illusion et humour dans une expérience interactive qui place le public au centre de l’action.",
+      "Agustín Saitta, magicien mendocino avec plus de 800 représentations et une communauté de 20 000 abonnés, apporte son style unique qui mêle logique et divertissement.",
+      "Le 30 janvier à 22h00, le spectacle se tiendra au Teatro Municipal Julio Quintanilla (Plaza Independencia, Ciudad). Les billets peuvent être achetés sur Entradaweb."
+     ]
+    },
+    "tour-aventura-potrerillos": {
+     "headline": "Aventure et détente à Potrerillos",
+     "teaser": "Une journée qui combine rafting, yoga et nature dans les montagnes de Mendoza.",
+     "body": [
+      "Vous commencerez par l'adrénaline du rafting, naviguant sur environ 12 km d'eaux de fonte sous la direction de professionnels.",
+      "Ensuite, une séance de yoga au bord du lac vous permettra de vous connecter à l'environnement et de récupérer de l'énergie.",
+      "Le reste de la journée vous appartient pour explorer le paysage, vous reposer et profiter de la gastronomie du parador, avec la possibilité d'apporter votre propre nourriture.",
+      "L'événement se déroule le 31 janvier à 09:00 à l'Explanada Municipal (9 de Julio 500). Les billets sont disponibles sur Entradaweb à partir du 23 décembre à 10:00 h."
+     ]
+    },
+    "rivadavia-canta-al-pais-damas-gratis-y-desakta2": {
+     "headline": "Festival de musique populaire à Rivadavia",
+     "teaser": "Damas Gratis et Desakta2 ouvrent la soirée du 31 janvier",
+     "body": [
+      "Le Festival National Rivadavia Canta al País revient cet été comme point de rencontre du département et de la zone Est de Mendoza, célébrant la tradition musicale locale.",
+      "Au Polideportivo Municipal de Rivadavia, à partir de 19h00, Damas Gratis et Desakta2 se produisent.",
+      "Les billets sont disponibles sur Entradaweb."
+     ]
+    },
+    "muestra-lo-intimo-de-lo-humano": {
+     "headline": "Un parcours intime à travers la figure humaine",
+     "teaser": "Magdalena Benegas expose plus de vingt ans de dessin et de gravure.",
+     "body": [
+      "La collection réunit une sélection d’œuvres qui explorent l’identité, le corps et la condition humaine à travers le dessin et la gravure.",
+      "Torses, jambes, chaussures, squelettes et foules forment une iconographie qui combine ironie, brutalité et sensibilité, restant éloignée des tendances et se concentrant sur la ligne et le silence du papier.",
+      "L’exposition est ouverte au public du 4 janvier au 31 mars, avec ouverture à 19h, à l’Espacio Contemporáneo de Arte Eliana Molinelli, Ciudad."
+     ]
+    },
+    "bardero-en-mendoza": {
+     "headline": "Bardero$ revient à Mendoza avec son World Tour 2027",
+     "teaser": "Le duo de rap C.R.O et Homer El Mero Mero arrive à l’Arena Maipú.",
+     "body": [
+      "Après l’album “MALA VIDA”, le duo revient sur scène avec une nouvelle énergie.",
+      "Le concert aura lieu le 19 juin à 22 h à l’Arena Maipú, Maipú. Les billets sont vendus sur Ticketek."
+     ]
     }
    }
   }
@@ -4269,10 +5572,6 @@
   "hasta-el-24-12-muestra-generos-del-genero": {
    "url": "https://inmendoza.com/evento/hasta-el-24-12-muestra-generos-del-genero/",
    "unsplashQuery": "art exhibition museum"
-  },
-  "cachengueoo-2": {
-   "url": "https://inmendoza.com/evento/cachengueoo-2/",
-   "unsplashQuery": "outdoor music concert"
   },
   "planazo-en-el-parque": {
    "url": "https://inmendoza.com/evento/planazo-en-el-parque/",
@@ -4309,10 +5608,6 @@
   "fin-de-ano-en-bali-andino": {
    "url": "https://inmendoza.com/evento/fin-de-ano-en-bali-andino/",
    "unsplashQuery": "new year dinner"
-  },
-  "alta-fidelidad-edicion-verano": {
-   "url": "https://inmendoza.com/evento/alta-fidelidad-edicion-verano/",
-   "unsplashQuery": "vinyl listening event"
   },
   "pez-de-montana": {
    "url": "https://inmendoza.com/evento/pez-de-montana/",
@@ -4481,6 +5776,82 @@
   "hasta-el-17-02-muestra-animalurgia": {
    "url": "https://inmendoza.com/evento/hasta-el-17-02-muestra-animalurgia/",
    "unsplashQuery": "metal sculpture exhibition"
+  },
+  "la-canada": {
+   "url": "https://inmendoza.com/evento/la-canada/",
+   "unsplashQuery": "rock concert bar"
+  },
+  "sunset-el-roble-3": {
+   "url": "https://inmendoza.com/evento/sunset-el-roble-3/",
+   "unsplashQuery": "sunset party beach"
+  },
+  "sunset-el-roble": {
+   "url": "https://inmendoza.com/evento/sunset-el-roble/",
+   "unsplashQuery": "sunset party beach"
+  },
+  "astroturismo-snack-wine": {
+   "url": "https://inmendoza.com/evento/astroturismo-snack-wine/",
+   "unsplashQuery": "wine astronomy night"
+  },
+  "tour-divisadero": {
+   "url": "https://inmendoza.com/evento/tour-divisadero/",
+   "unsplashQuery": "night trekking nature"
+  },
+  "tour-aventura-villavicencio-park": {
+   "url": "https://inmendoza.com/evento/tour-aventura-villavicencio-park/",
+   "unsplashQuery": "mountain adventure trek"
+  },
+  "clasicos-eternos-lentos-inolvidables": {
+   "url": "https://inmendoza.com/evento/clasicos-eternos-lentos-inolvidables/",
+   "unsplashQuery": "retro dance party"
+  },
+  "cementerio-nocturno": {
+   "url": "https://inmendoza.com/evento/cementerio-nocturno/",
+   "unsplashQuery": "night cemetery tour"
+  },
+  "yoga-entre-cerros": {
+   "url": "https://inmendoza.com/evento/yoga-entre-cerros/",
+   "unsplashQuery": "yoga nature sunset"
+  },
+  "astroturismo": {
+   "url": "https://inmendoza.com/evento/astroturismo/",
+   "unsplashQuery": "night sky observation"
+  },
+  "obra-risa-maestra": {
+   "url": "https://inmendoza.com/evento/obra-risa-maestra/",
+   "unsplashQuery": "theater comedy stage"
+  },
+  "amor-a-primera-risa": {
+   "url": "https://inmendoza.com/evento/amor-a-primera-risa/",
+   "unsplashQuery": "comedy theater live"
+  },
+  "relatos-nocturnos-clasicos-del-suspenso": {
+   "url": "https://inmendoza.com/evento/relatos-nocturnos-clasicos-del-suspenso/",
+   "unsplashQuery": "night storytelling nature"
+  },
+  "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari": {
+   "url": "https://inmendoza.com/evento/rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari/",
+   "unsplashQuery": "music festival outdoor"
+  },
+  "agustin-saitta-presenta-precuela": {
+   "url": "https://inmendoza.com/evento/agustin-saitta-presenta-precuela/",
+   "unsplashQuery": "magic theater show"
+  },
+  "tour-aventura-potrerillos": {
+   "url": "https://inmendoza.com/evento/tour-aventura-potrerillos/",
+   "unsplashQuery": "river adventure tour"
+  },
+  "rivadavia-canta-al-pais-damas-gratis-y-desakta2": {
+   "url": "https://inmendoza.com/evento/rivadavia-canta-al-pais-damas-gratis-y-desakta2/",
+   "unsplashQuery": "music festival crowd"
+  },
+  "muestra-lo-intimo-de-lo-humano": {
+   "url": "https://inmendoza.com/evento/muestra-lo-intimo-de-lo-humano/",
+   "unsplashQuery": "contemporary art exhibition"
+  },
+  "bardero-en-mendoza": {
+   "url": "https://inmendoza.com/evento/bardero-en-mendoza/",
+   "unsplashQuery": "rap concert"
   }
  }
 }
