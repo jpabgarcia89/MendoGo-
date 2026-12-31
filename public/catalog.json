@@ -1,136 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-30T16:16:43.509Z",
+ "generatedAt": "2026-12-31T16:27:32.741Z",
  "events": [
-  {
-   "id": "hasta-el-24-12-muestra-generos-del-genero",
-   "title": "Muestra Géneros del género",
-   "subtitle": "Exposición sobre la representación femenina",
-   "group": "Espectáculos",
-   "category": "Muestra",
-   "date": "2026-12-30",
-   "time": "",
-   "venue": "Museo Bellas Artes Emiliano Guiñazú - Casa Fader",
-   "neighborhood": "Luján de Cuyo",
-   "address": "Museo Bellas Artes Emiliano Guiñazú - Casa Fader, Luján de Cuyo, Mendoza",
-   "lineupKind": "people",
-   "artKey": "escenario",
-   "description": "Obras del patrimonio del museo para revisar cómo se representó a la mujer en el arte moderno y contemporáneo: desnudos, maternidades, alegorías y retratos. Hasta el 30 de diciembre en Casa Fader.",
-   "lineup": [
-    "Gastón Alfaro",
-    "Elisa Alsina Manem de Testasecca",
-    "Nelly Álvarez",
-    "Roberto Azzoni",
-    "José Bermúdez",
-    "Daniel Bernal",
-    "Enrique Borla",
-    "Roberto Cascarini",
-    "Alejandro Chiapasco",
-    "Luis Ciceri",
-    "Luis Comadrán",
-    "Susana Delgado",
-    "Amadeo Dell’ Acqua",
-    "María Celina Dell’Isola",
-    "Zdravko Ducmelic",
-    "Fernando Fader",
-    "Saúl Fanfani",
-    "Mario Giordano La Rosa",
-    "Mario Darío Grandi",
-    "Alfredo Guido",
-    "Elvira Gutiérrez",
-    "María Lavoisier",
-    "Adrián Mazzieri",
-    "Rosario Moreno",
-    "Marcelo Eduardo Mortarotti",
-    "Juan Carlos Mouján",
-    "Alberto Musso",
-    "Teresa Nazar",
-    "Orlando Pardo",
-    "Emilio Pettoruti",
-    "María Inés Ramos Correas",
-    "Fidel Roig Matóns",
-    "Héctor Romero",
-    "Domingo Santarone",
-    "Ofelia Santos",
-    "Procesa Sarmiento de Lenoir",
-    "María Soto",
-    "Salvatore Spinatto",
-    "Ramón Subirats",
-    "María Inés Tapia Vera",
-    "Ana Weiss de Rossi"
-   ],
-   "tiers": [],
-   "ticketUrl": "https://inmendoza.com/evento/hasta-el-24-12-muestra-generos-del-genero/",
-   "ticketLabel": "inMendoza",
-   "sourceUrl": "https://inmendoza.com/evento/hasta-el-24-12-muestra-generos-del-genero/",
-   "imageUrl": "https://images.unsplash.com/photo-1758380742154-44738eb92832?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8YXJ0JTIwZXhoaWJpdGlvbiUyMG11c2V1bXxlbnwxfDF8fHwxNzk4NDY1ODQ3fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
-  },
-  {
-   "id": "planazo-en-el-parque",
-   "title": "Planazo en el Parque",
-   "subtitle": "Cine, música y picnic en el Parque General San Martín",
-   "group": "Espectáculos",
-   "category": "Cine, Música",
-   "date": "2026-12-30",
-   "time": "20:00",
-   "venue": "Patio Parque",
-   "neighborhood": "Parque General San Martín, Ciudad de Mendoza",
-   "address": "Patio Parque, Parque General San Martín, Mendoza",
-   "artKey": "club",
-   "description": "El 30 de diciembre a las 20:00 se arma un plan con música en vivo de Agus Mauve y una proyección al aire libre de \"Eterno resplandor de una mente sin recuerdos\" en el Patio Parque. La entrada incluye una lata de Andes Origen y, si se suma la comida, hay promos para evitar filas.",
-   "lineup": [
-    "Agus Mauve"
-   ],
-   "tiers": [],
-   "ticketUrl": "https://www.entradaweb.com.ar/eventos?k=planazo",
-   "ticketLabel": "Entradaweb",
-   "sourceUrl": "https://inmendoza.com/evento/planazo-en-el-parque/",
-   "imageUrl": "https://images.unsplash.com/photo-1593034509785-5b17ba49f683?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMGNpbmVtYSUyMHBpY25pY3xlbnwxfDF8fHwxNzk4NDY1ODQ5fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
-  },
-  {
-   "id": "la-canada",
-   "title": "Un Ciclo Redondo en La Cañada – Oktubre",
-   "subtitle": "Disco completo de Los Redondos con visuales",
-   "group": "Música",
-   "category": "Rock",
-   "date": "2026-12-30",
-   "time": "21:00",
-   "venue": "La Cañada Bar",
-   "neighborhood": "Mendoza",
-   "address": "La Cañada Bar, Mendoza",
-   "artKey": "club",
-   "description": "Se reproducirá el disco completo de Los Redondos en orden original, acompañado de visuales, a partir de las 21:00 en La Cañada Bar. La entrada es libre y gratuita hasta agotar la capacidad del local.",
-   "lineup": [],
-   "tiers": [],
-   "free": true,
-   "ticketUrl": "https://www.instagram.com/lacanadabar/",
-   "ticketLabel": "Instagram de La Cañada Bar",
-   "sourceUrl": "https://inmendoza.com/evento/la-canada/",
-   "imageUrl": "https://images.unsplash.com/photo-1717978227391-fe68c7a9e02a?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8cm9jayUyMGNvbmNlcnQlMjBiYXJ8ZW58MXwxfHx8MTc5ODY0NzM4N3ww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
-  },
-  {
-   "id": "pez-de-montana",
-   "title": "Pez de Montaña x Oso’s",
-   "subtitle": "Noche de gastronomía y DJ",
-   "group": "Gastronomía",
-   "category": "Gastro",
-   "date": "2026-12-30",
-   "time": "22:00",
-   "venue": "Pez de Montaña",
-   "neighborhood": "La Consulta",
-   "address": "Coronel Sasso y Sixto Videla, La Consulta",
-   "artKey": "mesa",
-   "description": "Una noche de gastronomía en el jardín de Pez de Montaña, en el Valle de Uco, con promociones y coctelería. Pasan música DJ Lucas G y Rodrigo Berrios. Desde las 22:00 del 30 de diciembre.",
-   "lineup": [
-    "DJ Lucas G",
-    "Rodrigo Berrios"
-   ],
-   "tiers": [],
-   "ticketUrl": "https://www.instagram.com/pezdemontana_/",
-   "ticketLabel": "Instagram de Pez de Montaña",
-   "sourceUrl": "https://inmendoza.com/evento/pez-de-montana/",
-   "imageUrl": "https://images.unsplash.com/photo-1788442330682-da5d8774d3ab?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8Zm9vZCUyMG11c2ljJTIwZ2FyZGVufGVufDF8MXx8fDE3OTg0OTExNzB8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
-  },
   {
    "id": "ano-nuevo-en-esqueje",
    "title": "Año Nuevo en Esqueje",
@@ -791,6 +662,29 @@
    "imageUrl": "https://images.unsplash.com/photo-1662486551474-24530b0a26c6?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8Mnx8YXJ0JTIwZXhoaWJpdGlvbiUyMGdhbGxlcnl8ZW58MXwxfHx8MTc5ODU3MDgzM3ww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "brindemos",
+   "title": "Brindemos",
+   "subtitle": "Degustación y recorrido histórico",
+   "group": "Gastronomía",
+   "category": "Vino",
+   "date": "2027-01-05",
+   "endDate": "2027-01-29",
+   "time": "12:00",
+   "venue": "Sala del Vino",
+   "neighborhood": "Ciudad",
+   "address": "9 de Julio 500, Ciudad",
+   "lineupKind": "people",
+   "multiVenue": true,
+   "artKey": "vino",
+   "description": "Degustación y recorrido histórico de 12 a 13 hs, de miércoles a viernes entre el 5 y el 29 de enero, en la Sala del Vino (9 de Julio 500, Ciudad). El plan inicia en la Terraza Mirador del Arq. Gerardo Andía y continúa en la Sala del Vino municipal. Se combinan vistas, historia y cata de vinos emblemáticos.",
+   "lineup": [],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/673883c5/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/brindemos/",
+   "imageUrl": "https://images.unsplash.com/photo-1598306442837-613a3def54ff?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8M3x8d2luZSUyMHRhc3RpbmclMjBldmVudHxlbnwxfDF8fHwxNzk4NzM0NDUwfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "cementerio-nocturno-cantar-de-las-acequias",
    "title": "Cementerio Nocturno",
    "subtitle": "Recorrido nocturno de simbología funeraria",
@@ -1398,6 +1292,33 @@
    "imageUrl": "https://images.unsplash.com/photo-1699730164892-d7c433524ff3?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8NHx8bmlnaHQlMjBjbHViJTIwcGFydHl8ZW58MXwxfHx8MTc5ODU3MDg0MHww&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
+   "id": "obra-show-internacional-de-la-risa",
+   "title": "Show Internacional de la Risa",
+   "subtitle": "Cinco artistas y distintas miradas del humor",
+   "group": "Espectáculos",
+   "category": "Comedia",
+   "date": "2027-01-29",
+   "time": "22:00",
+   "venue": "Teatro Municipal Julio Quintanilla",
+   "neighborhood": "Ciudad",
+   "address": "Plaza Independencia, Ciudad",
+   "lineupKind": "people",
+   "artKey": "escenario",
+   "description": "El 29 de enero a las 22:00 se presentará el Show Internacional de la Risa en el Teatro Municipal Julio Quintanilla, ubicado en la Plaza Independencia de la Ciudad. Las entradas pueden adquirirse en Entradaweb.",
+   "lineup": [
+    "Régulo Canelones",
+    "Caro Martínez",
+    "Jasmine Daphinis",
+    "Pedro Criba",
+    "Daniel Aye"
+   ],
+   "tiers": [],
+   "ticketUrl": "https://www.entradaweb.com.ar/evento/9ae72cac/step/1",
+   "ticketLabel": "Entradaweb",
+   "sourceUrl": "https://inmendoza.com/evento/obra-show-internacional-de-la-risa/",
+   "imageUrl": "https://images.unsplash.com/photo-1650476110251-be9128fb1e40?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8Y29tZWR5JTIwdGhlYXRlciUyMGF1ZGllbmNlfGVufDF8MXx8fDE3OTg3MzQ0NTF8MA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
+  },
+  {
    "id": "rivadavia-canta-al-pais-abel-pintos-y-rodrigo-tapari",
    "title": "Rivadavia canta al país: Abel Pintos y Rodrigo Tapari",
    "subtitle": "Abel Pintos y Rodrigo Tapari",
@@ -1643,7 +1564,8 @@
    "tiers": [],
    "ticketUrl": "https://www.ticketek.com.ar/duki/arena-maipu",
    "ticketLabel": "Ticketek",
-   "sourceUrl": "https://inmendoza.com/evento/duki-en-mendoza/"
+   "sourceUrl": "https://inmendoza.com/evento/duki-en-mendoza/",
+   "imageUrl": "https://images.unsplash.com/photo-1629327896333-7ecec1515ae5?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8NXx8Y29uY2VydCUyMGxpdmUlMjBzdGFnZXxlbnwxfDF8fHwxNzk4NzM0NDUyfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   },
   {
    "id": "bardero-en-mendoza",
@@ -1665,7 +1587,8 @@
    "tiers": [],
    "ticketUrl": "https://www.ticketek.com.ar/barderos/arena-maipu",
    "ticketLabel": "Ticketek",
-   "sourceUrl": "https://inmendoza.com/evento/bardero-en-mendoza/"
+   "sourceUrl": "https://inmendoza.com/evento/bardero-en-mendoza/",
+   "imageUrl": "https://images.unsplash.com/photo-1600962815726-457c46a12681?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8M3x8cmFwJTIwY29uY2VydHxlbnwxfDF8fHwxNzk4NzM0NDUyfDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
   }
  ],
  "stories": {
@@ -1684,23 +1607,6 @@
    "body": [
     "Ricardo Cohen, conocido como Rocambole, trabaja como creador visual, diseñador y docente de Bellas Artes, y fue responsable de la famosa cubierta del segundo disco de Patricio Rey y sus Redonditos de Ricota.",
     "La muestra permanecerá abierta hasta el 31 de marzo y no se indicaron precios ni forma de compra de entradas."
-   ]
-  },
-  "hasta-el-24-12-muestra-generos-del-genero": {
-   "headline": "Una mirada crítica a la figura femenina en el arte",
-   "teaser": "La muestra “Géneros del género” revisa cómo se ha representado a la mujer a lo largo de la historia del arte moderno y contemporáneo.",
-   "body": [
-    "Basándose en los planteos de la historiadora Griselda Pollock, la exposición analiza los géneros tradicionales – desnudos, maternidades, alegorías, retratos – y cómo han servido de signo dentro de sociedades patriarcales.",
-    "A través de obras del patrimonio institucional, el recorrido muestra tensiones y miradas críticas que cuestionan los modelos establecidos, invitando al público a reconocer contradicciones y posibilidades de transformación."
-   ]
-  },
-  "planazo-en-el-parque": {
-   "headline": "Una noche de cine y música bajo las estrellas",
-   "teaser": "Música en vivo y película al aire libre en el Parque General San Martín.",
-   "body": [
-    "El planazo combina la energía de Agus Mauve con la magia del cine al aire libre, creando una atmósfera perfecta para compartir con amigos o familia.",
-    "La proyección será de \"Eterno resplandor de una mente sin recuerdos\", una película que invita a la reflexión mientras se disfruta del entorno del parque.",
-    "Las entradas, limitadas, incluyen una lata de Andes Origen; quien añada la comida a su compra aprovecha promociones que evitan esperas. Los boletos se adquieren a través de Entradaweb."
    ]
   },
   "ano-nuevo-en-la-finquita-1920": {
@@ -1770,15 +1676,6 @@
     "El evento propone recibir el nuevo año bajo las estrellas de Vistalba, con un buffet por estaciones que incluye opciones vegetarianas y sin TACC.",
     "Durante la noche se servirán vinos de la finca y alternativas sin alcohol, y a la medianoche habrá un brindis para dar la bienvenida al 2027.",
     "La música al aire libre acompañará la celebración hasta las dos de la mañana. La cita es a las 21:00 en Bali Andino, Guardia Vieja, Luján de Cuyo, y las entradas se pueden conseguir en Entradaweb."
-   ]
-  },
-  "pez-de-montana": {
-   "headline": "Gastro y música en Pez de Montaña",
-   "teaser": "Una noche de comida, cocteles y DJ en el jardín de La Consulta.",
-   "body": [
-    "Las marcas Pez de Montaña y Oso’s se unen para ofrecer una velada gastronómica en el Valle de Uco, con opciones de comida y coctelería.",
-    "DJ Lucas G y Rodrigo Berrios comparten cabina en un B2B para ponerle ritmo al jardín.",
-    "El encuentro es el 30 de diciembre a las 22:00 en Pez de Montaña, en la intersección de Coronel Sasso y Sixto Videla, La Consulta."
    ]
   },
   "ano-nuevo-en-esqueje": {
@@ -2138,15 +2035,6 @@
     "La exposición está abierta al público en ASH Espacio Cultural, Maipú, hasta el 17 de febrero."
    ]
   },
-  "la-canada": {
-   "headline": "Ciclo Redondo: Los Redondos completo en La Cañada",
-   "teaser": "El álbum de Los Redondos se escucha de principio a fin con visuales.",
-   "body": [
-    "El ciclo propone despedir el año reproduciendo íntegramente el disco icónico de Los Redondos, manteniendo el orden original de las canciones.",
-    "Durante la noche se proyectarán visuales que complementan la música, creando una atmósfera más completa.",
-    "El evento será el 30 de diciembre a las 21:00 en La Cañada Bar, con entrada libre y gratuita hasta que se llene el local. Para consultar entradas, visitá el Instagram de La Cañada Bar."
-   ]
-  },
   "sunset-el-roble-3": {
    "headline": "Sunset con música en El Roble",
    "teaser": "Sunset en El Roble Wake Complex",
@@ -2305,6 +2193,22 @@
     "Después del álbum “MALA VIDA”, el dúo vuelve a los escenarios con nueva energía.",
     "El concierto es el 19 de junio a las 22:00 en Arena Maipú, Maipú. Las entradas se venden en Ticketek."
    ]
+  },
+  "brindemos": {
+   "headline": "Recorre la historia del vino con una copa en mano",
+   "teaser": "Un recorrido que une vistas, historia y degustación en el corazón de Mendoza.",
+   "body": [
+    "El encuentro arranca en la imponente Terraza Mirador del Arq. Gerardo Andía, donde la vista a la cordillera acompaña el primer brindis.",
+    "Luego se continúa en la Sala del Vino de la Municipalidad, espacio dedicado a la cultura vitivinícola, donde se profundiza en la historia de la Ex Quinta Agronómica y la primera Bodega Escuela mientras se degusta vino.",
+    "La actividad está disponible de miércoles a viernes, del 5 al 29 de enero, de 12 a 13 hs, en la Sala del Vino (9 de Julio 500, Ciudad). Las entradas se gestionan en Entradaweb."
+   ]
+  },
+  "obra-show-internacional-de-la-risa": {
+   "headline": "Risas del mundo bajo un mismo escenario",
+   "teaser": "Cinco artistas y distintas miradas del humor",
+   "body": [
+    "El encuentro se realizará el 29 de enero a las 22:00 en la Plaza Independencia de la Ciudad; las entradas están disponibles en Entradaweb."
+   ]
   }
  },
  "translations": {
@@ -2323,18 +2227,6 @@
      "description": "The Rocambole exhibition is on display at the Eliana Molinelli Contemporary Art Space, located at the corner of 9 de Julio and Gutiérrez, Mendoza City. The exhibition will remain open until March 31.",
      "venue": "Eliana Molinelli Contemporary Art Space",
      "neighborhood": "Mendoza City"
-    },
-    "hasta-el-24-12-muestra-generos-del-genero": {
-     "title": "Genders of the Genre",
-     "subtitle": "Exhibition on the representation of women",
-     "category": "Show",
-     "description": "Works from the museum’s own collection that look at how women have been portrayed in modern and contemporary art: nudes, motherhood, allegories and portraits. Until December 30 at Casa Fader."
-    },
-    "planazo-en-el-parque": {
-     "title": "Big Plan at the Park",
-     "subtitle": "Cinema, music and picnic at Parque General San Martín",
-     "category": "Cinema, Music",
-     "description": "On December 30 at 8:00 p.m. a night of live music by Agus Mauve and an outdoor screening of \"Eternal Glow of a Mind Without Memories\" will take place in Patio Parque. The ticket includes a can of Andes Origen, and if you add food there are promotions to skip the lines."
     },
     "ano-nuevo-en-la-finquita-1920": {
      "title": "New Year's Eve at La Finquita 1920",
@@ -2384,11 +2276,6 @@
      "subtitle": "Intimate night under the stars",
      "category": "Dinner",
      "description": "Festive buffet by stations with vegetarian and gluten‑free options, accompanied by estate wines and non‑alcoholic choices. At midnight a toast is made and outdoor music continues until 2:00 a.m. The spots are intimate and limited."
-    },
-    "pez-de-montana": {
-     "subtitle": "Night of gastronomy and DJ",
-     "category": "Gastro",
-     "description": "A night of food in the garden of Pez de Montaña, in the Valle de Uco, with special offers and cocktails. DJ Lucas G and Rodrigo Berrios play the music. From 10:00 p.m. on December 30."
     },
     "ano-nuevo-en-esqueje": {
      "title": "New Year's Eve in Esqueje",
@@ -2637,12 +2524,6 @@
      "category": "Sculpture",
      "description": "Animalurgia, Pancho Portnoy’s solo show, is on display at ASH Espacio Cultural, Maipú, from January 4 to February 17. The exhibition features metal sculptures curated by Romina Iacobucci."
     },
-    "la-canada": {
-     "title": "A Full Circle in La Cañada – October",
-     "subtitle": "Full album of Los Redondos with visuals",
-     "category": "Rock",
-     "description": "The complete Los Redondos album will be played in its original order, accompanied by visuals, starting at 9:00 p.m. at La Cañada Bar. Admission is free and open until the venue reaches capacity."
-    },
     "sunset-el-roble-3": {
      "subtitle": "Sunset at El Roble Wake Complex",
      "category": "Sunset",
@@ -2753,6 +2634,21 @@
      "subtitle": "Rap duo C.R.O and Homer El Mero Mero",
      "category": "Rap",
      "description": "Bardero$ will perform at Arena Maipú on June 19 at 10:00 p.m., as part of its 2027 World Tour following the release of the album “MALA VIDA”. The duo consists of C.R.O and Homer El Mero Mero."
+    },
+    "brindemos": {
+     "title": "Cheers",
+     "subtitle": "Tasting and Historical Tour",
+     "category": "Wine",
+     "description": "Tasting and historical tour from 12 pm to 1 pm, Wednesday to Friday between January 5 and 29, at the Wine Hall (9 Julio 500, Ciudad). The plan starts at the Arq. Gerardo Andía Viewpoint Terrace and continues at the municipal Wine Hall. It combines views, history and tasting of iconic wines.",
+     "venue": "Wine Hall"
+    },
+    "obra-show-internacional-de-la-risa": {
+     "title": "International Comedy Show",
+     "subtitle": "Five artists and different perspectives on humor",
+     "category": "Comedy",
+     "description": "On January 29 at 10:00 PM the International Comedy Show will be presented at the Julio Quintanilla Municipal Theatre, located in Plaza Independencia of the City. Tickets can be purchased on Entradaweb.",
+     "venue": "Julio Quintanilla Municipal Theatre",
+     "neighborhood": "City"
     }
    },
    "stories": {
@@ -2771,23 +2667,6 @@
      "body": [
       "Ricardo Cohen, known as Rocambole, works as a visual artist, designer, and fine arts teacher, and was responsible for the famous cover of Patricio Rey and his Redonditos de Ricota’s second album.",
       "The exhibition will remain open until March 31 and no prices or ticket purchase information were provided."
-     ]
-    },
-    "hasta-el-24-12-muestra-generos-del-genero": {
-     "headline": "A critical look at the female figure in art",
-     "teaser": "The exhibition “Genders of the Genre” examines how women have been represented throughout the history of modern and contemporary art.",
-     "body": [
-      "Based on the arguments of historian Griselda Pollock, the exhibition analyzes traditional genres – nudes, maternities, allegories, portraits – and how they have served as signs within patriarchal societies.",
-      "Through works from the institutional collection, the tour showcases tensions and critical perspectives that question established models, inviting the public to recognize contradictions and possibilities for transformation."
-     ]
-    },
-    "planazo-en-el-parque": {
-     "headline": "A night of cinema and music under the stars",
-     "teaser": "Live music and an outdoor film at Parque General San Martín.",
-     "body": [
-      "The event blends Agus Mauve’s energy with the magic of outdoor cinema, creating a perfect atmosphere to share with friends or family.",
-      "The screening will feature \"Eternal Glow of a Mind Without Memories\", a film that invites reflection while enjoying the park’s surroundings.",
-      "Tickets, which are limited, include a can of Andes Origen; those who add food to their purchase benefit from promotions that avoid waiting. Tickets are available through Entradaweb."
      ]
     },
     "ano-nuevo-en-la-finquita-1920": {
@@ -2857,15 +2736,6 @@
       "The event invites you to welcome the new year under Vistalba's stars, with a station‑by‑station buffet that includes vegetarian and gluten‑free options.",
       "Throughout the night wines from the estate and non‑alcoholic alternatives will be served, and at midnight a toast will welcome 2027.",
       "Outdoor music will accompany the celebration until two a.m. The appointment is at 9:00 p.m. at Bali Andino, Guardia Vieja, Luján de Cuyo, and tickets can be purchased on Entradaweb."
-     ]
-    },
-    "pez-de-montana": {
-     "headline": "Gastro and music at Pez de Montaña",
-     "teaser": "A night of food, cocktails and DJ in La Consulta’s garden.",
-     "body": [
-      "The brands Pez de Montaña and Oso’s join forces to offer a gastronomic evening in the Valle de Uco, with food and cocktail options.",
-      "DJ Lucas G and Rodrigo Berrios share the decks in a B2B set to get the garden moving.",
-      "The event takes place on December 30 at 10:00 p.m. at Pez de Montaña, on the corner of Coronel Sasso and Sixto Videla, La Consulta."
      ]
     },
     "ano-nuevo-en-esqueje": {
@@ -3225,15 +3095,6 @@
       "The exhibition is open to the public at ASH Espacio Cultural, Maipú, until February 17."
      ]
     },
-    "la-canada": {
-     "headline": "Full Circle: Los Redondos in Full at La Cañada",
-     "teaser": "Listen to the Los Redondos album from start to finish with visuals.",
-     "body": [
-      "The event proposes to close the year by playing the iconic Los Redondos album in its entirety, preserving the original track order.",
-      "Throughout the night, visuals will be projected to complement the music, creating a richer atmosphere.",
-      "The event takes place on December 30 at 9:00 p.m. at La Cañada Bar, with free admission until the venue is full. For tickets, check La Cañada Bar’s Instagram."
-     ]
-    },
     "sunset-el-roble-3": {
      "headline": "Sunset with music at El Roble",
      "teaser": "Sunset at El Roble Wake Complex",
@@ -3392,6 +3253,22 @@
       "After the album “MALA VIDA”, the duo returns to the stages with new energy.",
       "The concert is on June 19 at 10:00 p.m. at Arena Maipú, Maipú. Tickets are sold at Ticketek."
      ]
+    },
+    "brindemos": {
+     "headline": "Explore wine history with a glass in hand",
+     "teaser": "A tour that blends views, history and tasting in the heart of Mendoza.",
+     "body": [
+      "The event begins at the impressive Arq. Gerardo Andía Viewpoint Terrace, where the mountain view accompanies the first toast.",
+      "Then it continues at the municipal Wine Hall, a space dedicated to viticultural culture, where the history of the former Agronomic Farm and the first School Winery is explored while tasting wine.",
+      "The activity is available Wednesday to Friday, from January 5 to 29, from 12 pm to 1 pm, at the Wine Hall (9 Julio 500, Ciudad). Tickets are managed on Entradaweb."
+     ]
+    },
+    "obra-show-internacional-de-la-risa": {
+     "headline": "Laughs from around the world on one stage",
+     "teaser": "Five artists and different perspectives on humor",
+     "body": [
+      "The event will take place on January 29 at 10:00 PM in Plaza Independencia of the City; tickets are available on Entradaweb."
+     ]
     }
    }
   },
@@ -3410,18 +3287,6 @@
      "description": "A exposição de Rocambole está em exibição no Espaço Contemporâneo de Arte Eliana Molinelli, localizado na esquina de 9 de Julio e Gutiérrez, Cidade de Mendoza. A exposição permanecerá aberta até 31 de março.",
      "venue": "Espaço Contemporâneo de Arte Eliana Molinelli",
      "neighborhood": "Cidade de Mendoza"
-    },
-    "hasta-el-24-12-muestra-generos-del-genero": {
-     "title": "Gêneros do gênero",
-     "subtitle": "Exposição sobre a representação feminina",
-     "category": "Mostra",
-     "description": "Obras do acervo do museu para rever como a mulher foi representada na arte moderna e contemporânea: nus, maternidades, alegorias e retratos. Até 30 de dezembro na Casa Fader."
-    },
-    "planazo-en-el-parque": {
-     "title": "Plano Grande no Parque",
-     "subtitle": "Cinema, música e piquenique no Parque General San Martín",
-     "category": "Cinema, Música",
-     "description": "No dia 30 de dezembro, às 20:00, haverá um evento com música ao vivo de Agus Mauve e uma projeção ao ar livre de \"Eterno resplandor de uma mente sem lembranças\" no Patio Parque. O ingresso inclui uma lata de Andes Origen, e se você adicionar comida há promoções para evitar filas."
     },
     "ano-nuevo-en-la-finquita-1920": {
      "title": "Ano Novo na La Finquita 1920",
@@ -3471,11 +3336,6 @@
      "subtitle": "Noite íntima sob as estrelas",
      "category": "Jantar",
      "description": "Buffet festivo por estações com opções vegetarianas e sem glúten, acompanhado de vinhos da propriedade e alternativas sem álcool. À meia‑noite há um brinde e a música ao ar livre continua até 02:00. As vagas são íntimas e limitadas."
-    },
-    "pez-de-montana": {
-     "subtitle": "Noite de gastronomia e DJ",
-     "category": "Gastro",
-     "description": "Uma noite de gastronomia no jardim do Pez de Montaña, no Valle de Uco, com promoções e coquetéis. A música fica por conta de DJ Lucas G e Rodrigo Berrios. A partir das 22:00 de 30 de dezembro."
     },
     "ano-nuevo-en-esqueje": {
      "title": "Ano Novo em Esqueje",
@@ -3720,12 +3580,6 @@
      "category": "Escultura",
      "description": "Animalurgia, a mostra individual de Pancho Portnoy, está em exibição no ASH Espacio Cultural, Maipú, de 4 de janeiro a 17 de fevereiro. A exposição reúne esculturas de metal curadas por Romina Iacobucci."
     },
-    "la-canada": {
-     "title": "Um Ciclo Completo em La Cañada – Outubro",
-     "subtitle": "Álbum completo dos Los Redondos com visuais",
-     "category": "Rock",
-     "description": "O álbum completo dos Los Redondos será reproduzido em sua ordem original, acompanhado de visuais, a partir das 21:00 no La Cañada Bar. A entrada é livre e gratuita até a capacidade do local ser atingida."
-    },
     "sunset-el-roble-3": {
      "subtitle": "Sunset no El Roble Wake Complex",
      "category": "Sunset",
@@ -3831,6 +3685,19 @@
      "subtitle": "Duo de rap C.R.O e Homer El Mero Mero",
      "category": "Rap",
      "description": "Bardero$ se apresentará na Arena Maipú no dia 19 de junho às 22:00, como parte de sua World Tour 2027 após o lançamento do álbum “MALA VIDA”. O duo é composto por C.R.O e Homer El Mero Mero."
+    },
+    "brindemos": {
+     "subtitle": "Degustação e passeio histórico",
+     "category": "Vinho",
+     "description": "Degustação e passeio histórico das 12h às 13h, de quarta a sexta-feira, entre 5 e 29 de janeiro, na Sala do Vinho (9 de Julio 500, Ciudad). O plano começa na Terraça Mirador do Arq. Gerardo Andía e continua na Sala do Vinho municipal. Combina vistas, história e degustação de vinhos emblemáticos.",
+     "venue": "Sala do Vinho"
+    },
+    "obra-show-internacional-de-la-risa": {
+     "title": "Show Internacional de Riso",
+     "subtitle": "Cinco artistas e diferentes perspectivas de humor",
+     "category": "Comédia",
+     "description": "No dia 29 de janeiro, às 22h, o Show Internacional de Riso será apresentado no Teatro Municipal Julio Quintanilla, localizado na Plaza Independencia da Cidade. Os ingressos podem ser adquiridos na Entradaweb.",
+     "neighborhood": "Cidade"
     }
    },
    "stories": {
@@ -3849,23 +3716,6 @@
      "body": [
       "Ricardo Cohen, conhecido como Rocambole, trabalha como artista visual, designer e professor de Belas Artes, e foi responsável pela famosa capa do segundo disco de Patricio Rey e seus Redonditos de Ricota.",
       "A exposição permanecerá aberta até 31 de março e não foram indicados preços nem forma de compra de ingressos."
-     ]
-    },
-    "hasta-el-24-12-muestra-generos-del-genero": {
-     "headline": "Um olhar crítico sobre a figura feminina na arte",
-     "teaser": "A exposição “Gêneros do gênero” revisa como a mulher tem sido representada ao longo da história da arte moderna e contemporânea.",
-     "body": [
-      "Baseando-se nos planteios da historiadora Griselda Pollock, a exposição analisa os gêneros tradicionais – desnudos, maternidades, alegorias, retratos – e como eles serviram de sinal dentro de sociedades patriarcais.",
-      "Através de obras do patrimônio institucional, a visita mostra tensões e olhares críticos que questionam os modelos estabelecidos, convidando o público a reconhecer contradições e possibilidades de transformação."
-     ]
-    },
-    "planazo-en-el-parque": {
-     "headline": "Uma noite de cinema e música sob as estrelas",
-     "teaser": "Música ao vivo e filme ao ar livre no Parque General San Martín.",
-     "body": [
-      "O evento combina a energia de Agus Mauve com a magia do cinema ao ar livre, criando uma atmosfera perfeita para compartilhar com amigos ou família.",
-      "A projeção será de \"Eterno resplandor de uma mente sem lembranças\", um filme que convida à reflexão enquanto desfruta do ambiente do parque.",
-      "Os ingressos, limitados, incluem uma lata de Andes Origen; quem adicionar comida à compra aproveita promoções que evitam esperas. Os bilhetes são adquiridos através do Entradaweb."
      ]
     },
     "ano-nuevo-en-la-finquita-1920": {
@@ -3935,15 +3785,6 @@
       "O evento propõe receber o novo ano sob as estrelas de Vistalba, com um buffet por estações que inclui opções vegetarianas e sem glúten.",
       "Durante a noite serão servidos vinhos da propriedade e alternativas sem álcool, e à meia‑noite haverá um brinde para dar as boas‑vindas ao 2027.",
       "A música ao ar livre acompanhará a celebração até as duas da manhã. O encontro é às 21:00 no Bali Andino, Guardia Vieja, Luján de Cuyo, e as entradas podem ser adquiridas no Entradaweb."
-     ]
-    },
-    "pez-de-montana": {
-     "headline": "Gastro e música no Pez de Montaña",
-     "teaser": "Uma noite de comida, coquetéis e DJ no jardim da La Consulta.",
-     "body": [
-      "As marcas Pez de Montaña e Oso’s se unem para oferecer uma velada gastronômica no Valle de Uco, com opções de comida e coquetéis.",
-      "DJ Lucas G e Rodrigo Berrios dividem a cabine em um B2B para dar ritmo ao jardim.",
-      "O encontro acontece no dia 30 de dezembro às 22:00 no Pez de Montaña, na interseção de Coronel Sasso e Sixto Videla, La Consulta."
      ]
     },
     "ano-nuevo-en-esqueje": {
@@ -4303,15 +4144,6 @@
       "A exposição está aberta ao público no ASH Espacio Cultural, Maipú, até 17 de fevereiro."
      ]
     },
-    "la-canada": {
-     "headline": "Ciclo Completo: Los Redondos em Pleno no La Cañada",
-     "teaser": "Ouça o álbum dos Los Redondos do começo ao fim com visuais.",
-     "body": [
-      "O evento propõe encerrar o ano reproduzindo integralmente o álbum icônico dos Los Redondos, mantendo a ordem original das faixas.",
-      "Ao longo da noite, visuais serão projetados para complementar a música, criando uma atmosfera mais completa.",
-      "O evento acontece no dia 30 de dezembro às 21:00 no La Cañada Bar, com entrada livre e gratuita até o local ficar cheio. Para consultar ingressos, visite o Instagram do La Cañada Bar."
-     ]
-    },
     "sunset-el-roble-3": {
      "headline": "Sunset com música no El Roble",
      "teaser": "Sunset no El Roble Wake Complex",
@@ -4470,6 +4302,22 @@
       "Após o álbum “MALA VIDA”, o duo volta aos palcos com nova energia.",
       "O show acontece no dia 19 de junho às 22:00 na Arena Maipú, Maipú. Os ingressos são vendidos na Ticketek."
      ]
+    },
+    "brindemos": {
+     "headline": "Explore a história do vinho com um copo na mão",
+     "teaser": "Um passeio que une vistas, história e degustação no coração de Mendoza.",
+     "body": [
+      "O encontro começa na imponente Terraça Mirador do Arq. Gerardo Andía, onde a vista para a cordilheira acompanha o primeiro brinde.",
+      "Em seguida, continua na Sala do Vinho da Prefeitura, espaço dedicado à cultura vitivinícola, onde se aprofunda na história da antiga Quinta Agronômica e da primeira Bodega Escola enquanto se degusta vinho.",
+      "A atividade está disponível de quarta a sexta-feira, de 5 a 29 de janeiro, das 12h às 13h, na Sala do Vinho (9 de Julio 500, Ciudad). As entradas são gerenciadas no Entradaweb."
+     ]
+    },
+    "obra-show-internacional-de-la-risa": {
+     "headline": "Risadas do mundo inteiro em um palco único",
+     "teaser": "Cinco artistas e diferentes perspectivas de humor",
+     "body": [
+      "O encontro acontecerá no dia 29 de janeiro, às 22h, na Plaza Independencia da Cidade; os ingressos estão disponíveis na Entradaweb."
+     ]
     }
    }
   },
@@ -4488,18 +4336,6 @@
      "description": "L’exposition de Rocambole se tient au Espace Contemporain d’Art Eliana Molinelli, situé à l’angle du 9 de Julio et de Gutiérrez, Ville de Mendoza. L’exposition restera ouverte jusqu’au 31 mars.",
      "venue": "Espace Contemporain d’Art Eliana Molinelli",
      "neighborhood": "Ville de Mendoza"
-    },
-    "hasta-el-24-12-muestra-generos-del-genero": {
-     "title": "Genres du genre",
-     "subtitle": "Exposition sur la représentation féminine",
-     "category": "Exposition",
-     "description": "Des œuvres de la collection du musée pour revoir la représentation de la femme dans l’art moderne et contemporain : nus, maternités, allégories et portraits. Jusqu’au 30 décembre à la Casa Fader."
-    },
-    "planazo-en-el-parque": {
-     "title": "Plan Grand au Parc",
-     "subtitle": "Cinéma, musique et pique-nique au Parc General San Martín",
-     "category": "Cinéma, Musique",
-     "description": "Le 30 décembre à 20h00, un événement avec musique live d’Agus Mauve et une projection en plein air de \"Eternal Glow of a Mind Without Memories\" aura lieu au Patio Parque. Le billet inclut une boîte de Andes Origen, et si vous ajoutez de la nourriture, il y a des promotions pour éviter les files d’attente."
     },
     "ano-nuevo-en-la-finquita-1920": {
      "title": "Nouvel An à La Finquita 1920",
@@ -4549,11 +4385,6 @@
      "subtitle": "Nuit intime sous les étoiles",
      "category": "Dîner",
      "description": "Buffet festif par stations avec options végétariennes et sans gluten, accompagné de vins de la propriété et d’alternatives sans alcool. À minuit, un toast est offert et la musique en plein air continue jusqu’à 02h00. Les places sont intimes et limitées."
-    },
-    "pez-de-montana": {
-     "subtitle": "Nuit de gastronomie et DJ",
-     "category": "Gastro",
-     "description": "Une soirée gastronomique dans le jardin de Pez de Montaña, dans la Valle de Uco, avec promotions et cocktails. DJ Lucas G et Rodrigo Berrios sont aux platines. Dès 22h00 le 30 décembre."
     },
     "ano-nuevo-en-esqueje": {
      "title": "Nouvel An à Esqueje",
@@ -4802,12 +4633,6 @@
      "category": "Sculpture",
      "description": "Animalurgia, la première exposition individuelle de Pancho Portnoy, se présente à l’ASH Espacio Cultural, Maipú, du 4 janvier au 17 février. L’exposition rassemble des sculptures en métal curées par Romina Iacobucci."
     },
-    "la-canada": {
-     "title": "Un Cycle Complet à La Cañada – Octobre",
-     "subtitle": "Album complet des Los Redondos avec visuels",
-     "category": "Rock",
-     "description": "L’album complet des Los Redondos sera joué dans son ordre original, accompagné de visuels, à partir de 21 h au La Cañada Bar. L’entrée est libre et gratuite jusqu’à ce que le lieu soit complet."
-    },
     "sunset-el-roble-3": {
      "subtitle": "Sunset au El Roble Wake Complex",
      "category": "Sunset",
@@ -4917,6 +4742,21 @@
      "subtitle": "Duo de rap C.R.O et Homer El Mero Mero",
      "category": "Rap",
      "description": "Bardero$ se produira à Arena Maipú le 19 juin à 22 h, dans le cadre de son World Tour 2027 après le lancement de l’album “MALA VIDA”. Le duo est composé de C.R.O et Homer El Mero Mero."
+    },
+    "brindemos": {
+     "title": "Brindons",
+     "subtitle": "Dégustation et visite historique",
+     "category": "Vin",
+     "description": "Dégustation et visite historique de 12h à 13h, du mercredi au vendredi, du 5 au 29 janvier, à la Salle du Vin (9 Julio 500, Ciudad). Le programme commence sur la Terrasse du Mirador de l’Arq. Gerardo Andía et se poursuit à la Salle du Vin municipale. Il combine vues, histoire et dégustation de vins emblématiques.",
+     "venue": "Salle du Vin"
+    },
+    "obra-show-internacional-de-la-risa": {
+     "title": "Show International de Rire",
+     "subtitle": "Cinq artistes et différentes perspectives de l’humour",
+     "category": "Comédie",
+     "description": "Le 29 janvier à 22h, le Show International de Rire se tiendra au Théâtre Municipal Julio Quintanilla, situé à la Plaza Independencia de la Ville. Les billets peuvent être achetés sur Entradaweb.",
+     "venue": "Théâtre Municipal Julio Quintanilla",
+     "neighborhood": "Ville"
     }
    },
    "stories": {
@@ -4935,23 +4775,6 @@
      "body": [
       "Ricardo Cohen, connu sous le nom de Rocambole, travaille comme artiste visuel, designer et professeur de beaux-arts, et a été responsable de la célèbre pochette du deuxième disque de Patricio Rey et ses Redonditos de Ricota.",
       "L’exposition restera ouverte jusqu’au 31 mars et aucun prix ni mode d’achat de billets n’a été indiqué."
-     ]
-    },
-    "hasta-el-24-12-muestra-generos-del-genero": {
-     "headline": "Un regard critique sur la figure féminine dans l’art",
-     "teaser": "L’exposition « Genres du genre » examine comment la femme a été représentée tout au long de l’histoire de l’art moderne et contemporain.",
-     "body": [
-      "S’appuyant sur les propos de l’historienne Griselda Pollock, l’exposition analyse les genres traditionnels – nus, maternités, allégories, portraits – et comment ils ont servi de signe dans les sociétés patriarcales.",
-      "À travers des œuvres du patrimoine institutionnel, le parcours montre des tensions et des perspectives critiques qui questionnent les modèles établis, invitant le public à reconnaître les contradictions et les possibilités de transformation."
-     ]
-    },
-    "planazo-en-el-parque": {
-     "headline": "Une nuit de cinéma et de musique sous les étoiles",
-     "teaser": "Musique live et film en plein air au Parc General San Martín.",
-     "body": [
-      "L'événement combine l'énergie d'Agus Mauve avec la magie du cinéma en plein air, créant une atmosphère parfaite pour partager avec des amis ou la famille.",
-      "La projection sera de \"Eternal Glow of a Mind Without Memories\", un film qui invite à la réflexion tout en profitant de l'environnement du parc.",
-      "Les billets, limités, incluent une boîte de Andes Origen ; ceux qui ajoutent de la nourriture à leur achat bénéficient de promotions qui évitent les attentes. Les billets sont disponibles via Entradaweb."
      ]
     },
     "ano-nuevo-en-la-finquita-1920": {
@@ -5021,15 +4844,6 @@
       "L’événement propose de recevoir la nouvelle année sous les étoiles de Vistalba, avec un buffet par stations incluant des options végétariennes et sans gluten.",
       "Tout au long de la soirée, des vins de la propriété et des alternatives sans alcool seront servis, et à minuit un toast accueillera le 2027.",
       "La musique en plein air accompagnera la célébration jusqu’à deux heures du matin. Le rendez‑vous est à 21h00 à Bali Andino, Guardia Vieja, Luján de Cuyo, et les billets peuvent être obtenus sur Entradaweb."
-     ]
-    },
-    "pez-de-montana": {
-     "headline": "Gastro et musique au Pez de Montaña",
-     "teaser": "Une soirée de nourriture, cocktails et DJ dans le jardin de La Consulta.",
-     "body": [
-      "Les marques Pez de Montaña et Oso’s s’unissent pour offrir une soirée gastronomique dans le Valle de Uco, avec des options de nourriture et de cocktails.",
-      "DJ Lucas G et Rodrigo Berrios partagent les platines en B2B pour animer le jardin.",
-      "L’événement se déroule le 30 décembre à 22h00 au Pez de Montaña, à l’intersection de Coronel Sasso et Sixto Videla, La Consulta."
      ]
     },
     "ano-nuevo-en-esqueje": {
@@ -5389,15 +5203,6 @@
       "L’exposition est ouverte au public à l’ASH Espacio Cultural, Maipú, jusqu’au 17 février."
      ]
     },
-    "la-canada": {
-     "headline": "Cycle Complet : Los Redondos en Plein à La Cañada",
-     "teaser": "Écoutez l’album des Los Redondos du début à la fin avec des visuels.",
-     "body": [
-      "L’événement propose de clôturer l’année en jouant l’album iconique des Los Redondos en entier, en conservant l’ordre original des chansons.",
-      "Tout au long de la nuit, des visuels seront projetés pour compléter la musique, créant une atmosphère plus complète.",
-      "L’événement se déroule le 30 décembre à 21 h au La Cañada Bar, avec entrée libre et gratuite jusqu’à ce que le lieu soit plein. Pour consulter les billets, visitez l’Instagram du La Cañada Bar."
-     ]
-    },
     "sunset-el-roble-3": {
      "headline": "Sunset avec musique à El Roble",
      "teaser": "Sunset au El Roble Wake Complex",
@@ -5556,6 +5361,22 @@
       "Après l’album “MALA VIDA”, le duo revient sur scène avec une nouvelle énergie.",
       "Le concert aura lieu le 19 juin à 22 h à l’Arena Maipú, Maipú. Les billets sont vendus sur Ticketek."
      ]
+    },
+    "brindemos": {
+     "headline": "Explorez l’histoire du vin avec un verre à la main",
+     "teaser": "Une visite qui allie vues, histoire et dégustation au cœur de Mendoza.",
+     "body": [
+      "L’événement débute sur la terrasse impressionnante du Mirador de l’Arq. Gerardo Andía, où la vue sur la cordillère accompagne le premier toast.",
+      "Ensuite, il se poursuit à la Salle du Vin de la municipalité, un espace dédié à la culture vitivinicole, où l’on approfondit l’histoire de l’ancienne Quinta Agronomique et de la première Bodega École tout en dégustant du vin.",
+      "L’activité est disponible du mercredi au vendredi, du 5 au 29 janvier, de 12h à 13h, à la Salle du Vin (9 Julio 500, Ciudad). Les billets sont gérés sur Entradaweb."
+     ]
+    },
+    "obra-show-internacional-de-la-risa": {
+     "headline": "Rires du monde entier sur une même scène",
+     "teaser": "Cinq artistes et différentes perspectives de l’humour",
+     "body": [
+      "L’événement aura lieu le 29 janvier à 22h à la Plaza Independencia de la Ville ; les billets sont disponibles sur Entradaweb."
+     ]
     }
    }
   }
@@ -5568,14 +5389,6 @@
   "hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole": {
    "url": "https://inmendoza.com/evento/hasta-marzo-muestra-oktubre-a-40-anos-de-rocambole/",
    "unsplashQuery": "art exhibition rock"
-  },
-  "hasta-el-24-12-muestra-generos-del-genero": {
-   "url": "https://inmendoza.com/evento/hasta-el-24-12-muestra-generos-del-genero/",
-   "unsplashQuery": "art exhibition museum"
-  },
-  "planazo-en-el-parque": {
-   "url": "https://inmendoza.com/evento/planazo-en-el-parque/",
-   "unsplashQuery": "outdoor cinema picnic"
   },
   "ano-nuevo-en-la-finquita-1920": {
    "url": "https://inmendoza.com/evento/ano-nuevo-en-la-finquita-1920/",
@@ -5608,10 +5421,6 @@
   "fin-de-ano-en-bali-andino": {
    "url": "https://inmendoza.com/evento/fin-de-ano-en-bali-andino/",
    "unsplashQuery": "new year dinner"
-  },
-  "pez-de-montana": {
-   "url": "https://inmendoza.com/evento/pez-de-montana/",
-   "unsplashQuery": "food music garden"
   },
   "ano-nuevo-en-esqueje": {
    "url": "https://inmendoza.com/evento/ano-nuevo-en-esqueje/",
@@ -5777,10 +5586,6 @@
    "url": "https://inmendoza.com/evento/hasta-el-17-02-muestra-animalurgia/",
    "unsplashQuery": "metal sculpture exhibition"
   },
-  "la-canada": {
-   "url": "https://inmendoza.com/evento/la-canada/",
-   "unsplashQuery": "rock concert bar"
-  },
   "sunset-el-roble-3": {
    "url": "https://inmendoza.com/evento/sunset-el-roble-3/",
    "unsplashQuery": "sunset party beach"
@@ -5852,6 +5657,14 @@
   "bardero-en-mendoza": {
    "url": "https://inmendoza.com/evento/bardero-en-mendoza/",
    "unsplashQuery": "rap concert"
+  },
+  "brindemos": {
+   "url": "https://inmendoza.com/evento/brindemos/",
+   "unsplashQuery": "wine tasting event"
+  },
+  "obra-show-internacional-de-la-risa": {
+   "url": "https://inmendoza.com/evento/obra-show-internacional-de-la-risa/",
+   "unsplashQuery": "comedy theater audience"
   }
  }
 }
