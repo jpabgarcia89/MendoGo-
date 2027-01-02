@@ -1,28 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T16:42:27.881Z",
+ "generatedAt": "2027-01-02T15:20:57.122Z",
  "events": [
-  {
-   "id": "sunset-el-roble-3",
-   "title": "Sunset El Roble",
-   "subtitle": "Sunset en El Roble Wake Complex",
-   "group": "Música",
-   "category": "Sunset",
-   "date": "2027-01-01",
-   "time": "18:00",
-   "venue": "El Roble Wake Complex",
-   "neighborhood": "Maipú",
-   "address": "Julio Argentino Roca 2787-3767, Coquimbito, Maipú",
-   "lineupKind": "people",
-   "artKey": "club",
-   "description": "El 1 de enero a las 18:00 la playita del El Roble Wake Complex abre sus puertas para que disfrutes y bailes con tus amigos. Es una propuesta clásica que siempre funciona para pasar un buen rato.",
-   "lineup": [],
-   "tiers": [],
-   "ticketUrl": "https://venti.live/evento/sunset-el-roble-2-01",
-   "ticketLabel": "Venti",
-   "sourceUrl": "https://inmendoza.com/evento/sunset-el-roble-3/",
-   "imageUrl": "https://images.unsplash.com/photo-1610816931633-564daed99c91?ixid=M3wxMTc4MTQwfDB8MXxzZWFyY2h8MXx8c3Vuc2V0JTIwcGFydHklMjBiZWFjaHxlbnwxfDF8fHwxNzk4NjQ3Mzg4fDA&ixlib=rb-4.1.0&fm=jpg&q=80&w=1080&fit=max"
-  },
   {
    "id": "hiper-jump",
    "title": "Hiper Jump",
@@ -1605,14 +1584,6 @@
     "La exposición está abierta al público en ASH Espacio Cultural, Maipú, hasta el 17 de febrero."
    ]
   },
-  "sunset-el-roble-3": {
-   "headline": "Sunset con música en El Roble",
-   "teaser": "Sunset en El Roble Wake Complex",
-   "body": [
-    "Se trata de un plan sencillo y divertido, ideal para organizar con amigos/as y disfrutar del ambiente de la zona.",
-    "El evento se realiza el 1 de enero a partir de las 18:00 en El Roble Wake Complex, Coquimbito, Maipú. Las entradas se gestionan a través de Venti."
-   ]
-  },
   "sunset-el-roble": {
    "headline": "Sunset con cachengue en El Roble",
    "teaser": "Una tarde de música y baile en la playita de Maipú.",
@@ -2009,11 +1980,6 @@
      "subtitle": "Metal Sculptures by Pancho Portnoy",
      "category": "Sculpture",
      "description": "Animalurgia, Pancho Portnoy’s solo show, is on display at ASH Espacio Cultural, Maipú, from January 4 to February 17. The exhibition features metal sculptures curated by Romina Iacobucci."
-    },
-    "sunset-el-roble-3": {
-     "subtitle": "Sunset at El Roble Wake Complex",
-     "category": "Sunset",
-     "description": "On January 1 at 6:00 p.m., the beach at El Roble Wake Complex opens its doors so you can enjoy and dance with your friends. It’s a classic proposal that always works for a good time."
     },
     "sunset-el-roble": {
      "subtitle": "Sunset with cachengue at El Roble",
@@ -2460,14 +2426,6 @@
       "The exhibition is open to the public at ASH Espacio Cultural, Maipú, until February 17."
      ]
     },
-    "sunset-el-roble-3": {
-     "headline": "Sunset with music at El Roble",
-     "teaser": "Sunset at El Roble Wake Complex",
-     "body": [
-      "It’s a simple and fun plan, ideal for organizing with friends and enjoying the vibe of the area.",
-      "The event takes place on January 1 from 6:00 p.m. at El Roble Wake Complex, Coquimbito, Maipú. Tickets are handled through Venti."
-     ]
-    },
     "sunset-el-roble": {
      "headline": "Sunset with cachengue at El Roble",
      "teaser": "An afternoon of music and dance on Maipú’s beach.",
@@ -2860,11 +2818,6 @@
      "subtitle": "Esculturas de metal de Pancho Portnoy",
      "category": "Escultura",
      "description": "Animalurgia, a mostra individual de Pancho Portnoy, está em exibição no ASH Espacio Cultural, Maipú, de 4 de janeiro a 17 de fevereiro. A exposição reúne esculturas de metal curadas por Romina Iacobucci."
-    },
-    "sunset-el-roble-3": {
-     "subtitle": "Sunset no El Roble Wake Complex",
-     "category": "Sunset",
-     "description": "No dia 1 de janeiro, às 18h, a praia do El Roble Wake Complex abre suas portas para que você possa aproveitar e dançar com seus amigos. É uma proposta clássica que sempre funciona para um bom momento."
     },
     "sunset-el-roble": {
      "subtitle": "Sunset com cachengue no El Roble",
@@ -3304,14 +3257,6 @@
       "A exposição está aberta ao público no ASH Espacio Cultural, Maipú, até 17 de fevereiro."
      ]
     },
-    "sunset-el-roble-3": {
-     "headline": "Sunset com música no El Roble",
-     "teaser": "Sunset no El Roble Wake Complex",
-     "body": [
-      "É um plano simples e divertido, ideal para organizar com amigos e curtir o clima da região.",
-      "O evento acontece no dia 1 de janeiro a partir das 18h no El Roble Wake Complex, Coquimbito, Maipú. Os ingressos são gerenciados pela Venti."
-     ]
-    },
     "sunset-el-roble": {
      "headline": "Sunset com cachengue no El Roble",
      "teaser": "Uma tarde de música e dança na praia de Maipú.",
@@ -3708,11 +3653,6 @@
      "subtitle": "Sculptures en métal de Pancho Portnoy",
      "category": "Sculpture",
      "description": "Animalurgia, la première exposition individuelle de Pancho Portnoy, se présente à l’ASH Espacio Cultural, Maipú, du 4 janvier au 17 février. L’exposition rassemble des sculptures en métal curées par Romina Iacobucci."
-    },
-    "sunset-el-roble-3": {
-     "subtitle": "Sunset au El Roble Wake Complex",
-     "category": "Sunset",
-     "description": "Le 1 janvier à 18h00, la plage du El Roble Wake Complex ouvre ses portes pour que vous puissiez profiter et danser avec vos amis. C’est une proposition classique qui fonctionne toujours pour passer un bon moment."
     },
     "sunset-el-roble": {
      "subtitle": "Sunset avec cachengue à El Roble",
@@ -4158,14 +4098,6 @@
       "L’exposition est ouverte au public à l’ASH Espacio Cultural, Maipú, jusqu’au 17 février."
      ]
     },
-    "sunset-el-roble-3": {
-     "headline": "Sunset avec musique à El Roble",
-     "teaser": "Sunset au El Roble Wake Complex",
-     "body": [
-      "C’est un plan simple et amusant, idéal pour organiser avec des amis et profiter de l’ambiance du quartier.",
-      "L’événement se déroule le 1 janvier à partir de 18h00 au El Roble Wake Complex, Coquimbito, Maipú. Les billets sont gérés via Venti."
-     ]
-    },
     "sunset-el-roble": {
      "headline": "Sunset avec cachengue à El Roble",
      "teaser": "Une après-midi de musique et de danse sur la plage de Maipú.",
@@ -4484,10 +4416,6 @@
   "hasta-el-17-02-muestra-animalurgia": {
    "url": "https://inmendoza.com/evento/hasta-el-17-02-muestra-animalurgia/",
    "unsplashQuery": "metal sculpture exhibition"
-  },
-  "sunset-el-roble-3": {
-   "url": "https://inmendoza.com/evento/sunset-el-roble-3/",
-   "unsplashQuery": "sunset party beach"
   },
   "sunset-el-roble": {
    "url": "https://inmendoza.com/evento/sunset-el-roble/",
